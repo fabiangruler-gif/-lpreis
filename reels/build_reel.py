@@ -218,19 +218,9 @@ def cover_data(spec):
     return c
 
 
-# Profil-Vorschaubild: jedes Reel bekommt ein anderes Hintergrundbild (aufeinanderfolgende Reels nie gleich).
-# Es gibt nur ein Foto; die Varianten unterscheiden sich in Bildausschnitt, Spiegelung, Farbton und Motiv (Foto oder Weltkarte).
-COVER_VARIANTEN = [
-    "",  # 0: Sonnenuntergang, Standard
-    "background-position:12% 60%;transform:scaleX(-1);filter:grayscale(1) sepia(1) saturate(1.6) hue-rotate(150deg) brightness(.75) contrast(1.2)",  # 1: kühles Blau, gespiegelt
-    "background-size:190% auto;background-position:78% 70%",  # 2: Nahaufnahme rechts, Gold
-    "background:url({A}/map_crop.png) center/cover;filter:grayscale(1) sepia(1) saturate(3) hue-rotate(-14deg) brightness(1.05) contrast(1.15)",  # 3: Weltkarte, Gold
-    "background-size:170% auto;background-position:8% 85%;transform:scaleX(-1);filter:grayscale(1) sepia(1) saturate(4) hue-rotate(-42deg) brightness(.85) contrast(1.25)",  # 4: Nahaufnahme, Rot-Orange
-    "background:url({A}/map_crop.png) center/cover;filter:grayscale(1) sepia(1) saturate(1.8) hue-rotate(150deg) brightness(1) contrast(1.15)",  # 5: Weltkarte, Blau
-]
-
-
-COVER_SYMBOLE = ["⛽", "🛢️", "🚢", "🏭", "🚛", "💶", "🌍", "📈"]
+COVER_SYMBOLE = ["⛽", "🛢️", "🚢", "🏭", "🚛", "💶", "🌍", "📈", "🚗", "✈️",
+                 "🔥", "⚡", "🌊", "⚓", "🏗️", "💰", "📉", "🚂", "🔋", "🌡️",
+                 "⚙️", "🏦", "📊", "🗺️", "🚀", "🧭", "🔧", "🛣️", "🚌", "💵"]
 
 
 def cover_symbol(slug, spec):
@@ -250,21 +240,11 @@ def plan_index(slug):
     return next((i for i, r in enumerate(plan) if r["slug"] == slug), len(plan))
 
 
-def cover_variante(slug, spec):
-    """Nummer der Hintergrund-Variante: Position des Reels im Plan (Reihenfolge nach Datum) modulo Anzahl.
-    In der Spec überschreibbar mit "cover": {"variante": 0..5}."""
-    v = (spec.get("cover") or {}).get("variante")
-    if isinstance(v, int):
-        return v % len(COVER_VARIANTEN)
-    return plan_index(slug) % len(COVER_VARIANTEN)
-
-
-def s_cover(d, variante=0):
+def s_cover(d):
     n = len(re.sub(r"\*", "", d["titel"]))
     size = 124 if n <= 30 else 108 if n <= 46 else 92
     zahl = (f'<div class="cz{" long" if len(d["zahl"]) > 8 else ""}">{esc(d["zahl"])}</div><div class="ce">{esc(d.get("einheit"))}</div>' if d.get("zahl") else "")
-    stil = COVER_VARIANTEN[variante % len(COVER_VARIANTEN)]
-    return (f'<div class="photo" style="{stil}"></div><div class="vig"></div>'
+    return ('<div class="photo"></div><div class="vig"></div>'
             '<div class="txt brand"><svg width="46" height="60" viewBox="0 0 40 52"><path fill="#f5b22f" d="M20 3C20 3 4 22 4 34a16 16 0 0 0 32 0C36 22 20 3 20 3Z"/></svg>ÖLPREIS DAILY</div>'
             f'<h1 class="txt ct" style="font-size:{size}px">{gold(d["titel"])}</h1>'
             f'<div class="txt cbox"><div class="flag cf">{d["emoji"]}</div><div>{zahl}</div></div>')
@@ -599,7 +579,7 @@ def build_cover(spec, work, outfile, slug=""):
     from playwright.sync_api import sync_playwright
     A = (ROOT / "assets").as_uri()
     doc = ('<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><style>' + CSS.replace("{A}", A) + '</style></head><body>'
-           f'<section class="slide s-cover">{s_cover({**cover_data(spec), "emoji": cover_symbol(slug, spec)}, cover_variante(slug, spec))}</section></body></html>')
+           f'<section class="slide s-cover">{s_cover({**cover_data(spec), "emoji": cover_symbol(slug, spec)})}</section></body></html>')
     doc = doc.replace("{A}", A)
     h = work / "cover.html"; h.write_text(doc, encoding="utf-8")
     with sync_playwright() as p:

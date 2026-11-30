@@ -23,6 +23,5 @@
 - **Automatisch:** `reels/build_reel.py` wählt beim Bauen selbst: war das vorige Reel im Plan mit Frage und Button, wird das neue ruhig, und umgekehrt. Die Wahl wird als `"stil"` in der Spec gespeichert (ein erneutes Bauen ändert sie nicht). Wer einen bestimmten Abschluss will, trägt `"stil": "ruhig"` oder `"stil": "frage"` selbst ein.
 - Bei ruhigen Reels lässt das Skript in der Beschreibung die Kommentar-Frage und die „Folge @…“-Zeile automatisch weg.
 
-## Profil-Vorschaubild (Cover) wechselt
-Das Cover bekommt pro Reel automatisch einen anderen Hintergrund (6 Varianten: Sonnenuntergang, kühles Blau, Nahaufnahme, Rot-Orange, Weltkarte Gold, Weltkarte Blau). Gewählt wird nach der Position des Reels in `reels/plan.json` – aufeinanderfolgende Reels sehen nie gleich aus. Eine feste Variante lässt sich in der Spec setzen: `"cover": {"variante": 0..5}`.
-Auch das **Symbol im Kasten** des Covers (Zapfsäule, Ölfass, Schiff, Fabrik, LKW, Euro, Erde, Chart) wechselt pro Reel automatisch. Fest setzen: `"cover": {"symbol": "⛽"}`.
+## Profil-Vorschaubild (Cover): wechselndes Symbol
+Das kleine **Symbol im Kasten** des Covers wechselt pro Reel automatisch (30 Symbole, Reihenfolge nach Position des Reels in `reels/plan.json`, nie zweimal hintereinander gleich). Der Hintergrund bleibt gleich. Fest setzen: `"cover": {"symbol": "⛽"}`.
