@@ -22,3 +22,6 @@
 - **Jedes zweite Reel** bekommt einen ruhigen Abschluss: in der Spec bei der letzten Folie (`typ: "cta"`) `"stil": "ruhig"` setzen. Statt Frage und gelbem Folge-Button steht dort eine Kernaussage als Titel (Schlüsselwort in `*Sternchen*` wird gold) und klein darunter „@oil_preis_daily • Täglich das Ölpreis-Update“ (Text anpassbar mit `"hinweis"`).
 - **Automatisch:** `reels/build_reel.py` wählt beim Bauen selbst: war das vorige Reel im Plan mit Frage und Button, wird das neue ruhig, und umgekehrt. Die Wahl wird als `"stil"` in der Spec gespeichert (ein erneutes Bauen ändert sie nicht). Wer einen bestimmten Abschluss will, trägt `"stil": "ruhig"` oder `"stil": "frage"` selbst ein.
 - Bei ruhigen Reels lässt das Skript in der Beschreibung die Kommentar-Frage und die „Folge @…“-Zeile automatisch weg.
+
+## Profil-Vorschaubild (Cover) wechselt
+Das Cover bekommt pro Reel automatisch einen anderen Hintergrund (6 Varianten: Sonnenuntergang, kühles Blau, Nahaufnahme, Rot-Orange, Weltkarte Gold, Weltkarte Blau). Gewählt wird nach der Position des Reels in `reels/plan.json` – aufeinanderfolgende Reels sehen nie gleich aus. Eine feste Variante lässt sich in der Spec setzen: `"cover": {"variante": 0..5}`.
