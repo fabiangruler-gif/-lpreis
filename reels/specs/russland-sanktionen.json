@@ -1,0 +1,88 @@
+{
+  "titel": "Russland und die Sanktionen: Wie viel Öl fließt noch?",
+  "ziel_sekunden": 27,
+  "slides": [
+    {
+      "typ": "hook",
+      "titel": "Trotz *Sanktionen*: Russlands Öl fließt weiter",
+      "sub": "Wohin eigentlich?",
+      "sprech": "Trotz Sanktionen fließt Russlands Öl weiter. Aber wohin?"
+    },
+    {
+      "typ": "stat",
+      "emoji": "🌏",
+      "label": "Käufer 2026",
+      "name": "China und Indien",
+      "wert": "über 80 %",
+      "einheit": "der russischen Rohölexporte",
+      "note": "Schätzung, Stand November 2026",
+      "sprech": "China und Indien kaufen über achtzig Prozent des russischen Rohöls."
+    },
+    {
+      "typ": "compare",
+      "a": {
+        "emoji": "🇨🇳",
+        "label": "Januar bis Oktober",
+        "name": "China",
+        "wert": "2,34 Mio.",
+        "einheit": "Barrel pro Tag"
+      },
+      "b": {
+        "emoji": "📈",
+        "label": "Zum Vorjahr",
+        "name": "Plus",
+        "wert": "+17 %",
+        "einheit": "mehr russisches Öl"
+      },
+      "foot": "Laut chinesischen Zolldaten, Januar bis Oktober 2026.",
+      "sprech": "China importierte bis Oktober täglich über zwei Millionen Barrel, siebzehn Prozent mehr als im Vorjahr."
+    },
+    {
+      "typ": "list",
+      "titel": "Die *Sanktionen* im Überblick",
+      "foot": "Seit Oktober 2025 gegen Rosneft und Lukoil.",
+      "zeilen": [
+        {
+          "emoji": "🇺🇸",
+          "name": "USA sanktionieren Rosneft und Lukoil"
+        },
+        {
+          "emoji": "🚢",
+          "name": "Schattenflotte statt normaler Tanker"
+        },
+        {
+          "emoji": "💸",
+          "name": "Hohe Preisabschläge für Käufer"
+        }
+      ],
+      "sprech": "Die USA sanktionieren Rosneft und Lukoil. Russland weicht auf eine Schattenflotte aus."
+    },
+    {
+      "typ": "points",
+      "titel": "Was das *bedeutet*",
+      "punkte": [
+        {
+          "icon": "globe",
+          "text": "Das Öl findet neue Käufer"
+        },
+        {
+          "icon": "drop",
+          "text": "Der Markt bleibt gut versorgt"
+        },
+        {
+          "icon": "chart",
+          "text": "Der Druck auf Russland wirkt begrenzt"
+        }
+      ],
+      "sprech": "Das Öl findet neue Käufer. Die Wirkung der Sanktionen bleibt begrenzt."
+    },
+    {
+      "typ": "cta",
+      "titel": "Wirken *Sanktionen* auf Öl?",
+      "kommentar": "Schreib es in die Kommentare!",
+      "quelle": "Quellen: Reuters/Business Standard (24.11.2026), US-Finanzministerium (22.10.2025), EU-Bericht via Dagens (27.11.2026). Zahlen gerundet.",
+      "sprech": "Wirken Sanktionen beim Öl? Schreib es in die Kommentare!"
+    }
+  ],
+  "caption": "Trotz Sanktionen: Wie viel Öl fließt aus Russland noch? 🛢️\n\nChina und Indien kaufen laut Reuters (24.11.2026) über 80 % der russischen Rohölexporte. Allein China importierte von Januar bis Oktober 2026 rund 2,34 Mio. Barrel pro Tag, 17 % mehr als im Vorjahr (chinesische Zolldaten).\n\n🇺🇸 Die USA sanktionieren Rosneft und Lukoil seit Oktober 2025\n🚢 Russland setzt auf eine Schattenflotte\n🌏 Neue Käufer in Asien halten die Exporte hoch\n\nWirken Sanktionen beim Öl? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Reuters/Business Standard (24.11.2026), US-Finanzministerium (22.10.2025), EU-Bericht via Dagens (27.11.2026). Zahlen gerundet. Keine Anlageberatung.\n\n#russland #sanktionen #ölpreis #öl #china #indien #energie #wirtschaft #finanzen #rosneft"
+}
