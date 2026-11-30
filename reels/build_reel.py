@@ -223,12 +223,50 @@ COVER_SYMBOLE = ["⛽", "🛢️", "🚢", "🏭", "🚛", "💶", "🌍", "📈
                  "⚙️", "🏦", "📊", "🗺️", "🚀", "🧭", "🔧", "🛣️", "🚌", "💵"]
 
 
+# Themen-Stichwörter (Kleinschreibung, Teilstring) -> Symbol. Die erste passende Zeile gewinnt.
+SYMBOL_THEMEN = [
+    ("hormus", "🚢"), ("tanker", "🚢"), ("schiff", "🚢"), ("seeweg", "🚢"),
+    ("schwemme", "🌊"), ("überangebot", "🌊"), ("überschuss", "🌊"),
+    ("opec", "🌍"), ("bohrinsel", "🛢️"), ("barrel", "🛢️"), ("förder", "🛢️"),
+    ("diesel", "⛽"), ("benzin", "⛽"), ("super e10", "⛽"), ("sprit", "⛽"), ("tank", "⛽"), ("zapf", "⛽"),
+    ("heizöl", "🔥"), ("krieg", "🔥"), ("angriff", "🔥"),
+    ("opec", "🌍"), ("verbrauch", "🌍"), ("europa", "🌍"), ("welt", "🌍"),
+    ("reserve", "🏦"), ("lager", "🏦"), ("sanktion", "🚫"), ("russland", "🚫"),
+    ("steuer", "💶"), ("staat", "💶"), ("dividende", "💶"), ("aktie", "💶"), ("euro", "💶"),
+    ("dollar", "💵"), ("inflation", "📈"), ("anstieg", "📈"), ("teurer", "📈"), ("fällt", "📉"), ("günstig", "📉"),
+    ("raffinerie", "🏭"), ("industrie", "🏭"), ("lkw", "🚛"), ("fracht", "🚛"),
+    ("elektro", "🔋"), ("auto", "🚗"), ("flug", "✈️"), ("klima", "🌡️"), ("co₂", "🌡️"),
+]
+
+
+def symbol_kandidaten(spec):
+    """Passende Symbole zum Thema (nach Trefferreihenfolge, ohne Doppelte)."""
+    hook = spec["slides"][0]
+    text = " ".join([spec.get("titel", ""), hook.get("titel", ""), hook.get("sub", "")]).lower().replace("*", "")
+    out = []
+    for wort, sym in SYMBOL_THEMEN:
+        if wort in text and sym not in out:
+            out.append(sym)
+    return out
+
+
 def cover_symbol(slug, spec):
-    """Symbol im Kasten des Covers: wechselt pro Reel (Position im Plan modulo Anzahl), nie zweimal hintereinander gleich.
-    In der Spec überschreibbar mit "cover": {"symbol": "⛽"}."""
+    """Symbol im Kasten des Covers, passend zum Thema (Stichwörter in Titel/Hook). Wählt ein anderes als beim vorigen Reel;
+    ohne Treffer wechselt es nach Position im Plan durch die Liste. Überschreibbar mit "cover": {"symbol": "⛽"}."""
     fest = (spec.get("cover") or {}).get("symbol")
     if fest:
         return fest
+    kand = symbol_kandidaten(spec)
+    try:
+        plan = sorted(json.loads((ROOT / "reels" / "plan.json").read_text(encoding="utf-8"))["reels"], key=lambda r: r["datum"])
+        idx = next((i for i, r in enumerate(plan) if r["slug"] == slug), len(plan))
+        f = ROOT / "reels" / "specs" / f"{plan[idx - 1]['slug']}.json" if idx > 0 else None
+        vorher = (symbol_kandidaten(json.loads(f.read_text(encoding="utf-8")))[:1] or [None])[0] if f and f.exists() else None
+    except Exception:
+        vorher = None
+    for k in kand:
+        if k != vorher:
+            return k
     return COVER_SYMBOLE[plan_index(slug) % len(COVER_SYMBOLE)]
 
 
