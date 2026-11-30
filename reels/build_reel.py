@@ -230,18 +230,33 @@ COVER_VARIANTEN = [
 ]
 
 
+COVER_SYMBOLE = ["⛽", "🛢️", "🚢", "🏭", "🚛", "💶", "🌍", "📈"]
+
+
+def cover_symbol(slug, spec):
+    """Symbol im Kasten des Covers: wechselt pro Reel (Position im Plan modulo Anzahl), nie zweimal hintereinander gleich.
+    In der Spec überschreibbar mit "cover": {"symbol": "⛽"}."""
+    fest = (spec.get("cover") or {}).get("symbol")
+    if fest:
+        return fest
+    return COVER_SYMBOLE[plan_index(slug) % len(COVER_SYMBOLE)]
+
+
+def plan_index(slug):
+    try:
+        plan = sorted(json.loads((ROOT / "reels" / "plan.json").read_text(encoding="utf-8"))["reels"], key=lambda r: r["datum"])
+    except Exception:
+        plan = []
+    return next((i for i, r in enumerate(plan) if r["slug"] == slug), len(plan))
+
+
 def cover_variante(slug, spec):
     """Nummer der Hintergrund-Variante: Position des Reels im Plan (Reihenfolge nach Datum) modulo Anzahl.
     In der Spec überschreibbar mit "cover": {"variante": 0..5}."""
     v = (spec.get("cover") or {}).get("variante")
     if isinstance(v, int):
         return v % len(COVER_VARIANTEN)
-    try:
-        plan = sorted(json.loads((ROOT / "reels" / "plan.json").read_text(encoding="utf-8"))["reels"], key=lambda r: r["datum"])
-    except Exception:
-        plan = []
-    idx = next((i for i, r in enumerate(plan) if r["slug"] == slug), len(plan))
-    return idx % len(COVER_VARIANTEN)
+    return plan_index(slug) % len(COVER_VARIANTEN)
 
 
 def s_cover(d, variante=0):
@@ -584,7 +599,7 @@ def build_cover(spec, work, outfile, slug=""):
     from playwright.sync_api import sync_playwright
     A = (ROOT / "assets").as_uri()
     doc = ('<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><style>' + CSS.replace("{A}", A) + '</style></head><body>'
-           f'<section class="slide s-cover">{s_cover(cover_data(spec), cover_variante(slug, spec))}</section></body></html>')
+           f'<section class="slide s-cover">{s_cover({**cover_data(spec), "emoji": cover_symbol(slug, spec)}, cover_variante(slug, spec))}</section></body></html>')
     doc = doc.replace("{A}", A)
     h = work / "cover.html"; h.write_text(doc, encoding="utf-8")
     with sync_playwright() as p:

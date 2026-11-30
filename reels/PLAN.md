@@ -25,3 +25,4 @@
 
 ## Profil-Vorschaubild (Cover) wechselt
 Das Cover bekommt pro Reel automatisch einen anderen Hintergrund (6 Varianten: Sonnenuntergang, kühles Blau, Nahaufnahme, Rot-Orange, Weltkarte Gold, Weltkarte Blau). Gewählt wird nach der Position des Reels in `reels/plan.json` – aufeinanderfolgende Reels sehen nie gleich aus. Eine feste Variante lässt sich in der Spec setzen: `"cover": {"variante": 0..5}`.
+Auch das **Symbol im Kasten** des Covers (Zapfsäule, Ölfass, Schiff, Fabrik, LKW, Euro, Erde, Chart) wechselt pro Reel automatisch. Fest setzen: `"cover": {"symbol": "⛽"}`.
