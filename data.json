@@ -1,7 +1,7 @@
 {
-  "datum": "Samstag, 28. November 2026 • 05:30 MEZ",
-  "headline": "Brent 95,44 $: Minus vor OPEC+-Treffen",
-  "subline": "Brent -1,2 %, Woche +3 %; Tanker im Hormus unter Beschuss",
+  "datum": "Montag, 30. November 2026 • 05:30 MEZ",
+  "headline": "Brent 95,44 $: OPEC+ vertagt Quoten",
+  "subline": "Freitagsschluss -1,2 %, Woche +3 %; Irak droht mit OPEC+-Austritt",
   "brent": {
     "preis": "95,44",
     "diff": "-1,13",
@@ -17,62 +17,62 @@
   "preis_hinweis": "Schluss Fr., 27.11. • WTI-Änderung vs. Mi. (Feiertag)",
   "news": [
     {
-      "icon": "ship",
-      "titel": "Hormus: Neue Tankerangriffe",
-      "text": "IRGC meldet zwei weitere Tanker getroffen; unabhängig nicht bestätigt.",
-      "quelle": "IBTimes AU",
-      "quelle_datum": "28.11.",
-      "link_anzeige": "ibtimes.com.au",
-      "link": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508"
+      "icon": "bank",
+      "titel": "OPEC+: 2027-Quoten vertagt",
+      "text": "Q1-Ziele bleiben; Quoten 2027 erst am 6. Juni. Irak droht mit Austritt.",
+      "quelle": "Business Day",
+      "quelle_datum": "29.11.",
+      "link_anzeige": "businessday.co.za",
+      "link": "https://www.businessday.co.za/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/"
     },
     {
       "icon": "barrel",
-      "titel": "Jazan: Betrieb gestoppt",
-      "text": "Projektil traf Aramco-Raffinerie, ein Arbeiter starb; Houthis nennen Ras Tanura.",
-      "quelle": "The Circuitry",
-      "quelle_datum": "27.11.",
-      "link_anzeige": "thecircuitry.to",
-      "link": "https://thecircuitry.to/article/brent-settles-friday-at-9544-and-wti-at-8308-mwzhz7en"
+      "titel": "Irak bestreitet Kapazität",
+      "text": "Irak sieht 4,9 Mio. b/d als zu niedrig, Kasachstan ebenso. Frist bis Ende März.",
+      "quelle": "The Nation",
+      "quelle_datum": "30.11.",
+      "link_anzeige": "nationthailand.com",
+      "link": "https://www.nationthailand.com/news/world/40074080"
     },
     {
-      "icon": "bank",
-      "titel": "OPEC+: Q1-Ziele bleiben",
-      "text": "Treffen am Sonntag: Ziele wohl unverändert; Irak fordert höhere Quote.",
-      "quelle": "FinanceFeeds",
-      "quelle_datum": "27.11.",
-      "link_anzeige": "financefeeds.com",
-      "link": "https://financefeeds.com/brent-crude-oil-price-96-30-friday-opec-plus-set-to-hold-q1-output-sunday-bull-100-bear-92-57/"
+      "icon": "ship",
+      "titel": "Hormus: Schiff angegriffen",
+      "text": "IRGC: Containerschiff nahe Hormus getroffen; Houthis nennen Ras Tanura.",
+      "quelle": "Wisevoter",
+      "quelle_datum": "28.11.",
+      "link_anzeige": "wisevoter.com",
+      "link": "https://wisevoter.com/world/2026/11/28/brent-crude-settles-gulf-supply-risk"
     },
     {
       "icon": "chart",
-      "titel": "IEA: Überangebot droht",
-      "text": "Rund 2 Mio. Barrel/Tag zu viel im Q4; Hormus-Flüsse laut Kpler nur ~31 %.",
-      "quelle": "Unbiased Headlines",
-      "quelle_datum": "27.11.",
-      "link_anzeige": "unbiasedheadlines.com",
-      "link": "https://unbiasedheadlines.com/article/brent-ends-week-near-95-as-opec-is-set-to-hold-q1-targets-and-iraq-presses"
+      "titel": "IEA: Überschuss droht",
+      "text": "Erstmals Überschuss seit Kriegsbeginn: 1,7 Mio. b/d im Q4, ~3,8 Mio. in 2027.",
+      "quelle": "Unbiased News",
+      "quelle_datum": "28.11.",
+      "link_anzeige": "unbiasednews.substack.com",
+      "link": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-week-of"
     }
   ],
   "prognose_kurz": {
     "label": "Seitwärts, Spanne 93–98 $",
-    "text": "Gulf-Risiko stützt, Überschuss deckelt. Unterstützung 93 $, Widerstand 98 $.",
+    "text": "Gulf-Risiko stützt, Quotenstreit belastet. Unterstützung 93 $, Widerstand 98 $.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss",
-    "text": "IEA sieht Überangebot; OPEC+ am Sonntag setzt den Ton für 2027.",
+    "text": "IEA und Rystad sehen 2027 Überschuss; OPEC+ vertagt Quoten bis Juni.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Hormus-Eskalation oder Saudi-Ausfall; Brent 98–100 $.",
+    "up": "Hormus- oder Saudi-Eskalation; Brent 98–100 $.",
     "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 93–98 $.",
-    "down": "OPEC+ ohne Disziplin, Angriffe flauen ab; Brent 90–93 $."
+    "down": "Quotenstreit eskaliert, Angriffe flauen ab; Brent 90–93 $."
   },
   "watch": [
     {
       "icon": "ship",
       "titel": "Hormus",
-      "text": "Tankerangriffe, Durchfluss, IRGC-Meldungen"
+      "text": "Tankerangriffe, Minenmeldungen, UKMTO"
     },
     {
       "icon": "barrel",
@@ -81,8 +81,8 @@
     },
     {
       "icon": "bank",
-      "titel": "OPEC+ am Sonntag",
-      "text": "Q1-Ziele, Irak-Quote, Austrittsdrohung"
+      "titel": "OPEC+ / Irak",
+      "text": "Austrittsdrohung, Kapazitätsstreit bis März"
     },
     {
       "icon": "chart",
@@ -90,20 +90,20 @@
       "text": "Brent 93/98 $ • WTI 81/86 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent fällt nach drei Gewinntagen, Woche +3 %.\nOPEC+ und Hormus bleiben die Taktgeber.",
-  "quellen": "Quellen: IBTimes AU (28.11.) • The Circuitry (27.11.) • FinanceFeeds (27.11.) • Unbiased Headlines (27.11.)\nPreisvergleich: Schluss 27.11. vs. 26.11. (WTI vs. 25.11.) • Stand 28.11.",
+  "einschaetzung": "Brent schloss Freitag bei 95,44 $, Woche +3 %.\nOPEC+ ohne 2027-Quoten: Überschussdruck bleibt.",
+  "quellen": "Quellen: Business Day (29.11.) • The Nation (30.11.) • Wisevoter (28.11.) • Unbiased News (28.11.)\nPreisvergleich: Schluss 27.11. vs. 26.11. (WTI vs. 25.11.) • Stand 30.11.",
   "szenarien_vergleich": {
     "up": {
       "trend": "same",
-      "text": "Neue Angriffe, aber unbestätigt"
+      "text": "Angriffe weiter unbestätigt"
     },
     "side": {
-      "trend": "more",
-      "text": "Brent fällt zurück in die Spanne"
+      "trend": "same",
+      "text": "Kein neuer Preisimpuls am Wochenende"
     },
     "down": {
-      "trend": "same",
-      "text": "OPEC+ wohl ohne Kursänderung"
+      "trend": "more",
+      "text": "OPEC+ ohne Einigung auf 2027"
     }
   }
 }
