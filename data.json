@@ -1,72 +1,72 @@
 {
-  "datum": "Montag, 30. November 2026 • 05:30 MEZ",
-  "headline": "Brent 95,44 $: OPEC+ vertagt Quoten",
-  "subline": "Freitagsschluss -1,2 %, Woche +3 %; Irak droht mit OPEC+-Austritt",
+  "datum": "Dienstag, 1. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 90,44 $: Irak-Streit drückt Kurs",
+  "subline": "Montagsschluss -0,4 %; WTI 82,40 $, Hormus- und Saudi-Risiko bleibt",
   "brent": {
-    "preis": "95,44",
-    "diff": "-1,13",
-    "pct": "-1,17",
+    "preis": "90,44",
+    "diff": "-0,40",
+    "pct": "-0,44",
     "dir": "down"
   },
   "wti": {
-    "preis": "83,08",
-    "diff": "-0,60",
-    "pct": "-0,72",
+    "preis": "82,40",
+    "diff": "-0,68",
+    "pct": "-0,82",
     "dir": "down"
   },
-  "preis_hinweis": "Schluss Fr., 27.11. • WTI-Änderung vs. Mi. (Feiertag)",
+  "preis_hinweis": "Schluss Mo., 30.11. • Brent: Feb.-Kontrakt (Rollover)",
   "news": [
     {
+      "icon": "chart",
+      "titel": "Montag: Ölpreise geben nach",
+      "text": "WTI schloss 0,68 $ tiefer bei 82,40 $, Brent bei 90,44 $; Handel sprunghaft.",
+      "quelle": "Newsquawk/StockNow",
+      "quelle_datum": "30.11.",
+      "link_anzeige": "stocknow.ai",
+      "link": "https://stocknow.ai/en/breaking-news/asnvelpdjxpomz4p2901eldp/crude-wrap-wti-f7-settles-usd-0-68-lower-at-82-40-bbl-brent-g7-settles-usd-0-40"
+    },
+    {
       "icon": "bank",
-      "titel": "OPEC+: 2027-Quoten vertagt",
-      "text": "Q1-Ziele bleiben; Quoten 2027 erst am 6. Juni. Irak droht mit Austritt.",
-      "quelle": "Business Day",
-      "quelle_datum": "29.11.",
-      "link_anzeige": "businessday.co.za",
-      "link": "https://www.businessday.co.za/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/"
+      "titel": "OPEC+: 2027 bleibt offen",
+      "text": "Quoten auf 6. Juni vertagt; Irak hält 4,92 Mio. b/d für zu niedrig.",
+      "quelle": "OilPrice.com",
+      "quelle_datum": "30.11.",
+      "link_anzeige": "oilprice.com",
+      "link": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.html"
     },
     {
       "icon": "barrel",
-      "titel": "Irak bestreitet Kapazität",
-      "text": "Irak sieht 4,9 Mio. b/d als zu niedrig, Kasachstan ebenso. Frist bis Ende März.",
-      "quelle": "The Nation",
-      "quelle_datum": "30.11.",
-      "link_anzeige": "nationthailand.com",
-      "link": "https://www.nationthailand.com/news/world/40074080"
+      "titel": "Irak: Aussetzung möglich",
+      "text": "Bagdad bevorzugt laut Beamtem Aussetzung; Markt driftet Richtung Überschuss.",
+      "quelle": "Airnews",
+      "quelle_datum": "01.12.",
+      "link_anzeige": "airnews.in",
+      "link": "https://www.airnews.in/articles/e4e7dfc224-brent-steadies-at-90-64-as-west-asia-supply-influx-collides-with-iraq-opec-turmoil"
     },
     {
       "icon": "ship",
-      "titel": "Hormus: Schiff angegriffen",
-      "text": "IRGC: Containerschiff nahe Hormus getroffen; Houthis nennen Ras Tanura.",
-      "quelle": "Wisevoter",
-      "quelle_datum": "28.11.",
-      "link_anzeige": "wisevoter.com",
-      "link": "https://wisevoter.com/world/2026/11/28/brent-crude-settles-gulf-supply-risk"
-    },
-    {
-      "icon": "chart",
-      "titel": "IEA: Überschuss droht",
-      "text": "Erstmals Überschuss seit Kriegsbeginn: 1,7 Mio. b/d im Q4, ~3,8 Mio. in 2027.",
-      "quelle": "Unbiased News",
-      "quelle_datum": "28.11.",
-      "link_anzeige": "unbiasednews.substack.com",
-      "link": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-week-of"
+      "titel": "Hormus: Tankerangriffe",
+      "text": "Iranische Angriffe auf Tanker laut Scotiabank; IEA sieht Überschuss ab Q4.",
+      "quelle": "FinScans",
+      "quelle_datum": "01.12.",
+      "link_anzeige": "finscans.com",
+      "link": "https://finscans.com/news/2026/12/01/wti-crude-oil-slips-to-8210-as-supply-surplus-fears-weigh"
     }
   ],
   "prognose_kurz": {
-    "label": "Seitwärts, Spanne 93–98 $",
-    "text": "Gulf-Risiko stützt, Quotenstreit belastet. Unterstützung 93 $, Widerstand 98 $.",
+    "label": "Seitwärts, Spanne 88–93 $",
+    "text": "Gulf-Risiko stützt, Irak-Streit und Überschuss belasten. Marken 88 $ und 93 $.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss",
-    "text": "IEA und Rystad sehen 2027 Überschuss; OPEC+ vertagt Quoten bis Juni.",
+    "text": "IEA sieht Überschuss; OPEC+ vertagt 2027-Quoten bis Juni, Irak-Streit offen.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Hormus- oder Saudi-Eskalation; Brent 98–100 $.",
-    "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 93–98 $.",
-    "down": "Quotenstreit eskaliert, Angriffe flauen ab; Brent 90–93 $."
+    "up": "Houthi-Angriffe auf Saudi-Anlagen bestätigt; Brent 93–96 $.",
+    "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 88–93 $.",
+    "down": "Irak setzt OPEC+ aus, Überschusssorge wächst; Brent 85–88 $."
   },
   "watch": [
     {
@@ -76,34 +76,34 @@
     },
     {
       "icon": "barrel",
-      "titel": "Jazan / Ras Tanura",
-      "text": "Schäden und Saudi-Exporte"
+      "titel": "Saudi-Infrastruktur",
+      "text": "Houthi-Drohungen, Ghawar-Berichte"
     },
     {
       "icon": "bank",
       "titel": "OPEC+ / Irak",
-      "text": "Austrittsdrohung, Kapazitätsstreit bis März"
+      "text": "Aussetzung, Kapazitätsstreit bis März"
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 93/98 $ • WTI 81/86 $ (Orientierungszonen)"
+      "text": "Brent 88/93 $ • WTI 80/85 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Freitag bei 95,44 $, Woche +3 %.\nOPEC+ ohne 2027-Quoten: Überschussdruck bleibt.",
-  "quellen": "Quellen: Business Day (29.11.) • The Nation (30.11.) • Wisevoter (28.11.) • Unbiased News (28.11.)\nPreisvergleich: Schluss 27.11. vs. 26.11. (WTI vs. 25.11.) • Stand 30.11.",
+  "einschaetzung": "Brent schloss Montag bei 90,44 $, WTI bei 82,40 $.\nIrak-Streit belastet, Saudi-Risiko stützt.",
+  "quellen": "Quellen: StockNow (30.11.) • OilPrice.com (30.11.) • Airnews (01.12.) • FinScans (01.12.)\nPreisvergleich: Schluss 30.11. vs. 27.11. (Brent Feb.-Kontrakt) • Stand 01.12.",
   "szenarien_vergleich": {
     "up": {
       "trend": "same",
-      "text": "Angriffe weiter unbestätigt"
+      "text": "Saudi-Angriffe weiter unbestätigt"
     },
     "side": {
       "trend": "same",
-      "text": "Kein neuer Preisimpuls am Wochenende"
+      "text": "Kurs bleibt in der Spanne"
     },
     "down": {
       "trend": "more",
-      "text": "OPEC+ ohne Einigung auf 2027"
+      "text": "Irak erwägt OPEC+-Aussetzung"
     }
   }
 }
