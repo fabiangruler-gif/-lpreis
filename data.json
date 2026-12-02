@@ -1,109 +1,109 @@
 {
-  "datum": "Dienstag, 1. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 90,44 $: Irak-Streit drückt Kurs",
-  "subline": "Montagsschluss -0,4 %; WTI 82,40 $, Hormus- und Saudi-Risiko bleibt",
+  "datum": "Mittwoch, 2. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 94,79 $: Hormus-Minen treiben Ölpreis",
+  "subline": "Dienstagsschluss +4,8 %; WTI 86,41 $, Tanker auf Minen, Irak-Streit offen",
   "brent": {
-    "preis": "90,44",
-    "diff": "-0,40",
-    "pct": "-0,44",
-    "dir": "down"
+    "preis": "94,79",
+    "diff": "+4,35",
+    "pct": "+4,81",
+    "dir": "up"
   },
   "wti": {
-    "preis": "82,40",
-    "diff": "-0,68",
-    "pct": "-0,82",
-    "dir": "down"
+    "preis": "86,41",
+    "diff": "+4,01",
+    "pct": "+4,87",
+    "dir": "up"
   },
-  "preis_hinweis": "Schluss Mo., 30.11. • Brent: Feb.-Kontrakt (Rollover)",
+  "preis_hinweis": "Schluss Di., 01.12. • Brent: Feb.-, WTI: Jan.-Kontrakt",
   "news": [
     {
       "icon": "chart",
-      "titel": "Montag: Ölpreise geben nach",
-      "text": "WTI schloss 0,68 $ tiefer bei 82,40 $, Brent bei 90,44 $; Handel sprunghaft.",
-      "quelle": "Newsquawk/StockNow",
-      "quelle_datum": "30.11.",
-      "link_anzeige": "stocknow.ai",
-      "link": "https://stocknow.ai/en/breaking-news/asnvelpdjxpomz4p2901eldp/crude-wrap-wti-f7-settles-usd-0-68-lower-at-82-40-bbl-brent-g7-settles-usd-0-40"
-    },
-    {
-      "icon": "bank",
-      "titel": "OPEC+: 2027 bleibt offen",
-      "text": "Quoten auf 6. Juni vertagt; Irak hält 4,92 Mio. b/d für zu niedrig.",
-      "quelle": "OilPrice.com",
-      "quelle_datum": "30.11.",
-      "link_anzeige": "oilprice.com",
-      "link": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.html"
-    },
-    {
-      "icon": "barrel",
-      "titel": "Irak: Aussetzung möglich",
-      "text": "Bagdad bevorzugt laut Beamtem Aussetzung; Markt driftet Richtung Überschuss.",
-      "quelle": "Airnews",
+      "titel": "Dienstag: Öl springt um 5 %",
+      "text": "Brent schloss bei 94,79 $ (+4,8 %), WTI bei 86,41 $ (+4,9 %); Hormus-Sorgen.",
+      "quelle": "US News America",
       "quelle_datum": "01.12.",
-      "link_anzeige": "airnews.in",
-      "link": "https://www.airnews.in/articles/e4e7dfc224-brent-steadies-at-90-64-as-west-asia-supply-influx-collides-with-iraq-opec-turmoil"
+      "link_anzeige": "usnewsamerica.com",
+      "link": "https://usnewsamerica.com/brent-settles-at-94-79-and-wti-at-86-41-as-hormuz-tanker-attacks-lift-oil-nearly-5/"
     },
     {
       "icon": "ship",
-      "titel": "Hormus: Tankerangriffe",
-      "text": "Iranische Angriffe auf Tanker laut Scotiabank; IEA sieht Überschuss ab Q4.",
-      "quelle": "FinScans",
+      "titel": "Hormus: Tanker auf Minen",
+      "text": "Laut Revolutionsgarden liefen drei Tanker auf Minen; Huthis greifen Saudi-Anlagen an.",
+      "quelle": "BigGo Finance",
       "quelle_datum": "01.12.",
+      "link_anzeige": "finance.biggo.com",
+      "link": "https://finance.biggo.com/news/08db528a-8479-451f-b629-f851b93995ac"
+    },
+    {
+      "icon": "bank",
+      "titel": "Irak: OPEC-Austritt möglich",
+      "text": "Bagdad erwägt Aussetzung der Mitgliedschaft und fordert Quote von 5,9 Mio. b/d.",
+      "quelle": "FinScans",
+      "quelle_datum": "02.12.",
       "link_anzeige": "finscans.com",
-      "link": "https://finscans.com/news/2026/12/01/wti-crude-oil-slips-to-8210-as-supply-surplus-fears-weigh"
+      "link": "https://finscans.com/news/2026/12/02/wti-crude-oil-holds-at-8555-amid-strait-of-hormuz-tanker"
+    },
+    {
+      "icon": "barrel",
+      "titel": "OPEC+ ohne 2027-Einigung",
+      "text": "Saudi-Irak-Streit um Kapazität; Saudis könnten Asien-Rabatt zum 3. Mal senken.",
+      "quelle": "Aktiencheck",
+      "quelle_datum": "01.12.",
+      "link_anzeige": "aktiencheck.de",
+      "link": "https://aktiencheck.de/artikel/oelpreis-brent-springt-auf-94-dollar-hormus-minen-und-opec-streit-treiben-den"
     }
   ],
   "prognose_kurz": {
-    "label": "Seitwärts, Spanne 88–93 $",
-    "text": "Gulf-Risiko stützt, Irak-Streit und Überschuss belasten. Marken 88 $ und 93 $.",
+    "label": "Seitwärts, Spanne 91–97 $",
+    "text": "Minenrisiko stützt, Irak-Streit und Überschuss bremsen. Marken 91 $ und 97 $.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss",
-    "text": "IEA sieht Überschuss; OPEC+ vertagt 2027-Quoten bis Juni, Irak-Streit offen.",
+    "text": "Rekordnahe US-Förderung, Saudi-Rabatte für Asien und Irak-Streit drücken mittelfristig.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Houthi-Angriffe auf Saudi-Anlagen bestätigt; Brent 93–96 $.",
-    "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 88–93 $.",
-    "down": "Irak setzt OPEC+ aus, Überschusssorge wächst; Brent 85–88 $."
+    "up": "Weitere Tanker-/Saudi-Treffer bestätigt; Brent 97–100 $.",
+    "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 91–97 $.",
+    "down": "Entspannung am Golf oder Irak-Austritt; Brent 88–91 $."
   },
   "watch": [
     {
       "icon": "ship",
       "titel": "Hormus",
-      "text": "Tankerangriffe, Minenmeldungen, UKMTO"
+      "text": "Minen, Tankerangriffe, UKMTO"
     },
     {
       "icon": "barrel",
       "titel": "Saudi-Infrastruktur",
-      "text": "Houthi-Drohungen, Ghawar-Berichte"
+      "text": "Huthi-Angriffe, Jeddah, Ostprovinz"
     },
     {
       "icon": "bank",
       "titel": "OPEC+ / Irak",
-      "text": "Aussetzung, Kapazitätsstreit bis März"
+      "text": "Austritt, Quote 5,9 Mio. b/d"
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 88/93 $ • WTI 80/85 $ (Orientierungszonen)"
+      "text": "Brent 91/97 $ • WTI 83/89 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Montag bei 90,44 $, WTI bei 82,40 $.\nIrak-Streit belastet, Saudi-Risiko stützt.",
-  "quellen": "Quellen: StockNow (30.11.) • OilPrice.com (30.11.) • Airnews (01.12.) • FinScans (01.12.)\nPreisvergleich: Schluss 30.11. vs. 27.11. (Brent Feb.-Kontrakt) • Stand 01.12.",
+  "einschaetzung": "Brent schloss Dienstag bei 94,79 $, WTI bei 86,41 $.\nMinenrisiko am Golf stützt, Irak-Streit bremst.",
+  "quellen": "Quellen: US News America (01.12.) • BigGo (01.12.) • FinScans (02.12.) • Aktiencheck (01.12.)\nPreisvergleich: Schluss 01.12. vs. 30.11. (Brent Feb.-Kontrakt) • Stand 02.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "same",
-      "text": "Saudi-Angriffe weiter unbestätigt"
+      "trend": "more",
+      "text": "Minentreffer auf Tanker gemeldet"
     },
     "side": {
-      "trend": "same",
-      "text": "Kurs bleibt in der Spanne"
+      "trend": "less",
+      "text": "Kurs sprang aus der Spanne"
     },
     "down": {
-      "trend": "more",
-      "text": "Irak erwägt OPEC+-Aussetzung"
+      "trend": "same",
+      "text": "Überschuss-Signale halten an"
     }
   }
 }
