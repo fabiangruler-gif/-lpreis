@@ -1,0 +1,1 @@
+edge | Ersatzstimme, weil: elevenlabs: ElevenLabs-Fehler 401: {"detail":{"type":"invalid_request","code":"quota_exceeded","message":"This request exceeds your quota of 10000. You have 34 credits remaining, while 56 credits are required for this request.","status":"quota_exceeded","request_id":"a256fca8bdb73af2a38b380431aab602"}}
