@@ -78,7 +78,7 @@ Status: neu
 - Nachfrage schrumpft 2026, Folgen für die Wirtschaft
 
 ## Wusstest du dass Öl in Deutschland gefördert wird
-Status: neu
+Status: geplant
 - bestehen Projekte
 - geplante Projekte (laut BVEG-Jahresbericht 2025 keine neuen genannt, vor Veröffentlichung nachrecherchieren)
 - Förderung 2025: rund 1,55 Mio. Tonnen, 2024 waren es 1,63 Mio. (ca. 4 % weniger)
