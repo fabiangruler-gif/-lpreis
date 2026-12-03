@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name  "story-bot"
           git config user.email "story-bot@users.noreply.github.com"
-          git add out/reels
+          git add out/reels reels
           git commit -m "Reel-Vorschau: ${{ inputs.slug }}" || echo "Keine Änderung"
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push
