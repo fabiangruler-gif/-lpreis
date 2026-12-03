@@ -1,0 +1,94 @@
+{
+  "titel": "Wusstest du, dass Öl in Deutschland gefördert wird?",
+  "ziel_sekunden": 27,
+  "cover": {
+    "titel": "Wird in *Deutschland* Öl gefördert?",
+    "emoji": "🛢️",
+    "zahl": "2 %",
+    "einheit": "des Ölbedarfs kommen aus eigener Förderung"
+  },
+  "slides": [
+    {
+      "typ": "hook",
+      "titel": "Deutschland fördert *eigenes Öl*",
+      "sub": "Aber nur für rund 2 % des Bedarfs.",
+      "sprech": "Wusstest du, dass in Deutschland selbst Öl gefördert wird?"
+    },
+    {
+      "typ": "stat",
+      "emoji": "🛢️",
+      "label": "Förderung 2025",
+      "name": "Deutschland",
+      "wert": "1,55 Mio. t",
+      "einheit": "Rohöl im Jahr",
+      "note": "Rund 4 % weniger als 2024",
+      "sprech": "Rund eins Komma fünf Millionen Tonnen Rohöl pro Jahr, vier Prozent weniger als 2024."
+    },
+    {
+      "typ": "compare",
+      "a": {
+        "emoji": "🇩🇪",
+        "label": "Eigene Förderung",
+        "name": "Inland",
+        "wert": "2 %",
+        "einheit": "des Ölbedarfs"
+      },
+      "b": {
+        "emoji": "🌍",
+        "label": "Der Rest",
+        "name": "Import",
+        "wert": "98 %",
+        "einheit": "kommen aus dem Ausland"
+      },
+      "foot": "Anteil am Verbrauch 2025: rund 2 % (BVEG: 1,75 %).",
+      "sprech": "Das deckt nur rund zwei Prozent des Bedarfs. Der Rest wird importiert."
+    },
+    {
+      "typ": "list",
+      "titel": "Wo das Öl *herkommt*",
+      "foot": "Anteil an der Förderung 2025.",
+      "zeilen": [
+        {
+          "emoji": "🌊",
+          "name": "Schleswig-Holstein: 55 %"
+        },
+        {
+          "emoji": "🏭",
+          "name": "Niedersachsen: 33 %"
+        },
+        {
+          "emoji": "⛰️",
+          "name": "Rheinland-Pfalz: 8 %"
+        }
+      ],
+      "sprech": "Mehr als die Hälfte kommt aus Schleswig-Holstein, vor allem aus dem Ölfeld Mittelplate im Wattenmeer."
+    },
+    {
+      "typ": "points",
+      "titel": "Wie lange *reicht* das?",
+      "punkte": [
+        {
+          "icon": "clock",
+          "text": "Etwa 13 Jahre Reichweite"
+        },
+        {
+          "icon": "drop",
+          "text": "Reserven: rund 20 Mio. Tonnen"
+        },
+        {
+          "icon": "chart",
+          "text": "Die Förderung sinkt weiter"
+        }
+      ],
+      "sprech": "Bei heutiger Förderung reichen die Reserven rechnerisch noch etwa dreizehn Jahre."
+    },
+    {
+      "typ": "cta",
+      "titel": "Hättest du das *gedacht*?",
+      "kommentar": "Schreib es in die Kommentare!",
+      "quelle": "Quellen: BVEG-Jahresbericht 2025, LBEG Niedersachsen (Erdöl und Erdgas in Deutschland 2025, Stand 1.1.2026). Zahlen gerundet.",
+      "sprech": "Hättest du das gedacht? Schreib es in die Kommentare!"
+    }
+  ],
+  "caption": "Wusstest du, dass in Deutschland Öl gefördert wird? 🛢️\n\n2025 wurden hier rund 1,55 Mio. Tonnen Rohöl gefördert, etwa 4 % weniger als 2024. Das deckt nur rund 2 % des deutschen Bedarfs.\n\n🌊 55 % der Förderung kommen aus Schleswig-Holstein (Ölfeld Mittelplate im Wattenmeer)\n🏭 33 % aus Niedersachsen\n⏳ Die Reserven reichen bei heutiger Förderung rechnerisch noch etwa 13 Jahre\n\nHättest du das gedacht? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: BVEG-Jahresbericht 2025, LBEG Niedersachsen (Erdöl und Erdgas in Deutschland 2025, Stand 1.1.2026). Zahlen gerundet. Keine Anlageberatung.\n\n#öl #erdöl #deutschland #ölförderung #mittelplate #energie #wirtschaft #finanzen #ölpreis #wusstestdu"
+}
