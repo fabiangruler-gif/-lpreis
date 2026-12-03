@@ -68,7 +68,7 @@ Status: veröffentlicht
 - Überschuss 2027 als Chance, Lager aufzufüllen
 
 ## Russland und die Sanktionen: Wie viel Öl fließt noch?
-Status: neu
+Status: geplant
 - Sanktionen gegen Rosneft und Lukoil, Exporteinnahmen
 - Wer kauft das Öl jetzt (Indien, China)
 
