@@ -1,83 +1,83 @@
 {
-  "datum": "Donnerstag, 3. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 95,76 $: Hormus-Angriffe stützen Öl",
-  "subline": "Mittwochsschluss +1,0 %; WTI 87,57 $, US-Rohöllager +3,3 Mio. Barrel",
+  "datum": "Freitag, 4. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 92,94 $: Gewinnmitnahmen, Rekordförderung",
+  "subline": "Donnerstagsschluss -2,5 %; WTI 84,36 $, US-Förderung auf Rekord",
   "brent": {
-    "preis": "95,76",
-    "diff": "+0,97",
-    "pct": "+1,02",
-    "dir": "up"
+    "preis": "92,94",
+    "diff": "-2,39",
+    "pct": "-2,50",
+    "dir": "down"
   },
   "wti": {
-    "preis": "87,57",
-    "diff": "+1,16",
-    "pct": "+1,34",
-    "dir": "up"
+    "preis": "84,36",
+    "diff": "-2,63",
+    "pct": "-3,02",
+    "dir": "down"
   },
-  "preis_hinweis": "Schluss Mi., 02.12. • Quelle: Aktiencheck/Reuters",
+  "preis_hinweis": "Schluss Do., 03.12. • Quelle: Rigzone/Nation Thailand",
   "news": [
     {
       "icon": "chart",
-      "titel": "Brent über 95 $: Plus",
-      "text": "Futures zuletzt +1,4 % auf 96,13 $ (Brent), WTI +1,2 % auf 87,48 $ (Oilprice-Daten).",
-      "quelle": "Arbiterz",
-      "quelle_datum": "02.12.",
-      "link_anzeige": "arbiterz.com",
-      "link": "https://arbiterz.com/oil-prices-today-brent-climbs-to-96-13-wti-hits-87-48/"
-    },
-    {
-      "icon": "ship",
-      "titel": "Hormus: Minen, Saudi-Drohnen",
-      "text": "Iran meldet Explosionen auf zwei Tankern (unbestätigt); Saudis wehren Huthi-Drohnen ab.",
-      "quelle": "Aktiencheck",
-      "quelle_datum": "02.12.",
-      "link_anzeige": "aktiencheck.de",
-      "link": "https://aktiencheck.de/artikel/hormus-krise-tankerangriffe-und-saudi-drohnen-treiben-brent-auf-96-dollar-wie"
+      "titel": "Gewinnmitnahmen drücken Öl",
+      "text": "Brent -2,5 % auf 92,94 $, WTI -3 % auf 84,36 $ nach zwei Gewinntagen in dünnem Handel.",
+      "quelle": "Rigzone",
+      "quelle_datum": "03.12.",
+      "link_anzeige": "rigzone.com",
+      "link": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/"
     },
     {
       "icon": "barrel",
-      "titel": "US-Lager +3,3 Mio. Barrel",
-      "text": "Rohöllager steigen auf 422,2 Mio. Barrel; Markt blickt auf knappe Destillate.",
-      "quelle": "FinScans",
-      "quelle_datum": "02.12.",
-      "link_anzeige": "finscans.com",
-      "link": "https://finscans.com/news/2026/12/02/wti-and-brent-rally-as-oil-markets-absorb-33-million-barrel"
+      "titel": "US-Förderung: Rekord",
+      "text": "14,09 Mio. Barrel pro Tag, sechster Wochenrekord; Lager +3,3 Mio. auf 422,2 Mio.",
+      "quelle": "Nation Thailand",
+      "quelle_datum": "04.12.",
+      "link_anzeige": "nationthailand.com",
+      "link": "https://www.nationthailand.com/news/world/40074244"
+    },
+    {
+      "icon": "ship",
+      "titel": "Hormus: Minen, Ströme -61 %",
+      "text": "Drei Tanker auf Minen gelaufen; Nahost-Ölströme laut Kpler 61 % unter Oktober-Hoch.",
+      "quelle": "Aktiencheck",
+      "quelle_datum": "03.12.",
+      "link_anzeige": "aktiencheck.de",
+      "link": "https://aktiencheck.de/artikel/oelpreis-brent-rutscht-auf-rund-93-dollar-us-lager-steigen-zum-vierten-mal-in"
     },
     {
       "icon": "bank",
-      "titel": "OPEC+ vertagt Quoten 2027",
-      "text": "Politik bis Jahresende unverändert; Golf-Exporte bei rund 80 % des Vorkriegsniveaus.",
-      "quelle": "CMB News",
-      "quelle_datum": "01.12.",
-      "link_anzeige": "commodity-board.com",
-      "link": "https://commodity-board.com/oil-futures-snap-higher-as-middle-east-risk-premium-rebuilds"
+      "titel": "Überschuss 2027 erwartet",
+      "text": "Markt wägt Überangebot 2027 gegen Angriffe auf Schiffe nahe Hormus ab; Brent 93,74 $.",
+      "quelle": "Arbiterz",
+      "quelle_datum": "03.12.",
+      "link_anzeige": "arbiterz.com",
+      "link": "https://arbiterz.com/oil-prices-today-brent-drops-to-93-74-wti-slips-to-85-48"
     }
   ],
   "prognose_kurz": {
-    "label": "Seitwärts, Spanne 92–98 $",
-    "text": "Minenrisiko stützt, US-Lageraufbau bremst. Marken 92 $ und 98 $.",
+    "label": "Seitwärts, Spanne 90–96 $",
+    "text": "Angebotsdruck bremst, Hormus-Risiko stützt. Marken 90 $ und 96 $.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss",
-    "text": "Lageraufbau, Nicht-OPEC-Angebot und erholte Golf-Exporte drücken mittelfristig.",
+    "text": "Rekordförderung, Lageraufbau und erwarteter Überschuss 2027 drücken mittelfristig.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Weitere Tanker-/Saudi-Treffer bestätigt; Brent 98–101 $.",
-    "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 92–98 $.",
-    "down": "Entspannung am Golf oder Lagerbau; Brent 89–92 $."
+    "up": "Neue Tanker-/Minenmeldungen bestätigt; Brent 96–99 $.",
+    "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 90–96 $.",
+    "down": "Entspannung am Golf, Lagerbau; Brent 87–90 $."
   },
   "watch": [
     {
       "icon": "ship",
       "titel": "Hormus",
-      "text": "Minen, Tankerangriffe (unbestätigt)"
+      "text": "Minen, Tankerangriffe, Kpler-Ströme"
     },
     {
       "icon": "barrel",
-      "titel": "Saudi-Infrastruktur",
-      "text": "Huthi-Drohnen, Gasanlage im Südwesten"
+      "titel": "US-Daten",
+      "text": "Förderrekord; nächster EIA-Bericht 9.12."
     },
     {
       "icon": "bank",
@@ -87,23 +87,23 @@
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 92/98 $ • WTI 84/90 $ (Orientierungszonen)"
+      "text": "Brent 90/96 $ • WTI 82/88 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Mittwoch bei 95,76 $, WTI bei 87,57 $.\nMinenrisiko stützt, Lagerbau und Überschuss bremsen.",
-  "quellen": "Quellen: Arbiterz (02.12.) • Aktiencheck (02.12.) • FinScans (02.12.) • CMB News (01.12.)\nPreisvergleich: Schluss 02.12. vs. 01.12. (Aktiencheck/Reuters) • Stand 03.12.",
+  "einschaetzung": "Brent schloss Do. bei 92,94 $, WTI bei 84,36 $.\nRekordförderung bremst, Hormus-Risiko hält Boden.",
+  "quellen": "Quellen: Rigzone (03.12.) • Nation Thailand (04.12.) • Aktiencheck (03.12.) • Arbiterz (03.12.)\nPreisvergleich: Schluss 03.12. vs. Vortag laut Rigzone/Nation • Stand 04.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "more",
-      "text": "Neue Minen-/Drohnenmeldungen"
+      "trend": "less",
+      "text": "Angriffe weiter unbestätigt"
     },
     "side": {
       "trend": "same",
-      "text": "Kurs bleibt in der Spanne"
+      "text": "Kurs nahe Spannenmitte"
     },
     "down": {
-      "trend": "same",
-      "text": "Lagerbau bremst, Kurs aber fest"
+      "trend": "more",
+      "text": "Rekordförderung, Lager steigen"
     }
   }
 }
