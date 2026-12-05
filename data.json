@@ -1,109 +1,109 @@
 {
-  "datum": "Freitag, 4. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 92,94 $: Gewinnmitnahmen, Rekordförderung",
-  "subline": "Donnerstagsschluss -2,5 %; WTI 84,36 $, US-Förderung auf Rekord",
+  "datum": "Samstag, 5. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 91,63 $: Wochenschluss im Minus",
+  "subline": "Freitagsschluss -1,4 %; WTI 83,15 $, Überangebot 2027 belastet",
   "brent": {
-    "preis": "92,94",
-    "diff": "-2,39",
-    "pct": "-2,50",
+    "preis": "91,63",
+    "diff": "-1,31",
+    "pct": "-1,41",
     "dir": "down"
   },
   "wti": {
-    "preis": "84,36",
-    "diff": "-2,63",
-    "pct": "-3,02",
+    "preis": "83,15",
+    "diff": "-1,21",
+    "pct": "-1,43",
     "dir": "down"
   },
-  "preis_hinweis": "Schluss Do., 03.12. • Quelle: Rigzone/Nation Thailand",
+  "preis_hinweis": "Schluss Fr., 04.12. (Wochenende) • Quelle: Rigzone",
   "news": [
     {
       "icon": "chart",
-      "titel": "Gewinnmitnahmen drücken Öl",
-      "text": "Brent -2,5 % auf 92,94 $, WTI -3 % auf 84,36 $ nach zwei Gewinntagen in dünnem Handel.",
+      "titel": "Ölpreis beendet Woche tiefer",
+      "text": "Brent -1,4 % auf 91,63 $, WTI -1,4 % auf 83,15 $; US-Jobabbau, Diesel auf Tief seit Juli.",
       "quelle": "Rigzone",
-      "quelle_datum": "03.12.",
+      "quelle_datum": "04.12.",
       "link_anzeige": "rigzone.com",
-      "link": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/"
+      "link": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
     },
     {
       "icon": "barrel",
-      "titel": "US-Förderung: Rekord",
-      "text": "14,09 Mio. Barrel pro Tag, sechster Wochenrekord; Lager +3,3 Mio. auf 422,2 Mio.",
-      "quelle": "Nation Thailand",
+      "titel": "Überangebot dominiert",
+      "text": "Analysten: Angebotsplus 2027 überlagert Risiken; Brent-Open-Interest auf Tief seit 09/2024.",
+      "quelle": "Tradingpedia",
       "quelle_datum": "04.12.",
-      "link_anzeige": "nationthailand.com",
-      "link": "https://www.nationthailand.com/news/world/40074244"
+      "link_anzeige": "tradingpedia.com",
+      "link": "https://www.tradingpedia.com/2026/12/04/crude-slumps-as-oversupply-fears-eclipse-geopolitical-risks/"
     },
     {
       "icon": "ship",
-      "titel": "Hormus: Minen, Ströme -61 %",
-      "text": "Drei Tanker auf Minen gelaufen; Nahost-Ölströme laut Kpler 61 % unter Oktober-Hoch.",
-      "quelle": "Aktiencheck",
-      "quelle_datum": "03.12.",
-      "link_anzeige": "aktiencheck.de",
-      "link": "https://aktiencheck.de/artikel/oelpreis-brent-rutscht-auf-rund-93-dollar-us-lager-steigen-zum-vierten-mal-in"
+      "titel": "Hormus: Lieferungen blockiert",
+      "text": "Iranische Angriffe stören Verschiffungen; Angebot erstmals seit Kriegsbeginn über Nachfrage.",
+      "quelle": "Meridian News",
+      "quelle_datum": "04.12.",
+      "link_anzeige": "meridian.news",
+      "link": "https://meridian.news/p/7469083248167613720/"
     },
     {
       "icon": "bank",
-      "titel": "Überschuss 2027 erwartet",
-      "text": "Markt wägt Überangebot 2027 gegen Angriffe auf Schiffe nahe Hormus ab; Brent 93,74 $.",
-      "quelle": "Arbiterz",
-      "quelle_datum": "03.12.",
-      "link_anzeige": "arbiterz.com",
-      "link": "https://arbiterz.com/oil-prices-today-brent-drops-to-93-74-wti-slips-to-85-48"
+      "titel": "Vortag: Brent -2,5 %",
+      "text": "Do.-Schluss Brent 92,94 $ (-2,39 $), WTI 84,36 $ (-3 %); Basis für den Wochenvergleich.",
+      "quelle": "UrduPoint",
+      "quelle_datum": "04.12.",
+      "link_anzeige": "urdupoint.com",
+      "link": "https://www.urdupoint.com/en/business/oil-prices-fall-brent-settles-at-9294-per-2304129.html"
     }
   ],
   "prognose_kurz": {
-    "label": "Seitwärts, Spanne 90–96 $",
-    "text": "Angebotsdruck bremst, Hormus-Risiko stützt. Marken 90 $ und 96 $.",
-    "farbe": "yellow"
+    "label": "Leicht abwärts, 88–94 $",
+    "text": "Überangebot und Risk-off drücken; Hormus-Risiko stützt. Marken 88 $ und 94 $.",
+    "farbe": "red"
   },
   "prognose_mittel": {
-    "label": "Abwärts, Überschuss",
-    "text": "Rekordförderung, Lageraufbau und erwarteter Überschuss 2027 drücken mittelfristig.",
+    "label": "Abwärts, Überschuss 2027",
+    "text": "Prognosen sehen 2027 Überschuss; Spanne 60–150 $ je nach Iran-Lage.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Neue Tanker-/Minenmeldungen bestätigt; Brent 96–99 $.",
-    "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 90–96 $.",
-    "down": "Entspannung am Golf, Lagerbau; Brent 87–90 $."
+    "up": "Neue Tankerangriffe bestätigt; Brent 94–97 $.",
+    "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 89–94 $.",
+    "down": "Schwache US-Daten, Lageraufbau; Brent 85–89 $."
   },
   "watch": [
     {
       "icon": "ship",
       "titel": "Hormus",
-      "text": "Minen, Tankerangriffe, Kpler-Ströme"
+      "text": "Angriffe auf Tanker, Verschiffungen"
     },
     {
       "icon": "barrel",
       "titel": "US-Daten",
-      "text": "Förderrekord; nächster EIA-Bericht 9.12."
+      "text": "EIA-Lagerbericht 9.12.; Förderrekord"
     },
     {
       "icon": "bank",
-      "titel": "Makro-Termine",
-      "text": "US-Jobdaten Fr., Fed-Treffen 8.–9.12."
+      "titel": "Fed / Jobs",
+      "text": "Schwache Jobdaten; Fed-Treffen 8.–9.12."
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 90/96 $ • WTI 82/88 $ (Orientierungszonen)"
+      "text": "Brent 88/94 $ • WTI 80/86 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Do. bei 92,94 $, WTI bei 84,36 $.\nRekordförderung bremst, Hormus-Risiko hält Boden.",
-  "quellen": "Quellen: Rigzone (03.12.) • Nation Thailand (04.12.) • Aktiencheck (03.12.) • Arbiterz (03.12.)\nPreisvergleich: Schluss 03.12. vs. Vortag laut Rigzone/Nation • Stand 04.12.",
+  "einschaetzung": "Brent schloss Fr. bei 91,63 $, WTI bei 83,15 $.\nÜberangebot und Jobdaten drücken, Hormus-Risiko hält Boden.",
+  "quellen": "Quellen: Rigzone (04.12.) • Tradingpedia (04.12.) • Meridian News (04.12.) • UrduPoint (04.12.)\nPreisvergleich: Schluss 04.12. vs. Do. 03.12. (92,94 $/84,36 $) • Stand 05.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "less",
-      "text": "Angriffe weiter unbestätigt"
+      "trend": "same",
+      "text": "Angriffe gemeldet, Preis ignoriert sie"
     },
     "side": {
-      "trend": "same",
-      "text": "Kurs nahe Spannenmitte"
+      "trend": "less",
+      "text": "Kurs fällt unter die Spannenmitte"
     },
     "down": {
       "trend": "more",
-      "text": "Rekordförderung, Lager steigen"
+      "text": "Jobdaten schwach, Überangebot"
     }
   }
 }
