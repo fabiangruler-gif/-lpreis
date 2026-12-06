@@ -1,0 +1,88 @@
+{
+  "titel": "Ölpreis und Inflation: Warum alles teurer wird",
+  "ziel_sekunden": 27,
+  "slides": [
+    {
+      "typ": "hook",
+      "titel": "Warum wird *alles* teurer, wenn Öl teurer wird?",
+      "sub": "Energie treibt die Inflation.",
+      "sprech": "Warum wird alles teurer, wenn Öl teurer wird?"
+    },
+    {
+      "typ": "stat",
+      "emoji": "🔥",
+      "label": "Energie im November",
+      "name": "Deutschland",
+      "wert": "+9,6 %",
+      "einheit": "zum Vorjahresmonat",
+      "note": "Im September waren es noch 15,1 %",
+      "sprech": "Energie kostet in Deutschland fast zehn Prozent mehr als vor einem Jahr."
+    },
+    {
+      "typ": "compare",
+      "a": {
+        "emoji": "🇩🇪",
+        "label": "Inflation Nov.",
+        "name": "Deutschland",
+        "wert": "2,6 %",
+        "einheit": "Vorjahresvergleich"
+      },
+      "b": {
+        "emoji": "🇪🇺",
+        "label": "Inflation Nov.",
+        "name": "Euroraum",
+        "wert": "3,7 %",
+        "einheit": "Vorjahresvergleich"
+      },
+      "foot": "Euroraum: Energie sogar +18,1 %.",
+      "sprech": "Im Euroraum liegt die Inflation bei dreikommasieben Prozent, in Deutschland bei zweikommasechs."
+    },
+    {
+      "typ": "list",
+      "titel": "Die *Energie-Teuerung* sinkt",
+      "foot": "Energie, Deutschland, zum Vorjahresmonat.",
+      "zeilen": [
+        {
+          "emoji": "📅",
+          "name": "September: +15,1 %"
+        },
+        {
+          "emoji": "📅",
+          "name": "Oktober: +12,7 %"
+        },
+        {
+          "emoji": "📅",
+          "name": "November: +9,6 %"
+        }
+      ],
+      "sprech": "Zum Glück sinkt der Druck: Von fünfzehn Prozent im September auf knapp zehn im November."
+    },
+    {
+      "typ": "points",
+      "titel": "Wie Öl *Preise* treibt",
+      "punkte": [
+        {
+          "icon": "drop",
+          "text": "Sprit und Heizöl kosten mehr"
+        },
+        {
+          "icon": "globe",
+          "text": "Transport verteuert Waren"
+        },
+        {
+          "icon": "euro",
+          "text": "Firmen geben Kosten weiter"
+        }
+      ],
+      "sprech": "Teures Öl verteuert Sprit, Heizen und Transport, und Firmen reichen das weiter."
+    },
+    {
+      "typ": "cta",
+      "titel": "Spürst du die *Inflation* an der Tankstelle?",
+      "kommentar": "Schreib es in die Kommentare!",
+      "quelle": "Quellen: Destatis (30.11.2026), Eurostat Flash-Schätzung (1.12.2026). Zahlen gerundet.",
+      "sprech": "Spürst du die Inflation an der Tankstelle? Schreib es in die Kommentare!"
+    }
+  ],
+  "caption": "Warum wird alles teurer, wenn Öl teurer wird? 🛢️\n\nEnergie treibt die Inflation. Im November 2026 lagen die Energiepreise in Deutschland 9,6 % über dem Vorjahresmonat. Im September waren es noch 15,1 %, im Oktober 12,7 %.\n\nDie Zahlen:\n🇩🇪 Inflation Deutschland (November): 2,6 %, Oktober 2,8 %\n🇪🇺 Inflation Euroraum (November): 3,7 %, Energie +18,1 %\n\nWarum Öl so durchschlägt:\n⛽ Sprit und Heizöl werden teurer\n🚚 Transport verteuert Waren\n💶 Firmen geben Kosten weiter\n\nSpürst du die Inflation an der Tankstelle? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Destatis (vorläufige Werte, 30.11.2026), Eurostat Flash-Schätzung (1.12.2026). Zahlen gerundet. Keine Anlageberatung.\n\n#inflation #ölpreis #energie #spritpreise #heizöl #destatis #eurostat #wirtschaft #finanzen #preise"
+}
