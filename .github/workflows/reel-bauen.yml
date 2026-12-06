@@ -1,11 +1,17 @@
 name: Reel bauen
 
 on:
+  # Automatisch: Wird eine Spec in reels/specs/ per Push neu angelegt oder geändert, wird sie gebaut.
+  push:
+    branches: [main]
+    paths:
+      - 'reels/specs/*.json'
   workflow_dispatch:
     inputs:
       slug:
         description: 'Name der Spec-Datei in reels/specs (ohne .json)'
-        required: true
+        required: false
+        default: ''
       stimme:
         description: 'Stimme erzwingen: elevenlabs, edge oder piper (leer = automatisch: ElevenLabs, bei Problemen kostenlose Ersatzstimme)'
         required: false
@@ -18,11 +24,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: reel-bauen
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -38,12 +50,26 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ inputs.voice }}
           TTS_PROVIDER: ${{ inputs.stimme }}
-        run: python3 reels/build_reel.py "${{ inputs.slug }}"
+          INPUT_SLUG: ${{ inputs.slug }}
+        run: |
+          if [ -n "$INPUT_SLUG" ]; then
+            SLUGS="$INPUT_SLUG"
+          else
+            # Push: geänderte/neue Specs des letzten Commits
+            SLUGS=$(git diff --name-only --diff-filter=AM HEAD^ HEAD -- 'reels/specs/*.json' | xargs -r -n1 basename | sed 's/\.json$//')
+          fi
+          [ -n "$SLUGS" ] || { echo "Keine Spec zu bauen."; exit 0; }
+          for s in $SLUGS; do
+            echo "Baue $s"
+            python3 reels/build_reel.py "$s"
+          done
       - name: Vorschau ins Repo legen
+        env:
+          INPUT_SLUG: ${{ inputs.slug }}
         run: |
           git config user.name  "story-bot"
           git config user.email "story-bot@users.noreply.github.com"
           git add out/reels reels
-          git commit -m "Reel-Vorschau: ${{ inputs.slug }}" || echo "Keine Änderung"
+          git commit -m "Reel-Vorschau: ${INPUT_SLUG:-automatisch}" || echo "Keine Änderung"
           git pull --rebase --autostash origin main
           git push
