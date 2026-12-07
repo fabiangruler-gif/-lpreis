@@ -1,7 +1,7 @@
 {
-  "datum": "Samstag, 5. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 91,63 $: Wochenschluss im Minus",
-  "subline": "Freitagsschluss -1,4 %; WTI 83,15 $, Überangebot 2027 belastet",
+  "datum": "Montag, 7. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 91,63 $: Wochenstart nach Minus-Freitag",
+  "subline": "Fr.-Schluss -1,4 %; WTI 83,15 $, KI-Risikoscheu und US-Lager drücken",
   "brent": {
     "preis": "91,63",
     "diff": "-1,31",
@@ -14,43 +14,43 @@
     "pct": "-1,43",
     "dir": "down"
   },
-  "preis_hinweis": "Schluss Fr., 04.12. (Wochenende) • Quelle: Rigzone",
+  "preis_hinweis": "Schluss Fr., 04.12. (Wochenstart) • Quelle: Xinhua/Newsquawk",
   "news": [
     {
       "icon": "chart",
-      "titel": "Ölpreis beendet Woche tiefer",
-      "text": "Brent -1,4 % auf 91,63 $, WTI -1,4 % auf 83,15 $; US-Jobabbau, Diesel auf Tief seit Juli.",
-      "quelle": "Rigzone",
-      "quelle_datum": "04.12.",
-      "link_anzeige": "rigzone.com",
-      "link": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
-    },
-    {
-      "icon": "barrel",
-      "titel": "Überangebot dominiert",
-      "text": "Analysten: Angebotsplus 2027 überlagert Risiken; Brent-Open-Interest auf Tief seit 09/2024.",
-      "quelle": "Tradingpedia",
-      "quelle_datum": "04.12.",
-      "link_anzeige": "tradingpedia.com",
-      "link": "https://www.tradingpedia.com/2026/12/04/crude-slumps-as-oversupply-fears-eclipse-geopolitical-risks/"
+      "titel": "Ölpreis schließt tiefer",
+      "text": "Brent -1,4 % auf 91,63 $, WTI -1,4 % auf 83,15 $; Jan.-/Feb.-Kontrakte, NYMEX/ICE.",
+      "quelle": "The Star (Xinhua)",
+      "quelle_datum": "05.12.",
+      "link_anzeige": "thestar.com.my",
+      "link": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"
     },
     {
       "icon": "ship",
-      "titel": "Hormus: Lieferungen blockiert",
-      "text": "Iranische Angriffe stören Verschiffungen; Angebot erstmals seit Kriegsbeginn über Nachfrage.",
-      "quelle": "Meridian News",
+      "titel": "IRGC: Hormus geschlossen",
+      "text": "Minen-Meldungen; Diplomatie (Islamabad, Vance) dämpft, KI-Risikoscheu belastet Kurs.",
+      "quelle": "Newsquawk",
       "quelle_datum": "04.12.",
-      "link_anzeige": "meridian.news",
-      "link": "https://meridian.news/p/7469083248167613720/"
+      "link_anzeige": "newsquawk.com",
+      "link": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl"
     },
     {
       "icon": "bank",
-      "titel": "Vortag: Brent -2,5 %",
-      "text": "Do.-Schluss Brent 92,94 $ (-2,39 $), WTI 84,36 $ (-3 %); Basis für den Wochenvergleich.",
-      "quelle": "UrduPoint",
+      "titel": "OPEC+ vertagt 2027-Ziele",
+      "text": "US-Lager +3,3 Mio. Barrel (4. Anstieg); Nahost-Exporte bei 81 % des Vorkriegsniveaus.",
+      "quelle": "Morningstar (Dow Jones)",
       "quelle_datum": "04.12.",
-      "link_anzeige": "urdupoint.com",
-      "link": "https://www.urdupoint.com/en/business/oil-prices-fall-brent-settles-at-9294-per-2304129.html"
+      "link_anzeige": "morningstar.com",
+      "link": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
+    },
+    {
+      "icon": "barrel",
+      "titel": "US-Förderrekord 14,1 Mio. b/d",
+      "text": "Sechste Rekordwoche; IEA sieht Überschuss ab Q4; SPR auf Tief seit 1982.",
+      "quelle": "Political.org",
+      "quelle_datum": "04.12.",
+      "link_anzeige": "political.org",
+      "link": "https://political.org/2026/12/04/oil-prices-extend-decline-as-rising-us-supply-offsets-middle-east-disruptions/"
     }
   ],
   "prognose_kurz": {
@@ -60,29 +60,29 @@
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "Prognosen sehen 2027 Überschuss; Spanne 60–150 $ je nach Iran-Lage.",
+    "text": "IEA sieht Überschuss bis 2027; Spanne hängt an Iran-Lage und OPEC+.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Neue Tankerangriffe bestätigt; Brent 94–97 $.",
+    "up": "Neue Tankerangriffe/Minen bestätigt; Brent 94–97 $.",
     "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 89–94 $.",
-    "down": "Schwache US-Daten, Lageraufbau; Brent 85–89 $."
+    "down": "Lageraufbau, KI-Risikoscheu, Gespräche; Brent 85–89 $."
   },
   "watch": [
     {
       "icon": "ship",
       "titel": "Hormus",
-      "text": "Angriffe auf Tanker, Verschiffungen"
+      "text": "IRGC-Drohungen, Minen, Tanker"
     },
     {
       "icon": "barrel",
-      "titel": "US-Daten",
-      "text": "EIA-Lagerbericht 9.12.; Förderrekord"
+      "titel": "EIA-Bericht",
+      "text": "Mi. 9.12.: fünfter Lageraufbau?"
     },
     {
       "icon": "bank",
-      "titel": "Fed / Jobs",
-      "text": "Schwache Jobdaten; Fed-Treffen 8.–9.12."
+      "titel": "Fed / OPEC+",
+      "text": "FOMC-Woche, US-CPI; OPEC+ 2027"
     },
     {
       "icon": "chart",
@@ -90,20 +90,20 @@
       "text": "Brent 88/94 $ • WTI 80/86 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Fr. bei 91,63 $, WTI bei 83,15 $.\nÜberangebot und Jobdaten drücken, Hormus-Risiko hält Boden.",
-  "quellen": "Quellen: Rigzone (04.12.) • Tradingpedia (04.12.) • Meridian News (04.12.) • UrduPoint (04.12.)\nPreisvergleich: Schluss 04.12. vs. Do. 03.12. (92,94 $/84,36 $) • Stand 05.12.",
+  "einschaetzung": "Brent schloss Fr. bei 91,63 $, WTI bei 83,15 $.\nÜberangebot drückt, Hormus-Risiko hält den Boden.",
+  "quellen": "Quellen: The Star (05.12.) • Newsquawk (04.12.) • Morningstar (04.12.) • Political.org (04.12.)\nPreisvergleich: Schluss 04.12. vs. Do. 03.12. (92,94 $/84,36 $) • Stand 07.12.",
   "szenarien_vergleich": {
     "up": {
       "trend": "same",
-      "text": "Angriffe gemeldet, Preis ignoriert sie"
+      "text": "Hormus-Drohung, Kurs reagiert kaum"
     },
     "side": {
-      "trend": "less",
-      "text": "Kurs fällt unter die Spannenmitte"
+      "trend": "same",
+      "text": "Keine Wochenend-Handelsdaten"
     },
     "down": {
-      "trend": "more",
-      "text": "Jobdaten schwach, Überangebot"
+      "trend": "same",
+      "text": "Diplomatie-Signale, Lager im Plus"
     }
   }
 }
