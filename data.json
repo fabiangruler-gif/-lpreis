@@ -1,109 +1,109 @@
 {
-  "datum": "Montag, 7. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 91,63 $: Wochenstart nach Minus-Freitag",
-  "subline": "Fr.-Schluss -1,4 %; WTI 83,15 $, KI-Risikoscheu und US-Lager drücken",
+  "datum": "Dienstag, 8. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 89,89 $: Dritter Verlusttag in Folge",
+  "subline": "Mo.-Schluss -1,9 %; WTI 81,59 $, Überschuss und Aramco-Preise drücken",
   "brent": {
-    "preis": "91,63",
-    "diff": "-1,31",
-    "pct": "-1,41",
+    "preis": "89,89",
+    "diff": "-1,74",
+    "pct": "-1,90",
     "dir": "down"
   },
   "wti": {
-    "preis": "83,15",
-    "diff": "-1,21",
-    "pct": "-1,43",
+    "preis": "81,59",
+    "diff": "-1,56",
+    "pct": "-1,88",
     "dir": "down"
   },
-  "preis_hinweis": "Schluss Fr., 04.12. (Wochenstart) • Quelle: Xinhua/Newsquawk",
+  "preis_hinweis": "Schluss Mo., 07.12. • Quelle: Reuters/The Circuitry",
   "news": [
     {
       "icon": "chart",
       "titel": "Ölpreis schließt tiefer",
-      "text": "Brent -1,4 % auf 91,63 $, WTI -1,4 % auf 83,15 $; Jan.-/Feb.-Kontrakte, NYMEX/ICE.",
-      "quelle": "The Star (Xinhua)",
-      "quelle_datum": "05.12.",
-      "link_anzeige": "thestar.com.my",
-      "link": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"
+      "text": "Brent -1,9 % auf 89,89 $, WTI -1,9 % auf 81,59 $; dritter Verlusttag in Folge.",
+      "quelle": "The Circuitry",
+      "quelle_datum": "07.12.",
+      "link_anzeige": "thecircuitry.to",
+      "link": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8159-and-brent-at-8989"
     },
     {
       "icon": "ship",
-      "titel": "IRGC: Hormus geschlossen",
-      "text": "Minen-Meldungen; Diplomatie (Islamabad, Vance) dämpft, KI-Risikoscheu belastet Kurs.",
-      "quelle": "Newsquawk",
-      "quelle_datum": "04.12.",
-      "link_anzeige": "newsquawk.com",
-      "link": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl"
+      "titel": "Tanker-Angriffe, Preis ruhig",
+      "text": "Sechs Tanker in 48 h vor den VAE getroffen; Iran: USA müssen Hormus öffnen.",
+      "quelle": "Business Times (Reuters)",
+      "quelle_datum": "07.12.",
+      "link_anzeige": "longbridge.com",
+      "link": "https://longbridge.com/en/news/307996841"
     },
     {
       "icon": "bank",
-      "titel": "OPEC+ vertagt 2027-Ziele",
-      "text": "US-Lager +3,3 Mio. Barrel (4. Anstieg); Nahost-Exporte bei 81 % des Vorkriegsniveaus.",
-      "quelle": "Morningstar (Dow Jones)",
-      "quelle_datum": "04.12.",
-      "link_anzeige": "morningstar.com",
-      "link": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
+      "titel": "OPEC+ hält Quoten 2027",
+      "text": "Fördergrenzen bleiben; Aramco senkt Januar-Preise für Asien, Brent tiefster seit 24.11.",
+      "quelle": "WTBX",
+      "quelle_datum": "08.12.",
+      "link_anzeige": "wtbx.com",
+      "link": "https://wtbx.com/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/"
     },
     {
       "icon": "barrel",
-      "titel": "US-Förderrekord 14,1 Mio. b/d",
-      "text": "Sechste Rekordwoche; IEA sieht Überschuss ab Q4; SPR auf Tief seit 1982.",
-      "quelle": "Political.org",
-      "quelle_datum": "04.12.",
-      "link_anzeige": "political.org",
-      "link": "https://political.org/2026/12/04/oil-prices-extend-decline-as-rising-us-supply-offsets-middle-east-disruptions/"
+      "titel": "Markt stumpf gegen Angriffe",
+      "text": "Tankerbrände kaum noch preisbewegend; Förderung 2,4 Mio. b/d unter Quote.",
+      "quelle": "OilPrice.com",
+      "quelle_datum": "01.12.",
+      "link_anzeige": "oilprice.com",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Markets-Have-Become-Dangerously-Comfortable-With-Tanker-Attacks.amp.html"
     }
   ],
   "prognose_kurz": {
-    "label": "Leicht abwärts, 88–94 $",
-    "text": "Überangebot und Risk-off drücken; Hormus-Risiko stützt. Marken 88 $ und 94 $.",
+    "label": "Leicht abwärts, 87–92 $",
+    "text": "Überschuss und Aramco-Preissenkung drücken; Hormus-Risiko stützt. Marken 87 $ und 92 $.",
     "farbe": "red"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "IEA sieht Überschuss bis 2027; Spanne hängt an Iran-Lage und OPEC+.",
+    "text": "Golf-Exporte nahe Vorkriegsniveau, Überschuss 2027 erwartet; Hormus bleibt Risiko.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Neue Tankerangriffe/Minen bestätigt; Brent 94–97 $.",
-    "side": "Risikoprämie und Überschuss im Gleichgewicht; Brent 89–94 $.",
-    "down": "Lageraufbau, KI-Risikoscheu, Gespräche; Brent 85–89 $."
+    "up": "Neue Angriffe/Sperre treiben Prämie; Brent 92–95 $.",
+    "side": "Überschuss und Hormus-Risiko im Gleichgewicht; Brent 87–92 $.",
+    "down": "Lageraufbau, Diplomatie, mehr Exporte; Brent 83–87 $."
   },
   "watch": [
     {
       "icon": "ship",
       "titel": "Hormus",
-      "text": "IRGC-Drohungen, Minen, Tanker"
+      "text": "Angriffe, Minen, Iran-USA-Patt"
     },
     {
       "icon": "barrel",
       "titel": "EIA-Bericht",
-      "text": "Mi. 9.12.: fünfter Lageraufbau?"
+      "text": "Mi. 9.12.: Lagerbestände"
     },
     {
       "icon": "bank",
       "titel": "Fed / OPEC+",
-      "text": "FOMC-Woche, US-CPI; OPEC+ 2027"
+      "text": "FOMC-Woche; Quoten bis 2027"
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 88/94 $ • WTI 80/86 $ (Orientierungszonen)"
+      "text": "Brent 87/92 $ • WTI 79/84 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Fr. bei 91,63 $, WTI bei 83,15 $.\nÜberangebot drückt, Hormus-Risiko hält den Boden.",
-  "quellen": "Quellen: The Star (05.12.) • Newsquawk (04.12.) • Morningstar (04.12.) • Political.org (04.12.)\nPreisvergleich: Schluss 04.12. vs. Do. 03.12. (92,94 $/84,36 $) • Stand 07.12.",
+  "einschaetzung": "Brent schloss Mo. bei 89,89 $, WTI bei 81,59 $.\nÜberschuss drückt, Hormus-Risiko hält den Boden.",
+  "quellen": "Quellen: The Circuitry (07.12.) • Business Times/Reuters (07.12.) • WTBX (08.12.) • OilPrice (01.12.)\nPreisvergleich: Schluss 07.12. vs. Fr. 04.12. (91,63 $/83,15 $) • Stand 08.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "same",
-      "text": "Hormus-Drohung, Kurs reagiert kaum"
+      "trend": "less",
+      "text": "Angriffe kaum preiswirksam"
     },
     "side": {
       "trend": "same",
-      "text": "Keine Wochenend-Handelsdaten"
+      "text": "Saxo: Range bis Dezember"
     },
     "down": {
-      "trend": "same",
-      "text": "Diplomatie-Signale, Lager im Plus"
+      "trend": "more",
+      "text": "Dritter Verlusttag, Lager steigen"
     }
   }
 }
