@@ -73,7 +73,7 @@ Status: veröffentlicht
 - Wer kauft das Öl jetzt (Indien, China)
 
 ## Ölpreis und Inflation: Warum alles teurer wird
-Status: geplant
+Status: veröffentlicht
 - Energiepreise als Teil des Preisanstiegs
 - Nachfrage schrumpft 2026, Folgen für die Wirtschaft
 
