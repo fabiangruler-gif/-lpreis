@@ -137,3 +137,17 @@ Status: veröffentlicht
 Typ: Reel
 - Dividende von Shell, Chevron, Exxon, Petrobras
 - Wie viele Aktien nötig, um 150 € Sprit im Monat zu bezahlen
+
+## Wie viel Öl fließt in die Entwicklungsländer?
+Status: neu
+Typ: Reel
+- Top-Verbraucherländer
+- Chart über die jährliche Steigerung am Beispiel Indien
+- Trend: China und Indien wachsen
+
+## Wie funktioniert eine Raffinerie?
+Status: neu
+Typ: Reel
+- Funktion, Menge, Kosten
+- Wo sind Raffinerien, Länder, Kontinents vergleich?
+- 
