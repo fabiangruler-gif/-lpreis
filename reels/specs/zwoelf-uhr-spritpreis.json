@@ -1,0 +1,88 @@
+{
+  "titel": "Morgens teuer, abends billig? Der Spritpreis-Trick",
+  "ziel_sekunden": 27,
+  "slides": [
+    {
+      "typ": "hook",
+      "titel": "Du tankst um *11:59*, dein Nachbar um *12:01*",
+      "sub": "Der Unterschied: bis zu 18 Cent pro Liter.",
+      "sprech": "Du tankst um elf Uhr neunundfünfzig, dein Nachbar um zwölf Uhr eins."
+    },
+    {
+      "typ": "stat",
+      "emoji": "🕛",
+      "label": "Preissprung um 12 Uhr",
+      "name": "Super E10",
+      "wert": "14,6 Cent",
+      "einheit": "pro Liter, im Schnitt",
+      "note": "ADAC-Auswertung Mai 2026, über 14.000 Tankstellen",
+      "sprech": "Ab zwölf Uhr steigt E10 im Schnitt um fast fünfzehn Cent."
+    },
+    {
+      "typ": "compare",
+      "a": {
+        "emoji": "⛽",
+        "label": "Sprung um 12 Uhr",
+        "name": "Super E10",
+        "wert": "14,6 ct",
+        "einheit": "pro Liter"
+      },
+      "b": {
+        "emoji": "🛢️",
+        "label": "Sprung um 12 Uhr",
+        "name": "Diesel",
+        "wert": "18,4 ct",
+        "einheit": "pro Liter"
+      },
+      "foot": "Preise steigen nur um 12 Uhr, sinken dürfen sie jederzeit.",
+      "sprech": "Bei Diesel sind es sogar über achtzehn Cent."
+    },
+    {
+      "typ": "list",
+      "titel": "Der *Tagesverlauf*",
+      "foot": "Seit 1. April 2026 darf nur noch um 12 Uhr erhöht werden.",
+      "zeilen": [
+        {
+          "emoji": "🌅",
+          "name": "Kurz vor 12 Uhr: am günstigsten"
+        },
+        {
+          "emoji": "🕛",
+          "name": "Ab 12 Uhr: teuerster Zeitpunkt"
+        },
+        {
+          "emoji": "🌆",
+          "name": "Ab 17:30 Uhr: wieder unter dem Schnitt"
+        }
+      ],
+      "sprech": "Kurz vor zwölf ist es am günstigsten, ab halb sechs fällt der Preis wieder."
+    },
+    {
+      "typ": "points",
+      "titel": "So *sparst* du",
+      "punkte": [
+        {
+          "icon": "clock",
+          "text": "Gegen 11:30 Uhr tanken"
+        },
+        {
+          "icon": "euro",
+          "text": "Kurz vor 12: rund 4 Cent unter Schnitt"
+        },
+        {
+          "icon": "chart",
+          "text": "Ab 17 Uhr Preise erneut prüfen"
+        }
+      ],
+      "sprech": "Der Trick: Fahr kurz vor zwölf Uhr los und spare rund vier Cent pro Liter."
+    },
+    {
+      "typ": "cta",
+      "titel": "Wann *tankst* du?",
+      "kommentar": "Vor oder nach 12 Uhr? Schreib es in die Kommentare!",
+      "quelle": "Quellen: ADAC (Auswertung Mai 2026, Stand 11.6.2026), Finanztip (Stand 24.9.2026). Zahlen gerundet.",
+      "sprech": "Wann tankst du? Schreib es in die Kommentare!"
+    }
+  ],
+  "caption": "Du tankst um 11:59 Uhr, dein Nachbar um 12:01 Uhr. Wer zahlt mehr? ⏰⛽\n\nSeit dem 1. April 2026 dürfen Tankstellen ihre Preise nur noch einmal täglich um 12 Uhr erhöhen. Senken dürfen sie jederzeit. Die Folge laut ADAC-Auswertung für Mai 2026 (über 14.000 Tankstellen):\n\n🕛 Um 12 Uhr springt Super E10 im Schnitt um 14,6 Cent pro Liter, Diesel um 18,4 Cent.\n🌅 Kurz vor 12 Uhr ist es am günstigsten: etwa 3,7 Cent (E10) bzw. 4,3 Cent (Diesel) unter dem Tagesdurchschnitt.\n🌆 Ab etwa 17:30 Uhr liegen die Preise wieder unter dem Schnitt.\n\nWann tankst du? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: ADAC (Auswertung Mai 2026, Stand 11.6.2026), Finanztip (Stand 24.9.2026). Zahlen gerundet. Keine Anlageberatung.\n\n#spritpreis #tanken #benzin #diesel #12uhrregel #adac #spartipps #ölpreis #wirtschaft #autofahrer"
+}
