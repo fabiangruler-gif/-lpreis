@@ -151,3 +151,73 @@ Typ: Reel
 - Funktion, Menge, Kosten
 - Wo sind Raffinerien, Länder, Kontinents vergleich?
 - 
+
+## Brent oder WTI: Welcher Ölpreis ist gemeint?
+Status: neu
+Typ: Reel
+- Brent (Nordsee) vs. WTI (USA): zwei Sorten, zwei Preise
+- Aktuellen Abstand in Dollar am Tag der Veröffentlichung einsetzen
+- Warum Brent für Europa die Referenz ist
+
+## Warum ist Öl in Dollar bepreist?
+Status: neu
+Typ: Reel
+- Petrodollar: Ölhandel läuft fast weltweit in US-Dollar
+- Seit wann (70er Jahre), vor Veröffentlichung nachrecherchieren
+- Was das für Länder mit schwacher Währung bedeutet
+
+## Was kostet ein Liter Rohöl wirklich?
+Status: neu
+Typ: Reel
+- Aktuellen Brent-Preis durch 159 Liter teilen (Cent pro Liter)
+- Vergleich: Wasser im Supermarkt, Mineralwasser, Spritpreis an der Zapfsäule
+- Hook: "Rohöl ist billiger als Mineralwasser"
+
+## Wie viel Öl steckt in einem Auto-Leben?
+Status: neu
+Typ: Reel
+- Verbrauch bei durchschnittlicher Laufleistung (Zahlen vor Veröffentlichung recherchieren)
+- Plus Öl für Reifen, Kunststoff, Lack
+- Vergleich: Elektroauto
+
+## Kunststoff, Kosmetik, Medikamente: Wo überall Öl drinsteckt
+Status: neu
+Typ: Reel
+- Anteil des Öls, der nicht verbrannt wird (Petrochemie, IEA-Zahl recherchieren)
+- Überraschende Alltagsprodukte
+- Warum Öl mehr ist als Sprit
+
+## Wie lange bleibt Öl noch wichtig? Elektroautos und die Ölnachfrage
+Status: neu
+Typ: Reel
+- Anteil E-Autos an Neuzulassungen 2026 (KBA/ACEA recherchieren)
+- Wie viel Ölnachfrage ein E-Auto ersetzt
+- IEA-Prognose zum Nachfrage-Höhepunkt
+
+## Die größten Ölfunde der Geschichte
+Status: neu
+Typ: Reel
+- Ghawar (Saudi-Arabien), größtes Feld der Welt
+- Förderung pro Tag, Alter des Feldes (recherchieren)
+- Vergleich: Mittelplate in Deutschland
+
+## Warum die USA plötzlich größter Ölproduzent sind
+Status: neu
+Typ: Reel
+- Fracking und Schieferöl
+- Förderung in Millionen Barrel pro Tag (EIA, aktuell recherchieren)
+- Vom Importeur zum Exporteur
+
+## Wer hat die niedrigsten Förderkosten der Welt?
+Status: neu
+Typ: Reel
+- Saudi-Arabien vs. USA-Schiefer vs. Nordsee: Kosten pro Barrel
+- Ab welchem Preis lohnt sich Fracking nicht mehr
+- Warum die Saudis den Preis drücken können
+
+## Tanker, Pipelines, Raffinerien: Der Weg vom Öl zur Zapfsäule
+Status: neu
+Typ: Reel
+- Stationen vom Bohrloch bis zur Tankstelle
+- Wie lange dauert die Reise
+- Wo Deutschland raffiniert (Schwedt, Karlsruhe, Gelsenkirchen), vor Veröffentlichung prüfen
