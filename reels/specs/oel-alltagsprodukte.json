@@ -1,93 +1,93 @@
 {
- "titel": "Kunststoff, Kosmetik, Medikamente: Wo überall Öl drinsteckt",
- "ziel_sekunden": 27,
- "slides": [
-  {
-   "typ": "hook",
-   "titel": "Nicht jedes Barrel Öl wird *getankt*",
-   "sub": "Es steckt in deinem Alltag.",
-   "sprech": "Nicht jedes Barrel Öl landet im Tank."
-  },
-  {
-   "typ": "stat",
-   "emoji": "🧪",
-   "label": "Petrochemie, 2025",
-   "name": "Weltweite Ölnachfrage",
-   "wert": "16 %",
-   "einheit": "gehen in Chemie und Kunststoffe",
-   "note": "Laut IEA, Tendenz steigend",
-   "sprech": "Rund sechzehn Prozent der weltweiten Ölnachfrage gehen in die Chemie."
-  },
-  {
-   "typ": "list",
-   "titel": "Hier steckt *Öl* drin",
-   "foot": "Rohstoffe aus Erdöl: Kunststoffe, Fasern, Harze, Paraffin.",
-   "zeilen": [
+  "titel": "Kunststoff, Kosmetik, Medikamente: Wo überall Öl drinsteckt",
+  "ziel_sekunden": 27,
+  "slides": [
     {
-     "emoji": "📦",
-     "name": "Verpackungen und Haushaltswaren"
+      "typ": "hook",
+      "titel": "Nicht jedes Barrel Öl wird *getankt*",
+      "sub": "Es steckt in deinem Alltag.",
+      "sprech": "Nicht jedes Barrel Öl landet im Tank."
     },
     {
-     "emoji": "👟",
-     "name": "Kleidung und Laufschuhe"
+      "typ": "stat",
+      "emoji": "🧪",
+      "label": "Weltweit, 2025",
+      "name": "Ölnachfrage",
+      "wert": "16 %",
+      "einheit": "gehen in Chemie und Kunststoffe",
+      "note": "Laut IEA, Tendenz steigend",
+      "sprech": "Rund sechzehn Prozent der weltweiten Ölnachfrage gehen in die Chemie."
     },
     {
-     "emoji": "🧴",
-     "name": "Cremes: Paraffin ist ein Erdöl-Destillat"
+      "typ": "list",
+      "titel": "Hier steckt *Öl* drin",
+      "foot": "Rohstoffe aus Erdöl: Kunststoffe, Fasern, Harze, Paraffin.",
+      "zeilen": [
+        {
+          "emoji": "📦",
+          "name": "Verpackungen und Haushaltswaren"
+        },
+        {
+          "emoji": "👟",
+          "name": "Kleidung und Laufschuhe"
+        },
+        {
+          "emoji": "🧴",
+          "name": "Cremes: Paraffin ist ein Erdöl-Destillat"
+        },
+        {
+          "emoji": "🏥",
+          "name": "Medizintechnik und Elektronik"
+        }
+      ],
+      "sprech": "Verpackungen, Kleidung, Cremes, Medizintechnik: überall steckt Erdöl drin."
     },
     {
-     "emoji": "🏥",
-     "name": "Medizintechnik und Elektronik"
+      "typ": "compare",
+      "a": {
+        "emoji": "📈",
+        "label": "Anteil am Ölwachstum",
+        "name": "Bis 2030",
+        "wert": "> 1/3",
+        "einheit": "kommt aus der Petrochemie"
+      },
+      "b": {
+        "emoji": "🌍",
+        "label": "Anteil am Ölwachstum",
+        "name": "Bis 2050",
+        "wert": "fast 1/2",
+        "einheit": "kommt aus der Petrochemie"
+      },
+      "foot": "IEA-Prognose (Future of Petrochemicals).",
+      "sprech": "Bis zweitausenddreißig kommt über ein Drittel des Wachstums aus der Chemie."
+    },
+    {
+      "typ": "points",
+      "titel": "Warum das *wichtig* ist",
+      "punkte": [
+        {
+          "icon": "drop",
+          "text": "Öl ist mehr als Sprit"
+        },
+        {
+          "icon": "chart",
+          "text": "Kunststoffbedarf seit 2000 fast verdoppelt"
+        },
+        {
+          "icon": "globe",
+          "text": "Chemie stützt die Ölnachfrage"
+        }
+      ],
+      "sprech": "Der Kunststoffbedarf hat sich seit zweitausend fast verdoppelt."
+    },
+    {
+      "typ": "cta",
+      "titel": "Welches Produkt *überrascht* dich?",
+      "kommentar": "Schreib es in die Kommentare!",
+      "quelle": "Quellen: IEA (2025, Future of Petrochemicals), S&P Global (8.8.2025), The Hub (21.8.2026), test.de. Zahlen gerundet.",
+      "sprech": "Welches Produkt überrascht dich? Schreib es in die Kommentare!",
+      "stil": "frage"
     }
-   ],
-   "sprech": "Verpackungen, Kleidung, Cremes, Medizintechnik: überall steckt Erdöl drin."
-  },
-  {
-   "typ": "compare",
-   "a": {
-    "emoji": "📈",
-    "label": "Anteil am Ölwachstum",
-    "name": "Bis 2030",
-    "wert": "> 1/3",
-    "einheit": "kommt aus der Petrochemie"
-   },
-   "b": {
-    "emoji": "🌍",
-    "label": "Anteil am Ölwachstum",
-    "name": "Bis 2050",
-    "wert": "fast 1/2",
-    "einheit": "kommt aus der Petrochemie"
-   },
-   "foot": "IEA-Prognose (Future of Petrochemicals).",
-   "sprech": "Bis zweitausenddreißig kommt über ein Drittel des Wachstums aus der Chemie."
-  },
-  {
-   "typ": "points",
-   "titel": "Warum das *wichtig* ist",
-   "punkte": [
-    {
-     "icon": "drop",
-     "text": "Öl ist mehr als Sprit"
-    },
-    {
-     "icon": "chart",
-     "text": "Kunststoffbedarf seit 2000 fast verdoppelt"
-    },
-    {
-     "icon": "globe",
-     "text": "Chemie stützt die Ölnachfrage"
-    }
-   ],
-   "sprech": "Der Kunststoffbedarf hat sich seit zweitausend fast verdoppelt."
-  },
-  {
-   "typ": "cta",
-   "titel": "Hättest du das *gedacht*?",
-   "kommentar": "Welches Produkt hat dich überrascht? Schreib es in die Kommentare!",
-   "quelle": "Quellen: IEA (2025, Future of Petrochemicals), S&P Global (8.8.2025), The Hub (21.8.2026), test.de. Zahlen gerundet.",
-   "sprech": "Hättest du das gedacht? Schreib es in die Kommentare!",
-   "stil": "frage"
-  }
- ],
- "caption": "Nicht jedes Barrel Öl landet im Tank! 🛢️🧪\n\nRund 16 % der weltweiten Ölnachfrage gehen laut IEA in die Petrochemie (2025). Aus Erdöl werden Kunststoffe, synthetische Fasern, Harze und Paraffin, die in Verpackungen, Kleidung, Cremes, Medizintechnik und Elektronik stecken.\n\n📈 Die IEA erwartet, dass bis 2030 mehr als ein Drittel und bis 2050 fast die Hälfte des Wachstums der Ölnachfrage aus der Petrochemie kommt. Die Kunststoffnachfrage hat sich seit 2000 nahezu verdoppelt.\n\nWelches Produkt hat dich überrascht? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: IEA (2025, Future of Petrochemicals), S&P Global (8.8.2025), The Hub (21.8.2026), test.de (Paraffin). Zahlen gerundet. Keine Anlageberatung.\n\n#öl #erdöl #kunststoff #petrochemie #kosmetik #iea #energie #wirtschaft #ölpreis #wusstest"
+  ],
+  "caption": "Nicht jedes Barrel Öl landet im Tank! 🛢️🧪\n\nRund 16 % der weltweiten Ölnachfrage gehen laut IEA in die Petrochemie (2025). Aus Erdöl werden Kunststoffe, synthetische Fasern, Harze und Paraffin, die in Verpackungen, Kleidung, Cremes, Medizintechnik und Elektronik stecken.\n\n📈 Die IEA erwartet, dass bis 2030 mehr als ein Drittel und bis 2050 fast die Hälfte des Wachstums der Ölnachfrage aus der Petrochemie kommt. Die Kunststoffnachfrage hat sich seit 2000 nahezu verdoppelt.\n\nWelches Produkt hat dich überrascht? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: IEA (2025, Future of Petrochemicals), S&P Global (8.8.2025), The Hub (21.8.2026), test.de (Paraffin). Zahlen gerundet. Keine Anlageberatung.\n\n#öl #erdöl #kunststoff #petrochemie #kosmetik #iea #energie #wirtschaft #ölpreis #wusstest"
 }
