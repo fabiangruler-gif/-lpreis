@@ -1,0 +1,1 @@
+edge | Ersatzstimme, weil: elevenlabs: ElevenLabs-Fehler 402: {"detail":{"type":"payment_required","code":"paid_plan_required","message":"Free users cannot use library voices via the API. Please upgrade your subscription to use this voice.","status":"payment_required","request_id":"7356b515187f2700db72be52e930f6c5"}}
