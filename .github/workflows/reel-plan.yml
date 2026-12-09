@@ -3,10 +3,10 @@ name: Reel veröffentlichen (Plan Di/Do/Fr/So)
 # Veröffentlicht um 09:00 (Berlin) das für den Tag vorbereitete Reel aus reels/plan.json.
 # Das Reel wird am Vortag gebaut und liegt zur Prüfung im Repo (out/reels/<slug>.mp4).
 # Status "stopp" im Plan hält es zurück. GitHub-Cron ist UTC und oft verspätet:
-# je Termin zwei Einträge (Sommer-/Winterzeit), Fenster 09-11 Uhr Berlin, doppelte Läufe fängt der Status ab.
+# je Termin zwei Einträge (Sommer-/Winterzeit), Fenster 09-21 Uhr Berlin (GitHub-Cron kam schon bis zu 11 Stunden zu spät), doppelte Läufe fängt der Status ab.
 on:
   schedule:
-    - cron: "0 7,8 * * 0,2,4,5"
+    - cron: "0 7,8,10,13 * * 0,2,4,5"
   workflow_dispatch:
     inputs:
       datum:
@@ -36,7 +36,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           H=$(TZ=Europe/Berlin date +%H)
-          case "$H" in 09|10|11) echo "go=true" >> "$GITHUB_OUTPUT";; *) echo "go=false" >> "$GITHUB_OUTPUT"; echo "Nicht im Zeitfenster (Berlin $H Uhr).";; esac
+          case "$H" in 09|10|11|12|13|14|15|16|17|18|19|20|21) echo "go=true" >> "$GITHUB_OUTPUT";; *) echo "go=false" >> "$GITHUB_OUTPUT"; echo "Nicht im Zeitfenster (Berlin $H Uhr).";; esac
 
       - uses: actions/checkout@v4
         if: steps.zeit.outputs.go == 'true'
