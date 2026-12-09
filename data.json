@@ -1,109 +1,109 @@
 {
-  "datum": "Dienstag, 8. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 89,89 $: Dritter Verlusttag in Folge",
-  "subline": "Mo.-Schluss -1,9 %; WTI 81,59 $, Überschuss und Aramco-Preise drücken",
+  "datum": "Mittwoch, 9. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 90,75 $: Erholung nach 3 Verlusttagen",
+  "subline": "Di.-Schluss +1,0 %; WTI 82,29 $, Tanker-Angriffe und Houthi-Drohne stützen",
   "brent": {
-    "preis": "89,89",
-    "diff": "-1,74",
-    "pct": "-1,90",
-    "dir": "down"
+    "preis": "90,75",
+    "diff": "+0,86",
+    "pct": "+0,96",
+    "dir": "up"
   },
   "wti": {
-    "preis": "81,59",
-    "diff": "-1,56",
-    "pct": "-1,88",
-    "dir": "down"
+    "preis": "82,29",
+    "diff": "+0,70",
+    "pct": "+0,86",
+    "dir": "up"
   },
-  "preis_hinweis": "Schluss Mo., 07.12. • Quelle: Reuters/The Circuitry",
+  "preis_hinweis": "Schluss Di., 08.12. • Quelle: Rigzone/The Circuitry",
   "news": [
     {
       "icon": "chart",
-      "titel": "Ölpreis schließt tiefer",
-      "text": "Brent -1,9 % auf 89,89 $, WTI -1,9 % auf 81,59 $; dritter Verlusttag in Folge.",
-      "quelle": "The Circuitry",
-      "quelle_datum": "07.12.",
-      "link_anzeige": "thecircuitry.to",
-      "link": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8159-and-brent-at-8989"
+      "titel": "Ölpreis dreht ins Plus",
+      "text": "Brent +1,0 % auf 90,75 $, WTI +0,9 % auf 82,29 $ nach drei Verlusttagen.",
+      "quelle": "Rigzone",
+      "quelle_datum": "08.12.",
+      "link_anzeige": "rigzone.com",
+      "link": "https://www.rigzone.com/news/wire/oil_snaps_losing_streak_amid_gulf_tensions-08-dec-2026-185266-article/"
     },
     {
       "icon": "ship",
-      "titel": "Tanker-Angriffe, Preis ruhig",
-      "text": "Sechs Tanker in 48 h vor den VAE getroffen; Iran: USA müssen Hormus öffnen.",
-      "quelle": "Business Times (Reuters)",
-      "quelle_datum": "07.12.",
-      "link_anzeige": "longbridge.com",
-      "link": "https://longbridge.com/en/news/307996841"
-    },
-    {
-      "icon": "bank",
-      "titel": "OPEC+ hält Quoten 2027",
-      "text": "Fördergrenzen bleiben; Aramco senkt Januar-Preise für Asien, Brent tiefster seit 24.11.",
-      "quelle": "WTBX",
+      "titel": "Tanker auf Minen gelaufen",
+      "text": "Vier Tanker nach Minentreffern in Hormus in Brand; LNG-Tanker bei Khasab getroffen.",
+      "quelle": "Tradingpedia (Reuters)",
       "quelle_datum": "08.12.",
-      "link_anzeige": "wtbx.com",
-      "link": "https://wtbx.com/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/"
+      "link_anzeige": "tradingpedia.com",
+      "link": "https://www.tradingpedia.com/2026/12/08/oil-weighs-hormuz-security-risks-against-rising-supply/"
     },
     {
       "icon": "barrel",
-      "titel": "Markt stumpf gegen Angriffe",
-      "text": "Tankerbrände kaum noch preisbewegend; Förderung 2,4 Mio. b/d unter Quote.",
-      "quelle": "OilPrice.com",
-      "quelle_datum": "01.12.",
-      "link_anzeige": "oilprice.com",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Markets-Have-Become-Dangerously-Comfortable-With-Tanker-Attacks.amp.html"
+      "titel": "Houthi-Drohne trifft Saudis",
+      "text": "Drohne trifft Gasanlage in Saudi-Arabien; Houthis drohen Riad. USA sanktionieren Netzwerk.",
+      "quelle": "The Circuitry",
+      "quelle_datum": "08.12.",
+      "link_anzeige": "thecircuitry.to",
+      "link": "https://thecircuitry.to/article/oil-rises-as-wti-settles-at-8229-and-brent-at-9075-mxf7uxcc"
+    },
+    {
+      "icon": "bank",
+      "titel": "CENTCOM-Treffen in London",
+      "text": "USA laden Händler und Golf-Produzenten 9.–10.12. ein, um Exporte zu steigern.",
+      "quelle": "Unbiased Headlines",
+      "quelle_datum": "08.12.",
+      "link_anzeige": "unbiasedheadlines.com",
+      "link": "https://unbiasedheadlines.com/article/centcom-invites-oil-traders-gulf-producers-and-shippers-to-london-talks"
     }
   ],
   "prognose_kurz": {
-    "label": "Leicht abwärts, 87–92 $",
-    "text": "Überschuss und Aramco-Preissenkung drücken; Hormus-Risiko stützt. Marken 87 $ und 92 $.",
-    "farbe": "red"
+    "label": "Seitwärts, 88–93 $",
+    "text": "Angriffe stützen, Überschuss und Aramco-Preise deckeln. Marken 88 $ und 93 $.",
+    "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "Golf-Exporte nahe Vorkriegsniveau, Überschuss 2027 erwartet; Hormus bleibt Risiko.",
+    "text": "Banken und IEA erwarten Überschuss; OPEC+ hält Quoten, Hormus bleibt Risiko.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Neue Angriffe/Sperre treiben Prämie; Brent 92–95 $.",
-    "side": "Überschuss und Hormus-Risiko im Gleichgewicht; Brent 87–92 $.",
-    "down": "Lageraufbau, Diplomatie, mehr Exporte; Brent 83–87 $."
+    "up": "Weitere Angriffe/Sperre treiben Prämie; Brent 93–98 $.",
+    "side": "Überschuss und Hormus-Risiko im Gleichgewicht; Brent 88–93 $.",
+    "down": "Lageraufbau, Diplomatie, mehr Exporte; Brent 84–88 $."
   },
   "watch": [
     {
       "icon": "ship",
       "titel": "Hormus",
-      "text": "Angriffe, Minen, Iran-USA-Patt"
+      "text": "Minen, Tankerbrände, Iran-USA-Patt"
     },
     {
       "icon": "barrel",
       "titel": "EIA-Bericht",
-      "text": "Mi. 9.12.: Lagerbestände"
+      "text": "Mi. 9.12.: Lager (Erw. +1,3 Mio. b)"
     },
     {
       "icon": "bank",
-      "titel": "Fed / OPEC+",
-      "text": "FOMC-Woche; Quoten bis 2027"
+      "titel": "Fed / CENTCOM",
+      "text": "FOMC-Entscheid; London-Treffen"
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 87/92 $ • WTI 79/84 $ (Orientierungszonen)"
+      "text": "Brent 88/93 $ • WTI 80/85 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Mo. bei 89,89 $, WTI bei 81,59 $.\nÜberschuss drückt, Hormus-Risiko hält den Boden.",
-  "quellen": "Quellen: The Circuitry (07.12.) • Business Times/Reuters (07.12.) • WTBX (08.12.) • OilPrice (01.12.)\nPreisvergleich: Schluss 07.12. vs. Fr. 04.12. (91,63 $/83,15 $) • Stand 08.12.",
+  "einschaetzung": "Brent schloss Di. bei 90,75 $, WTI bei 82,29 $.\nAngriffe stützen, Überschuss deckelt die Rally.",
+  "quellen": "Quellen: Rigzone (08.12.) • Tradingpedia/Reuters (08.12.) • The Circuitry (08.12.) • Unbiased Headlines (08.12.)\nPreisvergleich: Schluss 08.12. vs. Mo. 07.12. (89,89 $/81,59 $) • Stand 09.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "less",
-      "text": "Angriffe kaum preiswirksam"
+      "trend": "more",
+      "text": "Houthi-Drohne, Tanker in Brand"
     },
     "side": {
       "trend": "same",
-      "text": "Saxo: Range bis Dezember"
+      "text": "PVM: Range 88–98 $"
     },
     "down": {
-      "trend": "more",
-      "text": "Dritter Verlusttag, Lager steigen"
+      "trend": "less",
+      "text": "Preis dreht nach oben"
     }
   }
 }
