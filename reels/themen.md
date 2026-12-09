@@ -181,7 +181,7 @@ Typ: Reel
 - Vergleich: Elektroauto
 
 ## Kunststoff, Kosmetik, Medikamente: Wo überall Öl drinsteckt
-Status: neu
+Status: geplant
 Typ: Reel
 - Anteil des Öls, der nicht verbrannt wird (Petrochemie, IEA-Zahl recherchieren)
 - Überraschende Alltagsprodukte
