@@ -112,7 +112,7 @@ Typ: Karussell
 - Vergleich: Rohöl pro Liter vs. Preis an der Zapfsäule
 
 ## Morgens teuer, abends billig? Der Spritpreis-Trick
-Status: neu
+Status: geplant
 Typ: Reel
 - 12-Uhr-Regel seit 1. April 2026: Preiserhöhung nur einmal täglich um 12 Uhr
 - Preissenkungen sind jederzeit erlaubt
