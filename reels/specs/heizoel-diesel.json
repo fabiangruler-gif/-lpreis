@@ -1,0 +1,88 @@
+{
+  "titel": "Heizöl ist fast Diesel: Warum beides gleich schwankt",
+  "ziel_sekunden": 27,
+  "slides": [
+    {
+      "typ": "hook",
+      "titel": "*Heizöl* und *Diesel* sind fast dasselbe",
+      "sub": "Warum zahlst du dann so unterschiedlich?",
+      "sprech": "Heizöl und Diesel sind fast dasselbe. Warum zahlst du dann so unterschiedlich?"
+    },
+    {
+      "typ": "stat",
+      "emoji": "🛢️",
+      "label": "Energiesteuer auf Heizöl",
+      "name": "Leichtes Heizöl",
+      "wert": "6,14 Cent",
+      "einheit": "pro Liter",
+      "note": "Diesel: 33 Cent mit Tankrabatt, regulär 47 Cent",
+      "sprech": "Auf Heizöl zahlt man nur gut sechs Cent Energiesteuer pro Liter."
+    },
+    {
+      "typ": "compare",
+      "a": {
+        "emoji": "🏠",
+        "label": "Heizöl",
+        "name": "Heizöl",
+        "wert": "1,57 €",
+        "einheit": "pro Liter"
+      },
+      "b": {
+        "emoji": "⛽",
+        "label": "Tankstelle",
+        "name": "Diesel",
+        "wert": "2,06 €",
+        "einheit": "pro Liter"
+      },
+      "foot": "Heizöl: Schnitt 8. Dezember 2026. Diesel: ADAC-Schnitt 9. Dezember 2026.",
+      "sprech": "Heizöl kostet rund eins siebenundfünfzig, Diesel über zwei Euro."
+    },
+    {
+      "typ": "list",
+      "titel": "Was beide *verbindet*",
+      "foot": "Der Unterschied ist vor allem die Steuer.",
+      "zeilen": [
+        {
+          "emoji": "🏭",
+          "name": "Beide sind Mitteldestillate"
+        },
+        {
+          "emoji": "🔄",
+          "name": "Gleiche Raffineriestufe"
+        },
+        {
+          "emoji": "📈",
+          "name": "Beide folgen dem Gasölpreis"
+        }
+      ],
+      "sprech": "Beide stammen aus derselben Raffineriestufe."
+    },
+    {
+      "typ": "points",
+      "titel": "Was jetzt *zählt*",
+      "punkte": [
+        {
+          "icon": "chart",
+          "text": "Fällt Gasöl, sinken beide"
+        },
+        {
+          "icon": "clock",
+          "text": "Mit etwas Verzögerung"
+        },
+        {
+          "icon": "euro",
+          "text": "Diesel-Rabatt endet am 31.12."
+        }
+      ],
+      "sprech": "Fällt Gasöl, sinken beide. Der Dieselrabatt endet Silvester."
+    },
+    {
+      "typ": "cta",
+      "titel": "Heizt du mit *Öl* oder anders?",
+      "kommentar": "Schreib es in die Kommentare!",
+      "quelle": "Quellen: ADAC (Diesel 9.12.2026), HeizOel24/agrarwelt (Heizöl 8.12.2026), Energiesteuersätze lt. lhm-energiesteuer.de, derspritfuchs.de. Zahlen gerundet.",
+      "sprech": "Heizt du mit Öl oder anders? Schreib es in die Kommentare!"
+    }
+  ],
+  "caption": "Heizöl ist fast Diesel – warum zahlst du so unterschiedlich? 🛢️\n\nBeide sind Mitteldestillate aus derselben Raffineriestufe und folgen dem Gasölpreis. Den Unterschied macht die Steuer:\n🏠 Energiesteuer Heizöl: 6,14 Cent pro Liter\n⛽ Energiesteuer Diesel: 33 Cent mit Tankrabatt (regulär 47,04 Cent), der Rabatt endet am 31.12.2026\n💶 Heizöl rund 1,57 € pro Liter (8.12.2026), Diesel 2,062 € (ADAC, 9.12.2026)\n\nHeizt du mit Öl oder anders? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: ADAC (Diesel 9.12.2026), HeizOel24/agrarwelt (Heizöl 8.12.2026), lhm-energiesteuer.de, derspritfuchs.de. Zahlen gerundet. Keine Anlageberatung.\n\n#heizöl #diesel #spritpreise #energiesteuer #ölpreis #heizen #tankrabatt #energie #wirtschaft #finanzen"
+}
