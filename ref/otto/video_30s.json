@@ -1,7 +1,7 @@
 {
  "slug": "otto-nickesel-30s",
  "voice": "de-DE-ChristophNeural",
- "rate": "+8%",
+ "rate": "+12%",
  "szenen": [
   {
    "bild": "bild1.jpg",
@@ -10,17 +10,17 @@
   },
   {
    "bild": "bild3.jpg",
-   "text": "Ein kräftiger Elektromotor lässt sie nicken. Gemächlich, aber gnadenlos effizient.",
+   "text": "Ein Elektromotor lässt sie gemächlich nicken, aber gnadenlos effizient.",
    "info": "Motor: oft mehr als 10 PS"
   },
   {
    "bild": "bild5.jpg",
-   "text": "Unten im Bohrloch heben zwei Kugelventile das Öl Hub für Hub nach oben.",
+   "text": "Zwei Kugelventile heben das Öl Hub für Hub nach oben.",
    "info": "Zwei Kugelventile | je Hub ca. 5 bis 40 Liter"
   },
   {
    "bild": "bild8.jpg",
-   "text": "Aramco fördert für rund elf Dollar fünfzig pro Fass, inklusive Investitionen. Brent steht bei rund neunzig. Ordentlich Spielraum!",
+   "text": "Aramco fördert für rund elf Dollar fünfzig pro Fass, inklusive Investitionen. Brent steht bei neunzig. Ordentlich Spielraum!",
    "info": "Aramco 2025: 11,5 $/boe (inkl. Investitionen) | Brent 10.12.: 90,18 $"
   },
   {
