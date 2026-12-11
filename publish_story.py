@@ -88,6 +88,7 @@ def main():
     global HOST, BASE
     ap = argparse.ArgumentParser()
     ap.add_argument("--image-url", default="")
+    ap.add_argument("--video-url", default="", help="MP4 (H.264/AAC, 3-60 s, 9:16) als Video-Story statt Bild")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--check", action="store_true", help="nur prüfen, ob das Token funktioniert (veröffentlicht nichts)")
     a = ap.parse_args()
@@ -99,8 +100,8 @@ def main():
         h, i = detect_host(token, os.environ.get("IG_USER_ID"))
         print(f"Token OK ({h}, Konto-ID {i}).")
         return
-    if not a.image_url:
-        sys.exit("--image-url fehlt.")
+    if not (a.image_url or a.video_url):
+        sys.exit("--image-url oder --video-url fehlt.")
     if a.dry_run:
         BASE_D = f"https://{HOST or '<automatisch erkannt>'}/{VERSION}"
         print("DRY RUN – würde ausführen:")
@@ -109,7 +110,7 @@ def main():
         print(f"  3. POST {BASE_D}/<IG_ID>/media_publish  creation_id=<CONTAINER>")
         return
 
-    wait_for_url(a.image_url)
+    wait_for_url(a.video_url or a.image_url)
     ig_id = os.environ.get("IG_USER_ID")
     if HOST:
         if not ig_id and HOST == "graph.instagram.com":
@@ -121,7 +122,8 @@ def main():
     if not ig_id:
         sys.exit("IG_USER_ID fehlt.")
 
-    cont = call("POST", f"{BASE}/{ig_id}/media", {"media_type": "STORIES", "image_url": a.image_url, "access_token": token})["id"]
+    media = {"video_url": a.video_url} if a.video_url else {"image_url": a.image_url}
+    cont = call("POST", f"{BASE}/{ig_id}/media", {"media_type": "STORIES", **media, "access_token": token})["id"]
     print("Container:", cont)
 
     for _ in range(30):  # max. ~5 Minuten

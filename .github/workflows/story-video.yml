@@ -1,0 +1,30 @@
+name: Video als Story veröffentlichen
+
+on:
+  workflow_dispatch:
+    inputs:
+      datei:
+        description: 'Pfad zur MP4 im Repo (z. B. out/otto/otto-nickesel-30s-christoph.mp4)'
+        required: true
+      veroeffentlichen:
+        description: 'Wirklich auf Instagram veröffentlichen? (false = nur prüfen)'
+        required: true
+        default: 'false'
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Story-Video
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          test -f "${{ inputs.datei }}" || { echo "Datei fehlt: ${{ inputs.datei }}"; exit 1; }
+          URL="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/${{ inputs.datei }}"
+          if [ "${{ inputs.veroeffentlichen }}" = "true" ]; then
+            python3 publish_story.py --video-url "$URL"
+          else
+            python3 publish_story.py --video-url "$URL" --dry-run
+          fi
