@@ -9,7 +9,7 @@ Veröffentlichungstage: Di, Do, Fr, So. Status "stopp" hält ein Reel zurück (z
 import datetime, json, re, sys, zoneinfo
 
 PLAN, THEMEN = "reels/plan.json", "reels/themen.md"
-TAGE = {1, 3, 4, 6}  # Mo=0 ... So=6 -> Di, Do, Fr, So
+TAGE = {1, 3, 4, 5, 6}  # Di, Do, Fr, Sa, So (Sa nur für Sonderfälle)
 THEMEN_STATUS = {"bereit": "geplant", "veröffentlicht": "veröffentlicht"}
 
 
