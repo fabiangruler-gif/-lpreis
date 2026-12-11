@@ -1,88 +1,88 @@
 {
-  "datum": "Donnerstag, 10. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 89,70 $: Zweiwochentief nach Fed-Hike",
-  "subline": "Mi.-Schluss −1,2 %; WTI 82,01 $, US-Lager und Zinsen drücken, Hormus stützt",
+  "datum": "Freitag, 11. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 90,18 $: leichtes Plus, Hormus stützt",
+  "subline": "Do.-Schluss +0,5 %; WTI 81,91 $, Fujairah-Angriffe stützen, Lager drücken",
   "brent": {
-    "preis": "89,70",
-    "diff": "-1,05",
-    "pct": "-1,16",
-    "dir": "down"
+    "preis": "90,18",
+    "diff": "+0,48",
+    "pct": "+0,54",
+    "dir": "up"
   },
   "wti": {
-    "preis": "82,01",
-    "diff": "-0,28",
-    "pct": "-0,34",
+    "preis": "81,91",
+    "diff": "-0,10",
+    "pct": "-0,12",
     "dir": "down"
   },
-  "preis_hinweis": "Schluss Mi., 09.12. • Quelle: Rigzone/Reuters",
+  "preis_hinweis": "Schluss Do., 10.12. • Quelle: Reuters/Nation Thailand",
   "news": [
     {
       "icon": "chart",
-      "titel": "Brent auf Zweiwochentief",
-      "text": "Brent −1,2 % auf 89,70 $, WTI −0,3 % auf 82,01 $; Diesel-Futures geben nach.",
-      "quelle": "Rigzone",
-      "quelle_datum": "09.12.",
-      "link_anzeige": "rigzone.com",
-      "link": "https://www.rigzone.com/news/oil_steadies_in_light_trading-09-dec-2026-185277-article"
+      "titel": "Brent dreht ins Plus",
+      "text": "Brent +0,5 % auf 90,18 $, WTI −0,1 % auf 81,91 $; Angriffe bei Fujairah stützen.",
+      "quelle": "Nation Thailand",
+      "quelle_datum": "10.12.",
+      "link_anzeige": "nationthailand.com",
+      "link": "https://www.nationthailand.com/news/world/40074501"
     },
     {
       "icon": "barrel",
-      "titel": "US-Lager über Erwartung",
-      "text": "Rohöl +2,4 Mio. b (erw. +1,3), Diesel +5,9 Mio. b; Fed erhöht Zins auf 4,00–4,25 %.",
-      "quelle": "The Library Estate (Reuters)",
-      "quelle_datum": "09.12.",
-      "link_anzeige": "thelibraryestate.com",
-      "link": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-as-u-s-stock-builds-beat-forecasts-on-fed-hike-day-dec-9-2026/"
+      "titel": "Lager hoch, Brent fest",
+      "text": "EIA: Rohöl +2,4 Mio. b (erw. +1,3); Händler preisen Hormus-Risiko dennoch ein.",
+      "quelle": "Kalkine",
+      "quelle_datum": "10.12.",
+      "link_anzeige": "kalkine.com",
+      "link": "https://kalkine.com/news/energy/why-strait-of-hormuz-jitters-are-keeping-brent-crude-elevated-even-as-us-inventories-swell"
     },
     {
       "icon": "bank",
-      "titel": "Morgan Stanley senkt Ziel",
-      "text": "Brent-Prognose Q1 2027 von 100 auf 95 $; Houthi-Angriff verletzt 13 Menschen in Riad.",
-      "quelle": "Nation Thailand",
-      "quelle_datum": "09.12.",
-      "link_anzeige": "nationthailand.com",
-      "link": "https://www.nationthailand.com/news/world/40074465"
+      "titel": "China-Nachfrage −8 %",
+      "text": "Sinopec: Chinas Ölbedarf 2026 −8 % auf 716 Mio. t, stärkster Rückgang überhaupt.",
+      "quelle": "Cornerstone Futures",
+      "quelle_datum": "10.12.",
+      "link_anzeige": "cornerstonefuturesllc.com",
+      "link": "https://www.cornerstonefuturesllc.com/post/morning-highlights-sinopec-sees-a-record-8-drop-in-chinese-crude-demand-as-brent-steadies-near-90"
     },
     {
       "icon": "ship",
-      "titel": "USA drängen Reeder",
-      "text": "CENTCOM-Forum London: Reeder sollen Hormus wieder befahren; Skepsis wegen Angriffen.",
-      "quelle": "Iran International (FT)",
+      "titel": "Huthi-Angriffe, US-Sanktionen",
+      "text": "Drohne trifft Gasanlage in Saudi-Arabien, Riad: 13 Verletzte; USA sanktionieren Iran-Öl-Netz.",
+      "quelle": "The Digger News",
       "quelle_datum": "10.12.",
-      "link_anzeige": "iranintl.com",
-      "link": "https://www.iranintl.com/en/202612104330"
+      "link_anzeige": "thediggernews.com",
+      "link": "https://www.thediggernews.com/2026/12/10/brent-oil-rises-to-91-10-as-hormuz-shipping-risks-offset-us-stockpile/"
     }
   ],
   "prognose_kurz": {
     "label": "Seitwärts, 87–92 $",
-    "text": "Lageraufbau und Zinsen drücken, Hormus-Risiko stützt. Marken 87 $ und 92 $.",
+    "text": "Lager und Zinsen drücken, Hormus-Risiko stützt. Marken 87 $ und 92 $.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "EIA sieht Brent Q4 2027 bei 77 $; Überschuss 3,8 Mio. b/Tag, Hormus bleibt Risiko.",
+    "text": "IEA, JPMorgan, HSBC sehen Überschuss; Chinas Nachfrage schwächelt.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Neue Tankerangriffe/Sperre treiben Prämie; Brent 92–97 $.",
-    "side": "Überschuss und Hormus-Risiko im Gleichgewicht; Brent 87–92 $.",
-    "down": "Lageraufbau, starker Dollar, mehr Exporte; Brent 83–87 $."
+    "up": "Neue Tankerangriffe bei Fujairah/Hormus; Brent 92–97 $.",
+    "side": "Lagerdruck und Hormus-Risiko im Gleichgewicht; Brent 87–92 $.",
+    "down": "Risikoprämie schmilzt, Fed-Hikes, Überschuss; Brent 83–87 $."
   },
   "watch": [
     {
       "icon": "ship",
-      "titel": "Hormus",
-      "text": "Tankerangriffe, Umladungen, US-Schutz"
+      "titel": "Hormus / Fujairah",
+      "text": "Tanker meiden Region, US-Schutz offen"
     },
     {
       "icon": "barrel",
       "titel": "US-Lager",
-      "text": "Aufbau über Erwartung; SPR auf Rekordtief"
+      "text": "Aufbau +2,4 Mio. b; Bakken-Ausfälle"
     },
     {
       "icon": "bank",
-      "titel": "Fed / Dollar",
-      "text": "Zinsen 4,00–4,25 %, 2027 weitere Hikes"
+      "titel": "China / Fed",
+      "text": "Nachfrage −8 %; weitere Hikes möglich"
     },
     {
       "icon": "chart",
@@ -90,20 +90,20 @@
       "text": "Brent 87/92 $ • WTI 79/84 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Mi. bei 89,70 $, WTI bei 82,01 $.\nLager und Zinsen drücken, Hormus stützt.",
-  "quellen": "Quellen: Rigzone (09.12.) • Library Estate (09.12.) • Nation Thailand (09.12.) • Iran Intl/FT (10.12.)\nPreisvergleich: Schluss 09.12. vs. Di. 08.12. (90,75 $/82,29 $) • Stand 10.12.",
+  "einschaetzung": "Brent schloss Do. bei 90,18 $, WTI bei 81,91 $.\nLager und China drücken, Hormus stützt.",
+  "quellen": "Quellen: Nation Thailand • Kalkine • Cornerstone Futures • The Digger News (je 10.12.)\nPreisvergleich: Schluss 10.12. vs. Mi. 09.12. (89,70 $/82,01 $) • Stand 11.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "same",
-      "text": "Angriffe weiter, Preis fällt trotzdem"
+      "trend": "more",
+      "text": "Fujairah-Angriffe stützen Brent"
     },
     "side": {
       "trend": "same",
-      "text": "Range seit Mitte Nov. ca. 10 $"
+      "text": "Brent pendelt weiter um 90 $"
     },
     "down": {
-      "trend": "more",
-      "text": "Lageraufbau, Fed-Hike, Zweiwochentief"
+      "trend": "less",
+      "text": "Brent dreht ins Plus"
     }
   }
 }
