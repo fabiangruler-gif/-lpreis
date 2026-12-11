@@ -32,16 +32,29 @@ def themen_status(thema, status):
     open(THEMEN, "w", encoding="utf-8").write(pat.sub(lambda m: f"{m.group(1)}Status: {status}\n", text, count=1))
 
 
-def heute(tag=None):
-    tag = tag or datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Berlin")).date().isoformat()
-    for r in load()["reels"]:
+def heute(tag=None, nachholen_tage=2):
+    """Slug des heutigen Reels (Status bereit). Fehlt es, wird ein verpasstes Reel der letzten
+    `nachholen_tage` Tage mit Status bereit nachgeholt (Cron-Ausfall), das neueste zuerst."""
+    heute_d = datetime.date.fromisoformat(tag) if tag else datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Berlin")).date()
+    tag = heute_d.isoformat()
+    reels = load()["reels"]
+    for r in reels:
         if r["datum"] == tag:
             if r["status"] == "bereit":
                 print(r["slug"])
-            else:
-                print(f"Reel {r['slug']} für {tag} hat Status '{r['status']}', wird nicht veröffentlicht.", file=sys.stderr)
-            return
-    print(f"Für {tag} ist kein Reel eingeplant.", file=sys.stderr)
+                return
+            print(f"Reel {r['slug']} für {tag} hat Status '{r['status']}', wird nicht veröffentlicht.", file=sys.stderr)
+            if r["status"] in ("veröffentlicht", "stopp"):
+                return  # heute schon erledigt bzw. bewusst gestoppt: nichts nachholen
+            break
+    else:
+        print(f"Für {tag} ist kein Reel eingeplant.", file=sys.stderr)
+    verpasst = [r for r in reels if r["status"] == "bereit"
+                and 0 < (heute_d - datetime.date.fromisoformat(r["datum"])).days <= nachholen_tage]
+    if verpasst:
+        r = max(verpasst, key=lambda x: x["datum"])
+        print(f"Nachholen: {r['slug']} (geplant für {r['datum']})", file=sys.stderr)
+        print(r["slug"])
 
 
 def main():
