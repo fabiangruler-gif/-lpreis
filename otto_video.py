@@ -92,4 +92,4 @@ run("ffmpeg", "-y", "-i", WORK / "video.mp4", "-i", WORK / "audio.m4a",
 (OUT / f"{SLUG}.txt").write_text(CFG["caption"], encoding="utf-8")
 # Kontaktbogen zum Prüfen
 run("ffmpeg", "-y", "-i", vid, "-vf", f"fps={len(CFG['szenen'])}/{t0:.2f},scale=270:-1,tile=5x2", "-frames:v", 1, OUT / f"{SLUG}_storyboard.jpg")
-print(f"fertig: {vid} ({t0:.1f} s, Stimme: {TTS})")
+print(f"fertig: {vid} ({t0:.1f} s, Stimme: {TTS} / {CFG.get('voice')})")
