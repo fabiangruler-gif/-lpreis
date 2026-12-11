@@ -126,7 +126,7 @@ Typ: Karussell
 - Beispiel mit aktuellem Kurs am Veröffentlichungstag nachrechnen
 
 ## Heizöl ist fast Diesel: Warum beides gleich schwankt
-Status: geplant
+Status: veröffentlicht
 Typ: Reel
 - Leichtes Heizöl und Diesel sind chemisch sehr ähnlich
 - Energiesteuer Heizöl 6,14 ct/l, Diesel 47,04 ct/l
