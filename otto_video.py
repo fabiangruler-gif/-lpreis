@@ -5,8 +5,14 @@ Config: ref/otto/video.json"""
 import json, subprocess, sys, pathlib, re
 
 ROOT = pathlib.Path(__file__).parent
-CFG = json.load(open(ROOT / "ref/otto/video.json", encoding="utf-8"))
-SLUG = CFG["slug"]
+def opt(name, default=None):
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
+
+
+CFG = json.load(open(ROOT / (opt("--config") or "ref/otto/video.json"), encoding="utf-8"))
+if opt("--voice"):
+    CFG["voice"] = opt("--voice")
+SLUG = CFG["slug"] + (opt("--suffix") or "")
 OUT = ROOT / "out/otto"; WORK = ROOT / "_work_otto"
 OUT.mkdir(parents=True, exist_ok=True); WORK.mkdir(exist_ok=True)
 FPS, W, H = 30, 1080, 1920

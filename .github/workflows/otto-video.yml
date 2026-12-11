@@ -8,6 +8,18 @@ on:
         description: 'edge (Sprecher) oder silent (nur Bildtest)'
         required: false
         default: 'edge'
+      config:
+        description: 'Config-Datei (Standard ref/otto/video.json)'
+        required: false
+        default: 'ref/otto/video.json'
+      voice:
+        description: 'Edge-Stimme, z. B. de-DE-ChristophNeural, de-DE-KillianNeural, de-DE-ConradNeural (leer = aus Config)'
+        required: false
+        default: ''
+      suffix:
+        description: 'Suffix für den Dateinamen, z. B. -killian'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -30,7 +42,11 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fontconfig
       - name: Video bauen
-        run: python3 otto_video.py --tts "${{ inputs.stimme }}"
+        run: |
+          ARGS=(--tts "${{ inputs.stimme }}" --config "${{ inputs.config }}")
+          [ -n "${{ inputs.voice }}" ] && ARGS+=(--voice "${{ inputs.voice }}")
+          [ -n "${{ inputs.suffix }}" ] && ARGS+=(--suffix "${{ inputs.suffix }}")
+          python3 otto_video.py "${ARGS[@]}"
       - name: Ergebnis ins Repo legen
         run: |
           git config user.name  "story-bot"
