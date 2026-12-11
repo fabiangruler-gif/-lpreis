@@ -1,0 +1,6 @@
+de-AT-IngridNeural                Female    General                Friendly, Positive
+de-AT-JonasNeural                 Male      General                Friendly, Positive
+de-CH-JanNeural                   Male      General                Friendly, Positive
+de-CH-LeniNeural                  Female    General                Friendly, Positive
+de-DE-ChristophNeural             Male      General                Friendly, Positive
+de-DE-TanjaNeural                 Female    General                Friendly, Positive
