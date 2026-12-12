@@ -1,88 +1,89 @@
 {
-  "titel": "Wie viel Öl fließt in die Entwicklungsländer?",
-  "ziel_sekunden": 27,
-  "slides": [
+ "titel": "Wie viel Öl fließt in die Entwicklungsländer?",
+ "ziel_sekunden": 27,
+ "slides": [
+  {
+   "typ": "hook",
+   "titel": "Das *Ölwachstum* kommt nicht aus Europa",
+   "sub": "Sondern von ganz woanders.",
+   "sprech": "Das Ölwachstum der Zukunft kommt nicht aus Europa."
+  },
+  {
+   "typ": "stat",
+   "emoji": "🌏",
+   "label": "Wachstum 2027",
+   "name": "Schwellenländer",
+   "wert": "75 %",
+   "einheit": "des Zuwachses mindestens",
+   "note": "IEA, EIA und OPEC sind sich einig",
+   "sprech": "Mindestens drei Viertel des Zuwachses 2027 kommen aus Schwellenländern."
+  },
+  {
+   "typ": "compare",
+   "a": {
+    "emoji": "🌏",
+    "label": "Prognose 2027",
+    "name": "Schwellenländer",
+    "wert": "+1,9 Mio.",
+    "einheit": "Barrel pro Tag"
+   },
+   "b": {
+    "emoji": "🇪🇺",
+    "label": "Prognose 2027",
+    "name": "Industrieländer",
+    "wert": "+0,1 Mio.",
+    "einheit": "Barrel pro Tag"
+   },
+   "foot": "IEA-Prognose vom November 2026. 2026 schrumpft die Nachfrage, 2027 folgt die Erholung.",
+   "sprech": "Die IEA erwartet ein Plus von knapp zwei Millionen Barrel am Tag, fast alles dort."
+  },
+  {
+   "typ": "list",
+   "titel": "Die *Treiber* 2027",
+   "foot": "Spanne der Prognosen von IEA, EIA und OPEC.",
+   "zeilen": [
     {
-      "typ": "hook",
-      "titel": "Das *Ölwachstum* kommt nicht aus Europa",
-      "sub": "Sondern von ganz woanders.",
-      "sprech": "Das Ölwachstum der Zukunft kommt nicht aus Europa."
+     "emoji": "🇨🇳",
+     "name": "China: +0,3 bis 0,5 Mio. Barrel"
     },
     {
-      "typ": "stat",
-      "emoji": "🌏",
-      "label": "Wachstum 2027",
-      "name": "Schwellenländer",
-      "wert": "75 %",
-      "einheit": "des Zuwachses mindestens",
-      "note": "IEA, EIA und OPEC sind sich einig",
-      "sprech": "Mindestens drei Viertel des Zuwachses 2027 kommen aus Schwellenländern."
+     "emoji": "🇮🇳",
+     "name": "Indien: +0,2 bis 0,4 Mio. Barrel"
     },
     {
-      "typ": "compare",
-      "a": {
-        "emoji": "🌏",
-        "label": "Prognose 2027",
-        "name": "Schwellenländer",
-        "wert": "+1,9 Mio.",
-        "einheit": "Barrel pro Tag"
-      },
-      "b": {
-        "emoji": "🇪🇺",
-        "label": "Prognose 2027",
-        "name": "Industrieländer",
-        "wert": "+0,1 Mio.",
-        "einheit": "Barrel pro Tag"
-      },
-      "foot": "IEA-Prognose vom November 2026. 2026 schrumpft die Nachfrage, 2027 folgt die Erholung.",
-      "sprech": "Die IEA erwartet ein Plus von knapp zwei Millionen Barrel am Tag, fast alles dort."
-    },
-    {
-      "typ": "list",
-      "titel": "Die *Treiber* 2027",
-      "foot": "Spanne der Prognosen von IEA, EIA und OPEC.",
-      "zeilen": [
-        {
-          "emoji": "🇨🇳",
-          "name": "China: +0,3 bis 0,5 Mio. Barrel"
-        },
-        {
-          "emoji": "🇮🇳",
-          "name": "Indien: +0,2 bis 0,4 Mio. Barrel"
-        },
-        {
-          "emoji": "🇪🇺",
-          "name": "Industrieländer: kaum Zuwachs"
-        }
-      ],
-      "sprech": "China und Indien liefern den größten Teil."
-    },
-    {
-      "typ": "points",
-      "titel": "Warum *dort* mehr Öl?",
-      "punkte": [
-        {
-          "icon": "chart",
-          "text": "Starkes Wirtschaftswachstum"
-        },
-        {
-          "icon": "globe",
-          "text": "Mehr Autos und Straßenverkehr"
-        },
-        {
-          "icon": "drop",
-          "text": "Wachsende Industrie und Chemie"
-        }
-      ],
-      "sprech": "Mehr Wirtschaft, mehr Autos, mehr Industrie."
-    },
-    {
-      "typ": "cta",
-      "titel": "Wer bestimmt bald den *Ölpreis*?",
-      "kommentar": "Schreib es in die Kommentare!",
-      "quelle": "Quellen: IEA Oil Market Report (Nov./Dez. 2026), IEF-Vergleich IEA/EIA/OPEC vom 15.11.2026, IEA Global Energy Review 2026. Zahlen gerundet.",
-      "sprech": "Wer bestimmt bald den Ölpreis? Schreib es in die Kommentare!"
+     "emoji": "🇪🇺",
+     "name": "Industrieländer: kaum Zuwachs"
     }
-  ],
-  "caption": "Wie viel Öl fließt in die Entwicklungsländer? 🌏\n\nDas Wachstum der Ölnachfrage kommt aus Schwellenländern, nicht aus Europa. Für 2027 erwartet die IEA ein Plus von rund 2 Mio. Barrel pro Tag, davon etwa 1,9 Mio. in Nicht-OECD-Ländern. Auch EIA und OPEC sehen mindestens drei Viertel des Zuwachses dort.\n\n🇨🇳 China: +0,3 bis 0,5 Mio. Barrel pro Tag\n🇮🇳 Indien: +0,2 bis 0,4 Mio. Barrel pro Tag\n📉 2026 schrumpft die Nachfrage insgesamt, 2027 folgt die Erholung\n\nWer bestimmt bald den Ölpreis? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: IEA Oil Market Report (Nov./Dez. 2026), IEF-Vergleich IEA/EIA/OPEC vom 15.11.2026, IEA Global Energy Review 2026. Zahlen gerundet. Keine Anlageberatung.\n\n#öl #ölpreis #indien #china #opec #iea #energie #wirtschaft #finanzen #schwellenländer"
+   ],
+   "sprech": "China und Indien liefern den größten Teil."
+  },
+  {
+   "typ": "points",
+   "titel": "Warum *dort* mehr Öl?",
+   "punkte": [
+    {
+     "icon": "chart",
+     "text": "Starkes Wirtschaftswachstum"
+    },
+    {
+     "icon": "globe",
+     "text": "Mehr Autos und Straßenverkehr"
+    },
+    {
+     "icon": "drop",
+     "text": "Wachsende Industrie und Chemie"
+    }
+   ],
+   "sprech": "Mehr Wirtschaft, mehr Autos, mehr Industrie."
+  },
+  {
+   "typ": "cta",
+   "titel": "Wer bestimmt bald den *Ölpreis*?",
+   "kommentar": "Schreib es in die Kommentare!",
+   "quelle": "Quellen: IEA Oil Market Report (Nov./Dez. 2026), IEF-Vergleich IEA/EIA/OPEC vom 15.11.2026, IEA Global Energy Review 2026. Zahlen gerundet.",
+   "sprech": "Wer bestimmt bald den Ölpreis? Schreib es in die Kommentare!",
+   "stil": "ruhig"
+  }
+ ],
+ "caption": "Wie viel Öl fließt in die Entwicklungsländer? 🌏\n\nDas Wachstum der Ölnachfrage kommt aus Schwellenländern, nicht aus Europa. Für 2027 erwartet die IEA ein Plus von rund 2 Mio. Barrel pro Tag, davon etwa 1,9 Mio. in Nicht-OECD-Ländern. Auch EIA und OPEC sehen mindestens drei Viertel des Zuwachses dort.\n\n🇨🇳 China: +0,3 bis 0,5 Mio. Barrel pro Tag\n🇮🇳 Indien: +0,2 bis 0,4 Mio. Barrel pro Tag\n📉 2026 schrumpft die Nachfrage insgesamt, 2027 folgt die Erholung\n\nWer bestimmt bald den Ölpreis? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: IEA Oil Market Report (Nov./Dez. 2026), IEF-Vergleich IEA/EIA/OPEC vom 15.11.2026, IEA Global Energy Review 2026. Zahlen gerundet. Keine Anlageberatung.\n\n#öl #ölpreis #indien #china #opec #iea #energie #wirtschaft #finanzen #schwellenländer"
 }
