@@ -139,7 +139,7 @@ Typ: Reel
 - Wie viele Aktien nötig, um 150 € Sprit im Monat zu bezahlen
 
 ## Wie viel Öl fließt in die Entwicklungsländer?
-Status: geplant
+Status: veröffentlicht
 Typ: Reel
 - Top-Verbraucherländer
 - Chart über die jährliche Steigerung am Beispiel Indien
