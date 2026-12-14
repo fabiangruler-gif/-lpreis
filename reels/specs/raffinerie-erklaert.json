@@ -1,0 +1,92 @@
+{
+  "titel": "Wie funktioniert eine Raffinerie?",
+  "ziel_sekunden": 27,
+  "slides": [
+    {
+      "typ": "hook",
+      "titel": "Wo wird aus *Rohöl* eigentlich *Sprit*?",
+      "sub": "Nicht an der Bohrinsel.",
+      "sprech": "Wo wird aus Rohöl eigentlich Sprit?"
+    },
+    {
+      "typ": "stat",
+      "emoji": "🏭",
+      "label": "Deutschland",
+      "name": "Raffinerie-Kapazität",
+      "wert": "92 Mio. t",
+      "einheit": "Rohöl pro Jahr",
+      "note": "an elf Standorten",
+      "sprech": "In Deutschland verarbeiten elf Raffinerien gut zweiundneunzig Millionen Tonnen Rohöl pro Jahr."
+    },
+    {
+      "typ": "compare",
+      "a": {
+        "emoji": "🇨🇳",
+        "label": "China",
+        "name": "Weltanteil",
+        "wert": "18,1 %",
+        "einheit": "der Kapazität"
+      },
+      "b": {
+        "emoji": "🇺🇸",
+        "label": "USA",
+        "name": "Weltanteil",
+        "wert": "17,5 %",
+        "einheit": "der Kapazität"
+      },
+      "foot": "Zusammen mehr als ein Drittel der weltweiten Raffinerie-Kapazität.",
+      "sprech": "Weltweit liegen China und die USA vorn, zusammen mit über einem Drittel."
+    },
+    {
+      "typ": "list",
+      "titel": "Das *Rohöl* wird aufgetrennt in",
+      "foot": "Durch Erhitzen und Destillieren.",
+      "zeilen": [
+        {
+          "emoji": "⛽",
+          "name": "Benzin"
+        },
+        {
+          "emoji": "🚛",
+          "name": "Diesel"
+        },
+        {
+          "emoji": "✈️",
+          "name": "Kerosin"
+        },
+        {
+          "emoji": "🏠",
+          "name": "Heizöl"
+        }
+      ],
+      "sprech": "Die Raffinerie trennt es in Benzin, Diesel, Kerosin und Heizöl."
+    },
+    {
+      "typ": "points",
+      "titel": "Der *Trend* bei Raffinerien",
+      "punkte": [
+        {
+          "icon": "globe",
+          "text": "Naher Osten: von knapp 8 auf rund 13 Mio. Barrel pro Tag"
+        },
+        {
+          "icon": "chart",
+          "text": "Indien: von 2,9 auf rund 5,2 Mio. Barrel pro Tag"
+        },
+        {
+          "icon": "warn",
+          "text": "Europa und USA schrumpfen"
+        }
+      ],
+      "sprech": "Neue Raffinerien entstehen vor allem in Asien und im Nahen Osten."
+    },
+    {
+      "typ": "cta",
+      "titel": "Kennst du die *Raffinerie* in deiner Nähe?",
+      "kommentar": "Schreib es in die Kommentare!",
+      "quelle": "Quellen: Bundeswirtschaftsministerium (Okt. 2026), Clean Energy Wire (26.10.2026), BloombergNEF/BusinessToday (5.10.2026), Rystad Energy. Zahlen gerundet.",
+      "sprech": "Kennst du die Raffinerie in deiner Nähe? Schreib es in die Kommentare!"
+    }
+  ],
+  "caption": "Wo wird aus Rohöl eigentlich Sprit? 🏭\n\nIn der Raffinerie. Deutschland hat laut Bundeswirtschaftsministerium (Oktober 2026) elf Raffineriestandorte mit gut 92 Millionen Tonnen Rohöl-Kapazität pro Jahr.\n\nWeltweit liegen China (18,1 %) und die USA (17,5 %) vorn. Neue Kapazität entsteht vor allem in Asien und im Nahen Osten, in Europa und den USA geht sie zurück.\n\n⛽ Benzin\n🚛 Diesel\n✈️ Kerosin\n🏠 Heizöl\n\nKennst du die Raffinerie in deiner Nähe? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Bundeswirtschaftsministerium (Okt. 2026), Clean Energy Wire (26.10.2026), BloombergNEF/BusinessToday (5.10.2026), Rystad Energy. Zahlen gerundet. Keine Anlageberatung.\n\n#raffinerie #rohöl #sprit #diesel #benzin #ölpreis #energie #wirtschaft #wissen #tanken"
+}
