@@ -146,7 +146,7 @@ Typ: Reel
 - Trend: China und Indien wachsen
 
 ## Wie funktioniert eine Raffinerie?
-Status: geplant
+Status: veröffentlicht
 Typ: Reel
 - Funktion, Menge, Kosten
 - Wo sind Raffinerien, Länder, Kontinents vergleich?
