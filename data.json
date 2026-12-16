@@ -1,109 +1,109 @@
 {
-  "datum": "Dienstag, 15. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 84,78 $: Tanker brennen bei Hormus",
-  "subline": "Mo.-Schluss; WTI 77,52 $, dünner Handel, Überschuss 2027 drückt",
+  "datum": "Mittwoch, 16. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 83,17 $: 4-Monats-Tief",
+  "subline": "Di.-Schluss; WTI 76,08 $, Überschuss-Sorgen schlagen Tanker-Risiko",
   "brent": {
-    "preis": "84,78",
-    "diff": "+0,01",
-    "pct": "+0,01",
-    "dir": "flat"
+    "preis": "83,17",
+    "diff": "-1,61",
+    "pct": "-1,90",
+    "dir": "down"
   },
   "wti": {
-    "preis": "77,52",
-    "diff": "+0,32",
-    "pct": "+0,41",
-    "dir": "up"
+    "preis": "76,08",
+    "diff": "-1,44",
+    "pct": "-1,86",
+    "dir": "down"
   },
-  "preis_hinweis": "Schluss Mo., 14.12. • Quelle: Bloomberg/CNBC",
+  "preis_hinweis": "Schluss Di., 15.12. • Quelle: Rigzone/Nation Thailand",
   "news": [
     {
-      "icon": "ship",
-      "titel": "Fünf Tanker brennen bei Hormus",
-      "text": "Irans Marine nennt Minen als Ursache; Saudi-Förderung im Nov. um über 10 % gekürzt.",
+      "icon": "chart",
+      "titel": "Tiefster Schluss seit August",
+      "text": "Brent -1,9 % auf 83,17 $, WTI 76,08 $; starker Dollar, Sorge um Nachfrage.",
       "quelle": "Nation Thailand",
       "quelle_datum": "15.12.",
       "link_anzeige": "nationthailand.com",
-      "link": "https://www.nationthailand.com/news/world/40074640"
+      "link": "https://www.nationthailand.com/news/world/40074689"
     },
     {
-      "icon": "chart",
-      "titel": "Brent +0,01 %, WTI +0,4 %",
-      "text": "Dünne Feiertagsliquidität dämpft; Saudi und ADNOC senken Januar-Prämien.",
+      "icon": "ship",
+      "titel": "Hormus-Flüsse robust",
+      "text": "Tanker fahren wieder über Fujairah und Sohar; Irak gibt hohe Rabatte.",
       "quelle": "Bloomberg/Rigzone",
-      "quelle_datum": "14.12.",
+      "quelle_datum": "15.12.",
       "link_anzeige": "rigzone.com",
-      "link": "https://rigzone.com/news/wire/oil_rises_as_supply_risks_cloud_surplus_outlook-14-dec-2026-185311-article"
+      "link": "https://www.rigzone.com/news/wire/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article/"
     },
     {
       "icon": "barrel",
-      "titel": "IEA: Überschuss 2027 kleiner",
-      "text": "Erwartet 2,5 statt 3,8 Mio. b/Tag Überschuss 2027; Märkte bleiben überversorgt.",
-      "quelle": "CNBC/Circuitry",
-      "quelle_datum": "14.12.",
-      "link_anzeige": "thecircuitry.to",
-      "link": "https://thecircuitry.to/article/brent-settles-at-8478-and-wti-at-7752-near-four-month-lows-mxnshi1a"
+      "titel": "Fonds drehen auf Short",
+      "text": "Trendfolger erstmals seit Juli netto short; IEA sieht 2027 Überschuss von 2,5 Mio. b/Tag.",
+      "quelle": "Invezz",
+      "quelle_datum": "15.12.",
+      "link_anzeige": "invezz.com",
+      "link": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
     },
     {
       "icon": "bank",
-      "titel": "Projektil trifft Tanker",
-      "text": "UKMTO: Tanker beim Verlassen von Hormus getroffen; WTI bleibt bei ca. 77 $.",
-      "quelle": "FXStreet",
-      "quelle_datum": "14.12.",
-      "link_anzeige": "fxstreet.com",
-      "link": "https://www.fxstreet.com/news/wti-remains-stronger-near-7700-as-ukmto-report-projectile-struck-tanker-exiting-hormuz-202612140228"
+      "titel": "Saudi senkt Preise erneut",
+      "text": "Arab Light für Asien im Januar -1 $ auf +8 $; OPEC+ ohne 2027-Ziele.",
+      "quelle": "FX Leaders",
+      "quelle_datum": "15.12.",
+      "link_anzeige": "fxleaders.com",
+      "link": "https://www.fxleaders.com/news/2026/12/15/brent-and-wti-crude-prices-to-head-to-70-as-rising-oil-supply-from-us-and-iraq-add-pressure/"
     }
   ],
   "prognose_kurz": {
-    "label": "Seitwärts, 82–88 $",
-    "text": "Tankerbrände stützen, Überschuss und dünner Handel bremsen.",
-    "farbe": "yellow"
+    "label": "Leicht abwärts, 80–85 $",
+    "text": "Überschuss, Fonds-Verkäufe und starker Dollar drücken; Angriffe stützen kaum.",
+    "farbe": "red"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "IEA sieht 2027 Überschuss von 2,5 Mio. b/Tag; Gulf-Preise gesenkt.",
+    "text": "IEA sieht 2027 weiter Überschuss; Saudi senkt Prämien, OPEC+ ohne Ziele.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Weitere Tankerangriffe, Hormus gestört; Brent 88–92 $.",
-    "side": "Zwischenfälle und Überschuss im Patt; Brent 82–88 $.",
-    "down": "Entspannung, Überschuss dominiert; Brent 78–82 $."
+    "up": "Neue Angriffe stören Hormus; Brent 86–90 $.",
+    "side": "Risiko und Überschuss im Patt; Brent 81–85 $.",
+    "down": "Überschuss und Short-Druck dominieren; Brent 76–81 $."
   },
   "watch": [
     {
+      "icon": "barrel",
+      "titel": "EIA-Lagerdaten",
+      "text": "Heute 16:30 MEZ; API meldete -1,4 Mio. Barrel"
+    },
+    {
       "icon": "ship",
-      "titel": "Hormus / Minen",
-      "text": "Weitere Tankerbrände, Minen-Ursache ungeklärt"
+      "titel": "Hormus / Basra",
+      "text": "Drohne traf Tanker bei Basra; weitere Angriffe?"
     },
     {
       "icon": "bank",
-      "titel": "Eisenkot / Trump",
-      "text": "Treffen in Florida diese Woche; Iran-Kurs?"
-    },
-    {
-      "icon": "barrel",
-      "titel": "G20 / Handel",
-      "text": "G20-Gipfel bis Di.; mögliche US-Lieferungen nach China"
+      "titel": "Fed / Dollar",
+      "text": "Dollar nahe 21-Monats-Hoch; Fed-Anhebung im Jan.?"
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 82/88 $ • WTI 75/80 $ (Orientierungszonen)"
+      "text": "Brent 80/85 $ • WTI 73/78 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Mo. bei 84,78 $, WTI bei 77,52 $.\nTankerbrände stützen, Überschuss 2027 deckelt den Preis.",
-  "quellen": "Quellen: Nation Thailand (15.12.) • Bloomberg/Rigzone, CNBC/Circuitry, FXStreet (14.12.)\nPreisvergleich: Schluss 14.12. vs. Fr. 11.12. (84,77 $/77,20 $) • Stand 15.12.",
+  "einschaetzung": "Brent schloss Di. bei 83,17 $, WTI bei 76,08 $.\nÜberschuss und Fonds-Verkäufe wiegen schwerer als Tanker-Risiko.",
+  "quellen": "Quellen: Nation Thailand, Bloomberg/Rigzone, Invezz, FX Leaders (alle 15.12.)\nPreisvergleich: Schluss 15.12. vs. Mo. 14.12. (84,78 $/77,52 $) • Stand 16.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "same",
-      "text": "Brände, Ursache Minen unbestätigt"
+      "trend": "less",
+      "text": "Angriffe lassen Preise kaum steigen"
     },
     "side": {
-      "trend": "more",
-      "text": "Preis kaum bewegt, dünner Handel"
+      "trend": "same",
+      "text": "Risiko und Überschuss im Patt"
     },
     "down": {
-      "trend": "same",
-      "text": "Überschuss bleibt, Risiko stützt"
+      "trend": "more",
+      "text": "Tief seit August, Fonds short"
     }
   }
 }
