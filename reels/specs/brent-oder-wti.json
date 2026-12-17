@@ -2,27 +2,91 @@
   "titel": "Brent oder WTI: Welcher Ölpreis ist gemeint?",
   "ziel_sekunden": 27,
   "slides": [
-    {"typ": "hook", "titel": "Es gibt nicht *einen* Ölpreis, sondern *zwei*", "sub": "Brent oder WTI?", "sprech": "Es gibt nicht einen Ölpreis, sondern zwei."},
-    {"typ": "stat", "emoji": "🌊", "label": "Schluss 16.12.2026", "name": "Brent (Nordsee)", "wert": "86,18 $", "einheit": "pro Barrel", "note": "Referenz für Europa", "sprech": "Brent aus der Nordsee schloss bei sechsundachtzig Dollar."},
-    {"typ": "compare",
-     "a": {"emoji": "🌊", "label": "Schluss 16.12.", "name": "Brent", "wert": "86,18 $", "einheit": "pro Barrel"},
-     "b": {"emoji": "🇺🇸", "label": "Schluss 16.12.", "name": "WTI", "wert": "78,34 $", "einheit": "pro Barrel"},
-     "foot": "Abstand: rund 7,84 $ pro Barrel.", "sprech": "WTI aus den USA kostet fast acht Dollar weniger."},
-    {"typ": "list", "titel": "Der *Unterschied*", "foot": "Brent ist die Referenz für Europa.",
-     "zeilen": [
-       {"emoji": "🌊", "name": "Brent: Nordsee, per Schiff überallhin"},
-       {"emoji": "🇺🇸", "name": "WTI: US-Öl, Lieferort Cushing in Oklahoma"},
-       {"emoji": "⚓", "name": "Brent lässt sich weltweit verschiffen"}
-     ], "sprech": "Brent kommt per Schiff, WTI liegt im Inland der USA."},
-    {"typ": "points", "titel": "Warum das *wichtig* ist",
-     "punkte": [
-       {"icon": "globe", "text": "Andere Sorten orientieren sich an Brent"},
-       {"icon": "chart", "text": "Der Abstand schwankt täglich"},
-       {"icon": "drop", "text": "Bei Nachrichten meist Brent gemeint"}
-     ], "sprech": "Viele andere Sorten richten sich nach Brent."},
-    {"typ": "cta", "titel": "Welchen Ölpreis *verfolgst* du?", "kommentar": "Brent oder WTI? Schreib es in die Kommentare!",
-     "quelle": "Quellen: Euronext/Reuters (16.12.2026), Korea Times (17.12.2026), ICE, FreightWaves. Zahlen gerundet.",
-     "sprech": "Welchen verfolgst du? Schreib es in die Kommentare!", "stil": "frage"}
+    {
+      "typ": "hook",
+      "titel": "Es gibt nicht *einen* Ölpreis, sondern *zwei*",
+      "sub": "Brent oder WTI?",
+      "sprech": "Es gibt nicht einen Ölpreis, sondern zwei."
+    },
+    {
+      "typ": "stat",
+      "emoji": "🌊",
+      "label": "Schluss 16.12.2026",
+      "name": "Brent (Nordsee)",
+      "wert": "86,18 $",
+      "einheit": "pro Barrel",
+      "note": "Referenz für Europa",
+      "sprech": "Brent aus der Nordsee schloss bei sechsundachtzig Dollar."
+    },
+    {
+      "typ": "compare",
+      "a": {
+        "emoji": "🌊",
+        "label": "Schluss 16.12.",
+        "name": "Brent",
+        "wert": "86,18 $",
+        "einheit": "pro Barrel"
+      },
+      "b": {
+        "emoji": "🇺🇸",
+        "label": "Schluss 16.12.",
+        "name": "WTI",
+        "wert": "78,34 $",
+        "einheit": "pro Barrel"
+      },
+      "foot": "Abstand: rund 7,84 $ pro Barrel.",
+      "sprech": "WTI aus den USA kostet fast acht Dollar weniger, nämlich achtundsiebzig Dollar."
+    },
+    {
+      "typ": "list",
+      "titel": "Der *Unterschied*",
+      "foot": "Brent ist die Referenz für Europa.",
+      "zeilen": [
+        {
+          "emoji": "🌊",
+          "name": "Brent: Nordsee, per Schiff überallhin"
+        },
+        {
+          "emoji": "🇺🇸",
+          "name": "WTI: US-Öl, Lieferort Cushing in Oklahoma"
+        },
+        {
+          "emoji": "⚓",
+          "name": "Brent lässt sich weltweit verschiffen"
+        }
+      ],
+      "sprech": "Brent kommt per Schiff zu jeder Raffinerie, WTI liegt im Inland der USA."
+    },
+    {
+      "typ": "points",
+      "titel": "Warum das *wichtig* ist",
+      "punkte": [
+        {
+          "icon": "globe",
+          "text": "Andere Sorten orientieren sich an Brent"
+        },
+        {
+          "icon": "chart",
+          "text": "Der Abstand schwankt täglich"
+        },
+        {
+          "icon": "drop",
+          "text": "Bei Nachrichten meist Brent gemeint"
+        }
+      ],
+      "sprech": "Viele andere Sorten richten sich nach Brent, deshalb ist es für Europa die Referenz."
+    },
+    {
+      "typ": "cta",
+      "titel": "Welchen Ölpreis *verfolgst* du?",
+      "kommentar": "Schreib es in die Kommentare!",
+      "quelle": "Quellen: Euronext/Reuters (16.12.2026), Korea Times (17.12.2026), ICE, FreightWaves. Zahlen gerundet.",
+      "sprech": "Welchen Ölpreis verfolgst du? Brent oder WTI? Schreib es in die Kommentare!",
+      "stil": "frage"
+    }
   ],
-  "caption": "Es gibt nicht einen Ölpreis, sondern zwei! 🛢️⚖️\n\nAm 16.12.2026 schloss Brent (Nordsee) bei 86,18 $ pro Barrel, WTI (USA) bei 78,34 $. Der Abstand: rund 7,84 $.\n\n🌊 Brent ist waterborne, also per Schiff überallhin lieferbar, und gilt als Referenz für viele andere Sorten. 🇺🇸 WTI wird in Cushing, Oklahoma geliefert, mitten im US-Inland.\n\nWelchen Ölpreis verfolgst du? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Euronext/Reuters (16.12.2026), Korea Times (17.12.2026), ICE (Brent), FreightWaves (WTI). Zahlen gerundet. Keine Anlageberatung.\n\n#öl #ölpreis #brent #wti #rohöl #energie #nordsee #wirtschaft #wusstest"
+  "caption": "Es gibt nicht einen Ölpreis, sondern zwei! 🛢️⚖️\n\nAm 16.12.2026 schloss Brent (Nordsee) bei 86,18 $ pro Barrel, WTI (USA) bei 78,34 $. Der Abstand: rund 7,84 $.\n\n🌊 Brent ist waterborne, also per Schiff überallhin lieferbar, und gilt als Referenz für viele andere Sorten. 🇺🇸 WTI wird in Cushing, Oklahoma geliefert, mitten im US-Inland.\n\nWelchen Ölpreis verfolgst du? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Euronext/Reuters (16.12.2026), Korea Times (17.12.2026), ICE (Brent), FreightWaves (WTI). Zahlen gerundet. Keine Anlageberatung.\n\n#öl #ölpreis #brent #wti #rohöl #energie #nordsee #wirtschaft #wusstest",
+  "cover": {
+    "symbol": "⚖️"
+  }
 }
