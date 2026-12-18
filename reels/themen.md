@@ -153,7 +153,7 @@ Typ: Reel
 - 
 
 ## Brent oder WTI: Welcher Ölpreis ist gemeint?
-Status: geplant
+Status: veröffentlicht
 Typ: Reel
 - Brent (Nordsee) vs. WTI (USA): zwei Sorten, zwei Preise
 - Aktuellen Abstand in Dollar am Tag der Veröffentlichung einsetzen
