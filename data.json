@@ -1,101 +1,101 @@
 {
-  "datum": "Donnerstag, 17. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 86,18 $: größter Sprung seit November",
-  "subline": "Mi.-Schluss; WTI 78,34 $, Tanker-Meldungen und Lagerabbau treiben",
+  "datum": "Freitag, 18. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 89,66 $: zweiter Gewinntag, +4 %",
+  "subline": "Do.-Schluss; WTI 81,51 $, acht Tanker in 24 h angegriffen",
   "brent": {
-    "preis": "86,18",
-    "diff": "+3,01",
-    "pct": "+3,62",
+    "preis": "89,66",
+    "diff": "+3,48",
+    "pct": "+4,04",
     "dir": "up"
   },
   "wti": {
-    "preis": "78,34",
-    "diff": "+2,26",
-    "pct": "+2,97",
+    "preis": "81,51",
+    "diff": "+3,17",
+    "pct": "+4,05",
     "dir": "up"
   },
-  "preis_hinweis": "Schluss Mi., 16.12. • Quelle: Reuters/AsiaOne",
+  "preis_hinweis": "Schluss Do., 17.12. • Quelle: Dow Jones/The Circuitry",
   "news": [
     {
       "icon": "chart",
-      "titel": "Größter Satz seit 5.11.",
-      "text": "Brent +3,6 % auf 86,18 $, WTI +3,0 % auf 78,34 $; Lagerabbau und Tankerangriffe.",
-      "quelle": "AsiaOne/Reuters",
-      "quelle_datum": "16.12.",
-      "link_anzeige": "asiaone.com",
-      "link": "https://www.asiaone.com/money/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks"
-    },
-    {
-      "icon": "barrel",
-      "titel": "US-Rohöllager sinken",
-      "text": "EIA: Rohöl -2,1 Mio. b auf 422,5 Mio.; Benzin +3,1 Mio. b dämpft den Anstieg.",
-      "quelle": "FinScans",
-      "quelle_datum": "16.12.",
-      "link_anzeige": "finscans.com",
-      "link": "https://finscans.com/news/2026/12/16/wti-and-brent-rally-as-eia-reports-21-million-barrel-crude"
+      "titel": "Zweiter Gewinntag",
+      "text": "Brent +4,0 % auf 89,66 $, WTI +4,1 % auf 81,51 $; Erholung vom 4-Monatstief.",
+      "quelle": "The Circuitry/Dow Jones",
+      "quelle_datum": "17.12.",
+      "link_anzeige": "thecircuitry.to",
+      "link": "https://thecircuitry.to/article/brent-settles-at-8966-and-wti-at-8151-as-tanker-attacks-widen-mxs2s51t"
     },
     {
       "icon": "ship",
-      "titel": "Hormus: Tanker in Brand",
-      "text": "Revolutionsgarden melden vier brennende Tanker; unabhängig nicht bestätigt.",
-      "quelle": "investinglive",
-      "quelle_datum": "16.12.",
-      "link_anzeige": "investinglive.com",
-      "link": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/"
+      "titel": "Acht Tanker angegriffen",
+      "text": "Mind. 8 Tanker in 24 h getroffen, 6 mit Rohöl; Iran gilt als Urheber.",
+      "quelle": "FXBrokerTrust",
+      "quelle_datum": "17.12.",
+      "link_anzeige": "fxbrokertrust.com",
+      "link": "https://www.fxbrokertrust.com/insights/oil-jumps-4-after-at-least-eight-tankers-attacked-in-24-hours"
+    },
+    {
+      "icon": "barrel",
+      "titel": "Risikoprämie steigt",
+      "text": "Kriegsrisiko-Versicherung und Fracht teurer; bisher keine größeren Förderausfälle.",
+      "quelle": "CMB News",
+      "quelle_datum": "17.12.",
+      "link_anzeige": "commodity-board.com",
+      "link": "https://commodity-board.com/crude-oil-prices-jump-as-iran-tanker-strikes-escalate-in-hormuz"
     },
     {
       "icon": "bank",
-      "titel": "Dollar stützt Zinsen",
-      "text": "Hohe Inflationsdaten stärken Dollar und Zinserwartungen; Brent-Spanne 82–90 $.",
-      "quelle": "FinanceFeeds",
-      "quelle_datum": "16.12.",
-      "link_anzeige": "financefeeds.com",
-      "link": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/"
+      "titel": "US-Blockade, mehr Druck",
+      "text": "Seit 14.7. US-Blockade iranischer Häfen; Analyst erwartet weitere Angriffe.",
+      "quelle": "Political.org",
+      "quelle_datum": "17.12.",
+      "link_anzeige": "political.org",
+      "link": "https://political.org/2026/12/17/oil-prices-jump-more-than-3-as-iran-escalates-attacks-on-tankers-in-gulf-and-strait-of-hormuz/"
     }
   ],
   "prognose_kurz": {
-    "label": "Seitwärts, 83–88 $",
-    "text": "Lagerabbau und Hormus-Meldungen stützen; Überschuss und Dollar bremsen.",
+    "label": "Seitwärts, 86–92 $",
+    "text": "Hormus-Risiko stützt; Überschuss und Gewinnmitnahmen bremsen.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "IEA sieht 2027 Überschuss von 2,5 Mio. b/Tag; Nachfrage in Indien und China schwach.",
+    "text": "IEA sieht 2027 Überschuss von 2,5 Mio. b/Tag; Risikoprämie dürfte schwinden.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Angriffe bestätigt, Lager sinken weiter; Brent 88–92 $.",
-    "side": "Risiko und Überschuss im Patt; Brent 83–88 $.",
-    "down": "Meldungen verpuffen, Überschuss drückt; Brent 78–83 $."
+    "up": "Weitere Angriffe bestätigt; Brent 92–96 $.",
+    "side": "Risiko und Überschuss im Patt; Brent 86–92 $.",
+    "down": "Angriffe flauen ab, Überschuss drückt; Brent 82–86 $."
   },
   "watch": [
     {
       "icon": "ship",
-      "titel": "Hormus-Meldungen",
-      "text": "Angaben zu vier Tankern noch unbestätigt"
+      "titel": "Hormus / Tanker",
+      "text": "Iran kündigt „neue Phase“ der Kontrolle an"
     },
     {
       "icon": "barrel",
       "titel": "US-Lager",
-      "text": "Rohöl -2,1 Mio. b, Benzin +3,1 Mio. b"
+      "text": "Rohöl −2,1 Mio. b auf 422,5 Mio. b (EIA)"
     },
     {
       "icon": "bank",
-      "titel": "Dollar / Zinsen",
-      "text": "Hohe Inflation stützt Dollar und Zinserwartungen"
+      "titel": "US-Blockade",
+      "text": "Seit 14.7. in Kraft; weitere Eskalation möglich"
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 83/90 $ • WTI 76/82 $ (Orientierungszonen)"
+      "text": "Brent 86/92 $ • WTI 78/84 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Mi. bei 86,18 $, WTI bei 78,34 $.\nRebound stark, Überschuss 2027 bleibt Hauptthema.",
-  "quellen": "Quellen: AsiaOne/Reuters, FinScans, investinglive, FinanceFeeds (alle 16.12.)\nPreisvergleich: Schluss 16.12. vs. Di. 15.12. (83,17 $/76,08 $) • Stand 17.12.",
+  "einschaetzung": "Brent schloss Do. bei 89,66 $, WTI bei 81,51 $.\nRisikoprämie treibt, Überschuss 2027 bremst.",
+  "quellen": "Quellen: The Circuitry/Dow Jones, FXBrokerTrust, CMB News, Political.org (alle 17.12.)\nPreisvergleich: Schluss 17.12. vs. Mi. 16.12. (86,18 $/78,34 $) • Stand 18.12.",
   "szenarien_vergleich": {
     "up": {
       "trend": "more",
-      "text": "Tanker brennen, Lager überraschend leer"
+      "text": "Acht Tanker in 24 h getroffen"
     },
     "side": {
       "trend": "same",
@@ -103,7 +103,7 @@
     },
     "down": {
       "trend": "less",
-      "text": "Kräftiger Rebound, Angriffe unklar"
+      "text": "Rebound über 89 $, Risiko steigt"
     }
   }
 }
