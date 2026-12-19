@@ -1,0 +1,79 @@
+{
+  "titel": "Warum ist Öl in Dollar bepreist?",
+  "ziel_sekunden": 27,
+  "slides": [
+    {
+      "typ": "hook",
+      "titel": "Fast *80 %* des Ölhandels laufen in *Dollar*",
+      "sub": "Warum eigentlich?",
+      "sprech": "Rund achtzig Prozent des Ölhandels laufen in Dollar. Warum?"
+    },
+    {
+      "typ": "stat",
+      "emoji": "💵",
+      "label": "Anteil 2023",
+      "name": "Ölhandel in Dollar",
+      "wert": "~80 %",
+      "einheit": "des weltweiten Ölhandels",
+      "note": "Schätzung einer Großbank",
+      "sprech": "Etwa vier Fünftel werden in Dollar abgerechnet."
+    },
+    {
+      "typ": "list",
+      "titel": "So kam es *dazu*",
+      "foot": "Seit den 70ern ist der Dollar Standard.",
+      "zeilen": [
+        {
+          "emoji": "🤝",
+          "name": "1974: Partnerschaft USA und Saudi-Arabien"
+        },
+        {
+          "emoji": "🛢️",
+          "name": "Saudi-Öl wird in Dollar verkauft"
+        },
+        {
+          "emoji": "🌍",
+          "name": "Andere Förderländer folgen"
+        }
+      ],
+      "sprech": "Seit 1974 verkaufen die Saudis ihr Öl in Dollar, andere folgten."
+    },
+    {
+      "typ": "stat",
+      "emoji": "🌊",
+      "label": "Schluss 18.12.2026",
+      "name": "Brent",
+      "wert": "90,01 $",
+      "einheit": "pro Barrel",
+      "note": "Preis in Dollar, nicht in Euro",
+      "sprech": "Auch Brent wird in Dollar notiert: neunzig Dollar."
+    },
+    {
+      "typ": "points",
+      "titel": "Was das *bedeutet*",
+      "punkte": [
+        {
+          "icon": "euro",
+          "text": "Euro und Dollar wirken auf den Spritpreis"
+        },
+        {
+          "icon": "warn",
+          "text": "Sanktionierte Länder weichen auf Yuan aus"
+        },
+        {
+          "icon": "globe",
+          "text": "Der Dollar bleibt Standard im Ölhandel"
+        }
+      ],
+      "sprech": "Der Eurokurs wirkt auf den Spritpreis, manche Länder nutzen Yuan."
+    },
+    {
+      "typ": "cta",
+      "titel": "Verliert der Dollar *bald* seine Rolle im Öl?",
+      "kommentar": "Schreib es in die Kommentare!",
+      "quelle": "Quellen: Carnegie Endowment (06/2026), Atlantic Council, Fortune (28.03.2026), CFR, EnergyNow/WSJ (18.12.2026). Zahlen gerundet.",
+      "sprech": "Verliert der Dollar bald seine Rolle? Schreib es in die Kommentare!"
+    }
+  ],
+  "caption": "Warum wird Öl eigentlich in Dollar bezahlt? 💵🛢️\n\nRund 80 % des weltweiten Ölhandels wurden 2023 in US-Dollar abgerechnet (Schätzung einer Großbank, zitiert vom Carnegie Endowment). Die Wurzeln reichen zu einer Partnerschaft der USA mit Saudi-Arabien aus dem Jahr 1974 zurück, auch wenn es laut Atlantic Council kein offizielles Abkommen gibt.\n\n🌊 Brent schloss am 18.12.2026 bei 90,01 $ pro Barrel, also in Dollar und nicht in Euro. Deshalb wirkt der Eurokurs auf den Spritpreis. Sanktionierte Länder wie Iran oder Russland wichen zuletzt teils auf den Yuan aus.\n\nVerliert der Dollar bald seine Rolle im Öl? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Carnegie Endowment (06/2026), Atlantic Council, Fortune (28.03.2026), CFR, EnergyNow/WSJ (18.12.2026). Zahlen gerundet. Keine Anlageberatung.\n\n#öl #ölpreis #dollar #petrodollar #brent #rohöl #energie #wirtschaft #wusstest"
+}
