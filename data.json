@@ -1,70 +1,70 @@
 {
-  "datum": "Freitag, 18. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 89,66 $: zweiter Gewinntag, +4 %",
-  "subline": "Do.-Schluss; WTI 81,51 $, acht Tanker in 24 h angegriffen",
+  "datum": "Samstag, 19. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 90,01 $: Wochenplus von 6 %",
+  "subline": "Fr.-Schluss; WTI 81,25 $, Tanker-Angriffe treiben die Woche",
   "brent": {
-    "preis": "89,66",
-    "diff": "+3,48",
-    "pct": "+4,04",
+    "preis": "90,01",
+    "diff": "+0,35",
+    "pct": "+0,39",
     "dir": "up"
   },
   "wti": {
-    "preis": "81,51",
-    "diff": "+3,17",
-    "pct": "+4,05",
-    "dir": "up"
+    "preis": "81,25",
+    "diff": "-0,26",
+    "pct": "-0,32",
+    "dir": "down"
   },
-  "preis_hinweis": "Schluss Do., 17.12. • Quelle: Dow Jones/The Circuitry",
+  "preis_hinweis": "Schluss Fr., 18.12. (Börse zu) • Quelle: EnergyNow/WSJ",
   "news": [
     {
       "icon": "chart",
-      "titel": "Zweiter Gewinntag",
-      "text": "Brent +4,0 % auf 89,66 $, WTI +4,1 % auf 81,51 $; Erholung vom 4-Monatstief.",
-      "quelle": "The Circuitry/Dow Jones",
-      "quelle_datum": "17.12.",
-      "link_anzeige": "thecircuitry.to",
-      "link": "https://thecircuitry.to/article/brent-settles-at-8966-and-wti-at-8151-as-tanker-attacks-widen-mxs2s51t"
+      "titel": "Wochenplus über 6 %",
+      "text": "Brent +6,2 % auf 90,01 $, WTI +5,2 % auf 81,25 $; Erholung vom 4-Monatstief.",
+      "quelle": "EnergyNow",
+      "quelle_datum": "18.12.",
+      "link_anzeige": "energynow.com",
+      "link": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
     },
     {
       "icon": "ship",
-      "titel": "Acht Tanker angegriffen",
-      "text": "Mind. 8 Tanker in 24 h getroffen, 6 mit Rohöl; Iran gilt als Urheber.",
-      "quelle": "FXBrokerTrust",
-      "quelle_datum": "17.12.",
-      "link_anzeige": "fxbrokertrust.com",
-      "link": "https://www.fxbrokertrust.com/insights/oil-jumps-4-after-at-least-eight-tankers-attacked-in-24-hours"
+      "titel": "Tanker-Angriffe",
+      "text": "Mind. 8 Tanker in 24 h getroffen, so viele wie nie seit Kriegsbeginn im Februar.",
+      "quelle": "Nation Thailand",
+      "quelle_datum": "18.12.",
+      "link_anzeige": "nationthailand.com",
+      "link": "https://www.nationthailand.com/news/world/40074805"
     },
     {
       "icon": "barrel",
-      "titel": "Risikoprämie steigt",
-      "text": "Kriegsrisiko-Versicherung und Fracht teurer; bisher keine größeren Förderausfälle.",
-      "quelle": "CMB News",
-      "quelle_datum": "17.12.",
-      "link_anzeige": "commodity-board.com",
-      "link": "https://commodity-board.com/crude-oil-prices-jump-as-iran-tanker-strikes-escalate-in-hormuz"
+      "titel": "US-Rohöllager sinken",
+      "text": "Rohöl −2,1 Mio. b trotz erwartetem Aufbau; Golf-Exporte laut DBS 80–90 % vorkrieg.",
+      "quelle": "Admiral Markets",
+      "quelle_datum": "18.12.",
+      "link_anzeige": "admiralmarkets.com",
+      "link": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks"
     },
     {
       "icon": "bank",
-      "titel": "US-Blockade, mehr Druck",
-      "text": "Seit 14.7. US-Blockade iranischer Häfen; Analyst erwartet weitere Angriffe.",
-      "quelle": "Political.org",
-      "quelle_datum": "17.12.",
-      "link_anzeige": "political.org",
-      "link": "https://political.org/2026/12/17/oil-prices-jump-more-than-3-as-iran-escalates-attacks-on-tankers-in-gulf-and-strait-of-hormuz/"
+      "titel": "Überschuss 2027 bremst",
+      "text": "Erwarteter Überschuss 2027 und robuste Exporte begrenzten die Gewinne.",
+      "quelle": "The Circuitry",
+      "quelle_datum": "18.12.",
+      "link_anzeige": "thecircuitry.to",
+      "link": "https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6"
     }
   ],
   "prognose_kurz": {
     "label": "Seitwärts, 86–92 $",
-    "text": "Hormus-Risiko stützt; Überschuss und Gewinnmitnahmen bremsen.",
+    "text": "Angriffe stützen; Überschuss und dünner Weihnachtshandel bremsen.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "IEA sieht 2027 Überschuss von 2,5 Mio. b/Tag; Risikoprämie dürfte schwinden.",
+    "text": "Erwarteter Überschuss 2027 dürfte die Risikoprämie abbauen; OPEC sieht keinen.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Weitere Angriffe bestätigt; Brent 92–96 $.",
+    "up": "Neue Angriffe bestätigt; Brent 92–96 $.",
     "side": "Risiko und Überschuss im Patt; Brent 86–92 $.",
     "down": "Angriffe flauen ab, Überschuss drückt; Brent 82–86 $."
   },
@@ -72,17 +72,17 @@
     {
       "icon": "ship",
       "titel": "Hormus / Tanker",
-      "text": "Iran kündigt „neue Phase“ der Kontrolle an"
+      "text": "Minen-Behauptungen der IRGC unbestätigt"
     },
     {
       "icon": "barrel",
       "titel": "US-Lager",
-      "text": "Rohöl −2,1 Mio. b auf 422,5 Mio. b (EIA)"
+      "text": "Rohöl −2,1 Mio. b (Woche bis 11.12.)"
     },
     {
       "icon": "bank",
-      "titel": "US-Blockade",
-      "text": "Seit 14.7. in Kraft; weitere Eskalation möglich"
+      "titel": "Iran-Diplomatie",
+      "text": "Teheran: keine ernsten Verhandlungen"
     },
     {
       "icon": "chart",
@@ -90,20 +90,20 @@
       "text": "Brent 86/92 $ • WTI 78/84 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Do. bei 89,66 $, WTI bei 81,51 $.\nRisikoprämie treibt, Überschuss 2027 bremst.",
-  "quellen": "Quellen: The Circuitry/Dow Jones, FXBrokerTrust, CMB News, Political.org (alle 17.12.)\nPreisvergleich: Schluss 17.12. vs. Mi. 16.12. (86,18 $/78,34 $) • Stand 18.12.",
+  "einschaetzung": "Brent schloss Fr. bei 90,01 $, WTI bei 81,25 $.\nAngriffe treiben, Überschuss 2027 bremst.",
+  "quellen": "Quellen: EnergyNow, Nation Thailand, Admiral Markets, The Circuitry (alle 18.12.)\nPreisvergleich: Schluss 18.12. vs. Do. 17.12. (89,66 $/81,51 $) • Stand 19.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "more",
-      "text": "Acht Tanker in 24 h getroffen"
+      "trend": "same",
+      "text": "Brent hält über 90 $"
     },
     "side": {
-      "trend": "same",
-      "text": "Patt bleibt, Spanne nach oben"
+      "trend": "more",
+      "text": "Fr. nur +0,4 % / −0,3 %"
     },
     "down": {
-      "trend": "less",
-      "text": "Rebound über 89 $, Risiko steigt"
+      "trend": "same",
+      "text": "Überschuss-Sorge bleibt"
     }
   }
 }
