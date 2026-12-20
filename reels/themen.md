@@ -160,7 +160,7 @@ Typ: Reel
 - Warum Brent für Europa die Referenz ist
 
 ## Warum ist Öl in Dollar bepreist?
-Status: geplant
+Status: veröffentlicht
 Typ: Reel
 - Petrodollar: Ölhandel läuft fast weltweit in US-Dollar
 - Seit wann (70er Jahre), vor Veröffentlichung nachrecherchieren
