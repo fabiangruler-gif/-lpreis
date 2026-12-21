@@ -22,7 +22,7 @@
    "typ": "stat",
    "emoji": "⛽",
    "label": "ADAC, 16.12.2026",
-   "name": "Super E10",
+   "name": "E10",
    "wert": "1,84 €",
    "einheit": "pro Liter im Schnitt",
    "note": "Diesel: 2,06 € pro Liter",
@@ -74,11 +74,17 @@
   {
    "typ": "cta",
    "titel": "Hättest du das *gedacht*?",
-   "kommentar": "Was schätzt du: Wie viel vom Spritpreis ist Rohöl? Schreib es in die Kommentare!",
+   "kommentar": "Wie viel davon ist Rohöl? Schreib es in die Kommentare!",
    "quelle": "Quellen: Reuters/Newsquawk (18.12.2026), aktiencheck.de (21.12.2026), ADAC (16.12.2026), EZB-Kurse via Banca d'Italia und Banque de France. Zahlen gerundet.",
    "sprech": "Hättest du das gedacht? Schreib es in die Kommentare!",
    "stil": "frage"
   }
  ],
- "caption": "Was kostet ein Liter Rohöl wirklich? 🛢️⛽\n\nBrent schloss am 18.12.2026 bei rund 90 $ pro Barrel. Ein Barrel hat 159 Liter, das sind bei einem Kurs von etwa 1,07 $ pro Euro rund 53 Cent pro Liter Rohöl.\n\n⛽ An der Zapfsäule kostete Super E10 laut ADAC (16.12.2026) im Schnitt 1,84 € pro Liter, Diesel 2,06 €. Dazwischen liegen Raffinerie, Transport, Steuern, CO₂-Abgabe und die Marge der Tankstelle.\n\nWie viel vom Spritpreis ist Rohöl? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Reuters/Newsquawk (18.12.2026), aktiencheck.de (21.12.2026), ADAC (16.12.2026), EZB-Kurse via Banca d'Italia und Banque de France. Zahlen gerundet. Keine Anlageberatung.\n\n#öl #ölpreis #brent #rohöl #spritpreis #tanken #benzin #energie #wusstest"
+ "caption": "Was kostet ein Liter Rohöl wirklich? 🛢️⛽\n\nBrent schloss am 18.12.2026 bei rund 90 $ pro Barrel. Ein Barrel hat 159 Liter, das sind bei einem Kurs von etwa 1,07 $ pro Euro rund 53 Cent pro Liter Rohöl.\n\n⛽ An der Zapfsäule kostete Super E10 laut ADAC (16.12.2026) im Schnitt 1,84 € pro Liter, Diesel 2,06 €. Dazwischen liegen Raffinerie, Transport, Steuern, CO₂-Abgabe und die Marge der Tankstelle.\n\nWie viel vom Spritpreis ist Rohöl? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Reuters/Newsquawk (18.12.2026), aktiencheck.de (21.12.2026), ADAC (16.12.2026), EZB-Kurse via Banca d'Italia und Banque de France. Zahlen gerundet. Keine Anlageberatung.\n\n#öl #ölpreis #brent #rohöl #spritpreis #tanken #benzin #energie #wusstest",
+ "cover": {
+  "titel": "Rohöl kostet nur *53 Cent*",
+  "zahl": "~53 Cent",
+  "einheit": "pro Liter",
+  "emoji": "🛢️"
+ }
 }
