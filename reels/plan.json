@@ -113,6 +113,12 @@
       "slug": "oel-in-dollar",
       "thema": "Warum ist Öl in Dollar bepreist?",
       "status": "veröffentlicht"
+    },
+    {
+      "datum": "2026-12-22",
+      "slug": "rohoel-liter-preis",
+      "thema": "Was kostet ein Liter Rohöl wirklich?",
+      "status": "bereit"
     }
   ]
 }
