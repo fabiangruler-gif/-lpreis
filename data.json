@@ -1,109 +1,109 @@
 {
-  "datum": "Samstag, 19. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 90,01 $: Wochenplus von 6 %",
-  "subline": "Fr.-Schluss; WTI 81,25 $, Tanker-Angriffe treiben die Woche",
+  "datum": "Montag, 21. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 90,02 $: Iran weitet Angriffe aus",
+  "subline": "Fr.-Schluss; WTI 80,69 $, Brent Mo. früh ca. 90,6 $",
   "brent": {
-    "preis": "90,01",
-    "diff": "+0,35",
-    "pct": "+0,39",
+    "preis": "90,02",
+    "diff": "+0,36",
+    "pct": "+0,40",
     "dir": "up"
   },
   "wti": {
-    "preis": "81,25",
-    "diff": "-0,26",
-    "pct": "-0,32",
+    "preis": "80,69",
+    "diff": "-0,22",
+    "pct": "-0,27",
     "dir": "down"
   },
-  "preis_hinweis": "Schluss Fr., 18.12. (Börse zu) • Quelle: EnergyNow/WSJ",
+  "preis_hinweis": "Schluss Fr., 18.12. • WTI Feb-Kontrakt • Quelle: Reuters/Newsquawk",
   "news": [
     {
-      "icon": "chart",
-      "titel": "Wochenplus über 6 %",
-      "text": "Brent +6,2 % auf 90,01 $, WTI +5,2 % auf 81,25 $; Erholung vom 4-Monatstief.",
-      "quelle": "EnergyNow",
-      "quelle_datum": "18.12.",
-      "link_anzeige": "energynow.com",
-      "link": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
-    },
-    {
       "icon": "ship",
-      "titel": "Tanker-Angriffe",
-      "text": "Mind. 8 Tanker in 24 h getroffen, so viele wie nie seit Kriegsbeginn im Februar.",
+      "titel": "Angriffe auf Umlade-Tanker",
+      "text": "Iran greift Tanker beim Umladen außerhalb des Golfs an; Huthi treffen Pier in Jazan.",
       "quelle": "Nation Thailand",
-      "quelle_datum": "18.12.",
+      "quelle_datum": "21.12.",
       "link_anzeige": "nationthailand.com",
-      "link": "https://www.nationthailand.com/news/world/40074805"
-    },
-    {
-      "icon": "barrel",
-      "titel": "US-Rohöllager sinken",
-      "text": "Rohöl −2,1 Mio. b trotz erwartetem Aufbau; Golf-Exporte laut DBS 80–90 % vorkrieg.",
-      "quelle": "Admiral Markets",
-      "quelle_datum": "18.12.",
-      "link_anzeige": "admiralmarkets.com",
-      "link": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks"
+      "link": "https://www.nationthailand.com/news/world/40074861"
     },
     {
       "icon": "bank",
-      "titel": "Überschuss 2027 bremst",
-      "text": "Erwarteter Überschuss 2027 und robuste Exporte begrenzten die Gewinne.",
-      "quelle": "The Circuitry",
+      "titel": "IEA: Überschuss 2027",
+      "text": "IEA sieht 2027 Überschuss von 2,5 Mio. b/d (zuvor 3,8); Lageraufbau könnte ihn zehren.",
+      "quelle": "Gulf News",
       "quelle_datum": "18.12.",
-      "link_anzeige": "thecircuitry.to",
-      "link": "https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6"
+      "link_anzeige": "gulfnews.com",
+      "link": "https://gulfnews.com/business/energy/oil-prices-mixed-as-brent-and-wti-slip-as-murban-crude-jumps-42-outlook-for-2027-1.500788318"
+    },
+    {
+      "icon": "chart",
+      "titel": "Brent +6 % in der Woche",
+      "text": "Erster Wochengewinn seit 3 Wochen; Goldman: hohe Frachtraten bis Konfliktende.",
+      "quelle": "KRRO (Reuters)",
+      "quelle_datum": "20.12.",
+      "link_anzeige": "krro.com",
+      "link": "https://krro.com/2026/12/20/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/"
+    },
+    {
+      "icon": "barrel",
+      "titel": "China ohne 2027-Verträge",
+      "text": "Mehrere chinesische Raffinerien ohne 2027-Lieferverträge mit Nahost; Bohrinseln +4 auf 476.",
+      "quelle": "Newsquawk",
+      "quelle_datum": "18.12.",
+      "link_anzeige": "newsquawk.com",
+      "link": "https://www.newsquawk.com/headlines/crude-wrap-wti-g7-settles-usd-022-lower-at-usd-8069bbl"
     }
   ],
   "prognose_kurz": {
-    "label": "Seitwärts, 86–92 $",
-    "text": "Angriffe stützen; Überschuss und dünner Weihnachtshandel bremsen.",
-    "farbe": "yellow"
+    "label": "Leicht aufwärts, 88–94 $",
+    "text": "Angriffe auf Tanker stützen; Überschuss-Sorge deckelt den Anstieg.",
+    "farbe": "green"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "Erwarteter Überschuss 2027 dürfte die Risikoprämie abbauen; OPEC sieht keinen.",
+    "text": "IEA erwartet 2027 Überschuss; Risikoprämie schrumpft bei ruhigerer Lage.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Neue Angriffe bestätigt; Brent 92–96 $.",
-    "side": "Risiko und Überschuss im Patt; Brent 86–92 $.",
-    "down": "Angriffe flauen ab, Überschuss drückt; Brent 82–86 $."
+    "up": "Angriffe weiten sich aus; Brent 94–98 $.",
+    "side": "Risiko und Überschuss im Patt; Brent 87–93 $.",
+    "down": "Angriffe flauen ab; Brent 82–87 $."
   },
   "watch": [
     {
       "icon": "ship",
-      "titel": "Hormus / Tanker",
-      "text": "Minen-Behauptungen der IRGC unbestätigt"
+      "titel": "Hormus / Umladung",
+      "text": "Angriffe auf Tanker außerhalb des Golfs"
     },
     {
       "icon": "barrel",
-      "titel": "US-Lager",
-      "text": "Rohöl −2,1 Mio. b (Woche bis 11.12.)"
+      "titel": "Rotes Meer / Jazan",
+      "text": "Huthi-Angriffe auf Saudi-Raffinerie"
     },
     {
       "icon": "bank",
-      "titel": "Iran-Diplomatie",
-      "text": "Teheran: keine ernsten Verhandlungen"
+      "titel": "WTI-Verfall",
+      "text": "Jan-Kontrakt läuft 21.12. aus, Feb führend"
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 86/92 $ • WTI 78/84 $ (Orientierungszonen)"
+      "text": "Brent 86/94 $ • WTI 78/85 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Fr. bei 90,01 $, WTI bei 81,25 $.\nAngriffe treiben, Überschuss 2027 bremst.",
-  "quellen": "Quellen: EnergyNow, Nation Thailand, Admiral Markets, The Circuitry (alle 18.12.)\nPreisvergleich: Schluss 18.12. vs. Do. 17.12. (89,66 $/81,51 $) • Stand 19.12.",
+  "einschaetzung": "Brent schloss Fr. bei 90,02 $, WTI bei 80,69 $.\nTankerangriffe stützen, Überschuss 2027 bremst.",
+  "quellen": "Quellen: Nation Thailand (21.12.), KRRO/Reuters (20.12.), Gulf News, Newsquawk (18.12.)\nPreisvergleich: Schluss 18.12. vs. Do. 17.12. (Brent 89,66 $, WTI Feb 80,91 $) • Stand 21.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "same",
-      "text": "Brent hält über 90 $"
+      "trend": "more",
+      "text": "Neue Angriffe auf Umlade-Tanker"
     },
     "side": {
-      "trend": "more",
-      "text": "Fr. nur +0,4 % / −0,3 %"
+      "trend": "same",
+      "text": "Brent pendelt um 90 $"
     },
     "down": {
-      "trend": "same",
-      "text": "Überschuss-Sorge bleibt"
+      "trend": "less",
+      "text": "Eskalation statt Entspannung"
     }
   }
 }
