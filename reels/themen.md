@@ -167,7 +167,7 @@ Typ: Reel
 - Was das für Länder mit schwacher Währung bedeutet
 
 ## Was kostet ein Liter Rohöl wirklich?
-Status: geplant
+Status: veröffentlicht
 Typ: Reel
 - Aktuellen Brent-Preis durch 159 Liter teilen (Cent pro Liter)
 - Vergleich: Wasser im Supermarkt, Mineralwasser, Spritpreis an der Zapfsäule
