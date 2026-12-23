@@ -1,78 +1,79 @@
 {
-  "titel": "Wie viel Öl steckt in einem Auto-Leben?",
-  "ziel_sekunden": 27,
-  "slides": [
+ "titel": "Wie viel Öl steckt in einem Auto-Leben?",
+ "ziel_sekunden": 27,
+ "slides": [
+  {
+   "typ": "hook",
+   "titel": "Wie viel *Sprit* schluckt ein Auto in zehn Jahren?",
+   "sub": "Die Zahl ist riesig.",
+   "sprech": "Wie viel Sprit schluckt ein Auto in zehn Jahren?"
+  },
+  {
+   "typ": "stat",
+   "emoji": "⛽",
+   "label": "Ein Auto im Schnitt",
+   "name": "Spritverbrauch",
+   "wert": "900 Liter",
+   "einheit": "pro Jahr",
+   "note": "12.320 km bei 7,4 l/100 km",
+   "sprech": "Ein Auto fährt im Schnitt gut zwölftausend Kilometer und braucht neunhundert Liter pro Jahr."
+  },
+  {
+   "typ": "compare",
+   "a": {
+    "emoji": "⛽",
+    "label": "Benziner",
+    "name": "Pro Jahr",
+    "wert": "740 l",
+    "einheit": "Sprit"
+   },
+   "b": {
+    "emoji": "🛢️",
+    "label": "Diesel",
+    "name": "Pro Jahr",
+    "wert": "1.200 l",
+    "einheit": "Sprit"
+   },
+   "foot": "Diesel fährt mehr Kilometer: 17.187 statt 9.580 km pro Jahr.",
+   "sprech": "Diesel fahren viel mehr, darum brauchen sie deutlich mehr Sprit."
+  },
+  {
+   "typ": "stat",
+   "emoji": "🚗",
+   "label": "In zehn Jahren",
+   "name": "Spritverbrauch",
+   "wert": "9.000 Liter",
+   "einheit": "pro Auto",
+   "note": "Rechenbeispiel, gerundet",
+   "sprech": "In zehn Jahren sind das rund neuntausend Liter."
+  },
+  {
+   "typ": "points",
+   "titel": "Und das *Auto* selbst?",
+   "punkte": [
     {
-      "typ": "hook",
-      "titel": "Wie viel *Sprit* schluckt ein Auto in zehn Jahren?",
-      "sub": "Die Zahl ist riesig.",
-      "sprech": "Wie viel Sprit schluckt ein Auto in zehn Jahren?"
+     "icon": "pie",
+     "text": "Kunststoff: 14 bis 18 % vom Gewicht"
     },
     {
-      "typ": "stat",
-      "emoji": "⛽",
-      "label": "Ein Auto im Schnitt",
-      "name": "Spritverbrauch",
-      "wert": "900 Liter",
-      "einheit": "pro Jahr",
-      "note": "12.320 km bei 7,4 l/100 km",
-      "sprech": "Ein Auto fährt im Schnitt gut zwölftausend Kilometer und braucht neunhundert Liter pro Jahr."
+     "icon": "drop",
+     "text": "Meist auf fossiler Basis"
     },
     {
-      "typ": "compare",
-      "a": {
-        "emoji": "⛽",
-        "label": "Benziner",
-        "name": "Pro Jahr",
-        "wert": "740 l",
-        "einheit": "Sprit"
-      },
-      "b": {
-        "emoji": "🛢️",
-        "label": "Diesel",
-        "name": "Pro Jahr",
-        "wert": "1.200 l",
-        "einheit": "Sprit"
-      },
-      "foot": "Diesel fährt mehr Kilometer: 17.187 statt 9.580 km pro Jahr.",
-      "sprech": "Diesel fahren viel mehr, darum brauchen sie deutlich mehr Sprit."
-    },
-    {
-      "typ": "stat",
-      "emoji": "🚗",
-      "label": "In zehn Jahren",
-      "name": "Spritverbrauch",
-      "wert": "9.000 Liter",
-      "einheit": "pro Auto",
-      "note": "Rechenbeispiel, gerundet",
-      "sprech": "In zehn Jahren sind das rund neuntausend Liter."
-    },
-    {
-      "typ": "points",
-      "titel": "Und das *Auto* selbst?",
-      "punkte": [
-        {
-          "icon": "pie",
-          "text": "Kunststoff: 14 bis 18 % vom Gewicht"
-        },
-        {
-          "icon": "drop",
-          "text": "Meist auf fossiler Basis"
-        },
-        {
-          "icon": "warn",
-          "text": "Bis zu 220 kg pro Auto"
-        }
-      ],
-      "sprech": "Dazu kommt Kunststoff im Auto, meist auf fossiler Basis."
-    },
-    {
-      "typ": "cta",
-      "titel": "Wie viele *Kilometer* fährst du im Jahr?",
-      "kommentar": "Schreib es in die Kommentare!",
-      "quelle": "Quellen: KBA (Fahrleistung und Verbrauch 2023, via auto motor und sport, autohaus.de), Umweltbundesamt AutoRess-Factsheet 9 (Okt. 2025), ingenieur.de (15.6.2026). Zahlen gerundet.",
-      "sprech": "Wie viele Kilometer fährst du im Jahr? Schreib es in die Kommentare!"
+     "icon": "warn",
+     "text": "Bis zu 220 kg pro Auto"
     }
-  ],
-  "caption": "Wie viel Sprit schluckt ein Auto in zehn Jahren? ⛽\n\nEin Pkw in Deutschland fährt im Schnitt rund 12.320 km pro Jahr (KBA, 2023) und verbraucht dabei etwa 7,4 Liter auf 100 km. Das sind rund 900 Liter pro Jahr, in zehn Jahren etwa 9.000 Liter (Rechenbeispiel, gerundet).\n\n⛽ Benziner: ca. 740 Liter pro Jahr (9.580 km, 7,7 l/100 km)\n🛢️ Diesel: ca. 1.200 Liter pro Jahr (17.187 km, 7,0 l/100 km)\n🚗 Dazu kommt Kunststoff: 14 bis 18 % vom Autogewicht, meist auf fossiler Basis\n\nWie viele Kilometer fährst du im Jahr? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: KBA (Fahrleistung 2023 via auto motor und sport; Verbrauch 2023 vorläufig via autohaus.de), Umweltbundesamt AutoRess-Factsheet 9 (Stand 29.10.2025), ingenieur.de (15.6.2026). Zahlen gerundet. Keine Anlageberatung.\n\n#auto #sprit #benzin #diesel #ölpreis #tanken #kunststoff #energie #wirtschaft #finanzen"
+   ],
+   "sprech": "Dazu kommt Kunststoff im Auto, meist auf fossiler Basis."
+  },
+  {
+   "typ": "cta",
+   "titel": "Wie viele *Kilometer* fährst du im Jahr?",
+   "kommentar": "Schreib es in die Kommentare!",
+   "quelle": "Quellen: KBA (Fahrleistung und Verbrauch 2023, via auto motor und sport, autohaus.de), Umweltbundesamt AutoRess-Factsheet 9 (Okt. 2025), ingenieur.de (15.6.2026). Zahlen gerundet.",
+   "sprech": "Wie viele Kilometer fährst du im Jahr? Schreib es in die Kommentare!",
+   "stil": "ruhig"
+  }
+ ],
+ "caption": "Wie viel Sprit schluckt ein Auto in zehn Jahren? ⛽\n\nEin Pkw in Deutschland fährt im Schnitt rund 12.320 km pro Jahr (KBA, 2023) und verbraucht dabei etwa 7,4 Liter auf 100 km. Das sind rund 900 Liter pro Jahr, in zehn Jahren etwa 9.000 Liter (Rechenbeispiel, gerundet).\n\n⛽ Benziner: ca. 740 Liter pro Jahr (9.580 km, 7,7 l/100 km)\n🛢️ Diesel: ca. 1.200 Liter pro Jahr (17.187 km, 7,0 l/100 km)\n🚗 Dazu kommt Kunststoff: 14 bis 18 % vom Autogewicht, meist auf fossiler Basis\n\nWie viele Kilometer fährst du im Jahr? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: KBA (Fahrleistung 2023 via auto motor und sport; Verbrauch 2023 vorläufig via autohaus.de), Umweltbundesamt AutoRess-Factsheet 9 (Stand 29.10.2025), ingenieur.de (15.6.2026). Zahlen gerundet. Keine Anlageberatung.\n\n#auto #sprit #benzin #diesel #ölpreis #tanken #kunststoff #energie #wirtschaft #finanzen"
 }
