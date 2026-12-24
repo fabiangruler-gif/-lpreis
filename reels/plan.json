@@ -125,6 +125,12 @@
       "slug": "oel-auto-leben",
       "thema": "Wie viel Öl steckt in einem Auto-Leben?",
       "status": "veröffentlicht"
+    },
+    {
+      "datum": "2026-12-25",
+      "slug": "oel-elektroauto",
+      "thema": "Wie lange bleibt Öl noch wichtig? Elektroautos und die Ölnachfrage",
+      "status": "bereit"
     }
   ]
 }
