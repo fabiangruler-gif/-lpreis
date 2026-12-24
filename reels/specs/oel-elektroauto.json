@@ -1,89 +1,89 @@
 {
- "titel": "Wie lange bleibt Öl noch wichtig? Elektroautos und die Ölnachfrage",
- "ziel_sekunden": 27,
- "slides": [
-  {
-   "typ": "hook",
-   "titel": "Jedes *dritte* neue Auto ist schon elektrisch",
-   "sub": "Was heißt das für das Öl?",
-   "sprech": "Jedes dritte neue Auto ist elektrisch. Was heißt das fürs Öl?"
-  },
-  {
-   "typ": "stat",
-   "emoji": "🔌",
-   "label": "Deutschland, November 2026",
-   "name": "E-Auto-Anteil",
-   "wert": "38 %",
-   "einheit": "der Pkw-Neuzulassungen",
-   "note": "Vor einem Jahr: 22 %",
-   "sprech": "Im November waren es achtunddreißig Prozent."
-  },
-  {
-   "typ": "compare",
-   "a": {
-    "emoji": "🚗",
-    "label": "Weltweit 2025",
-    "name": "E-Autos verkauft",
-    "wert": "20 Mio.",
-    "einheit": "etwa jedes vierte Auto"
-   },
-   "b": {
-    "emoji": "🛢️",
-    "label": "Öl pro Tag gespart",
-    "name": "Verdrängt",
-    "wert": "1,7 Mio.",
-    "einheit": "Barrel pro Tag"
-   },
-   "foot": "Quelle: IEA Global EV Outlook 2026.",
-   "sprech": "Weltweit sparen E-Autos schon eins Komma sieben Millionen Barrel Öl pro Tag."
-  },
-  {
-   "typ": "list",
-   "titel": "Warum Öl *trotzdem* bleibt",
-   "foot": "Der Ölbedarf sinkt nicht von heute auf morgen.",
-   "zeilen": [
+  "titel": "Wie lange bleibt Öl noch wichtig? Elektroautos und die Ölnachfrage",
+  "ziel_sekunden": 27,
+  "slides": [
     {
-     "emoji": "🚛",
-     "name": "Lkw, Schiffe und Flugzeuge"
+      "typ": "hook",
+      "titel": "Jedes *dritte* neue Auto ist schon elektrisch",
+      "sub": "Was heißt das für das Öl?",
+      "sprech": "Jedes dritte neue Auto ist elektrisch. Was heißt das fürs Öl?"
     },
     {
-     "emoji": "🧪",
-     "name": "Kunststoff und Chemie"
+      "typ": "stat",
+      "emoji": "🔌",
+      "label": "Deutschland, Nov. 2026",
+      "name": "E-Autos",
+      "wert": "38 %",
+      "einheit": "der Pkw-Neuzulassungen",
+      "note": "Vor einem Jahr: 22 %",
+      "sprech": "Im November waren es achtunddreißig Prozent."
     },
     {
-     "emoji": "🚗",
-     "name": "Millionen Verbrenner im Bestand"
+      "typ": "compare",
+      "a": {
+        "emoji": "🚗",
+        "label": "Weltweit 2025",
+        "name": "Verkauft",
+        "wert": "20 Mio.",
+        "einheit": "etwa jedes vierte Auto"
+      },
+      "b": {
+        "emoji": "🛢️",
+        "label": "Pro Tag gespart",
+        "name": "Verdrängt",
+        "wert": "1,7 Mio.",
+        "einheit": "Barrel pro Tag"
+      },
+      "foot": "Quelle: IEA Global EV Outlook 2026.",
+      "sprech": "Weltweit sparen E-Autos schon eins Komma sieben Millionen Barrel Öl pro Tag."
+    },
+    {
+      "typ": "list",
+      "titel": "Warum Öl *trotzdem* bleibt",
+      "foot": "Der Ölbedarf sinkt nicht von heute auf morgen.",
+      "zeilen": [
+        {
+          "emoji": "🚛",
+          "name": "Lkw, Schiffe und Flugzeuge"
+        },
+        {
+          "emoji": "🧪",
+          "name": "Kunststoff und Chemie"
+        },
+        {
+          "emoji": "🚗",
+          "name": "Millionen Verbrenner im Bestand"
+        }
+      ],
+      "sprech": "Doch Lkw, Flugzeuge und Kunststoff brauchen weiter Öl."
+    },
+    {
+      "typ": "points",
+      "titel": "Was die *IEA* erwartet",
+      "punkte": [
+        {
+          "icon": "clock",
+          "text": "Ölnachfrage erreicht um 2030 ihren Höhepunkt"
+        },
+        {
+          "icon": "chart",
+          "text": "Danach sinkt sie langsam"
+        },
+        {
+          "icon": "warn",
+          "text": "Bei heutiger Politik: kein Höhepunkt"
+        }
+      ],
+      "sprech": "Die IEA erwartet den Höhepunkt der Nachfrage um zweitausenddreißig."
+    },
+    {
+      "typ": "cta",
+      "titel": "Fährst du schon *elektrisch*?",
+      "kommentar": "Schreib es in die Kommentare!",
+      "quelle": "Quellen: KBA/electrive (November 2026), IEA Global EV Outlook 2026, IEA World Energy Outlook 2026 (OPIS). Zahlen gerundet.",
+      "sprech": "Fährst du schon elektrisch? Schreib es in die Kommentare!",
+      "stil": "frage"
     }
-   ],
-   "sprech": "Doch Lkw, Flugzeuge und Kunststoff brauchen weiter Öl."
-  },
-  {
-   "typ": "points",
-   "titel": "Was die *IEA* erwartet",
-   "punkte": [
-    {
-     "icon": "clock",
-     "text": "Ölnachfrage erreicht um 2030 ihren Höhepunkt"
-    },
-    {
-     "icon": "chart",
-     "text": "Danach sinkt sie langsam"
-    },
-    {
-     "icon": "warn",
-     "text": "Bei heutiger Politik: kein Höhepunkt"
-    }
-   ],
-   "sprech": "Die IEA erwartet den Höhepunkt der Nachfrage um zweitausenddreißig."
-  },
-  {
-   "typ": "cta",
-   "titel": "Fährst du schon *elektrisch*?",
-   "kommentar": "Schreib es in die Kommentare!",
-   "quelle": "Quellen: KBA/electrive (November 2026), IEA Global EV Outlook 2026, IEA World Energy Outlook 2026 (OPIS). Zahlen gerundet.",
-   "sprech": "Fährst du schon elektrisch? Schreib es in die Kommentare!",
-   "stil": "frage"
-  }
- ],
- "caption": "Wie lange bleibt Öl noch wichtig? 🔌\n\nIm November 2026 war in Deutschland schon jede dritte Neuzulassung ein E-Auto: 38,0 % laut KBA (November 2025: 22,2 %).\n\nWeltweit:\n🚗 2025 wurden über 20 Millionen E-Autos verkauft, etwa jedes vierte neue Auto\n🛢️ Sie verdrängen laut IEA rund 1,7 Millionen Barrel Öl pro Tag\n📈 Die IEA erwartet den Höhepunkt der Ölnachfrage um 2030, bei unveränderter Politik gäbe es aber keinen\n\nÖl bleibt wichtig: für Lkw, Schiffe, Flugzeuge und Kunststoff.\n\nFährst du schon elektrisch? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: KBA/electrive (November 2026), IEA Global EV Outlook 2026, IEA World Energy Outlook 2026 (OPIS, 19.11.2026). Zahlen gerundet. Keine Anlageberatung.\n\n#elektroauto #ölpreis #iea #kba #emobilität #tanken #energie #wirtschaft #finanzen #öl"
+  ],
+  "caption": "Wie lange bleibt Öl noch wichtig? 🔌\n\nIm November 2026 war in Deutschland schon jede dritte Neuzulassung ein E-Auto: 38,0 % laut KBA (November 2025: 22,2 %).\n\nWeltweit:\n🚗 2025 wurden über 20 Millionen E-Autos verkauft, etwa jedes vierte neue Auto\n🛢️ Sie verdrängen laut IEA rund 1,7 Millionen Barrel Öl pro Tag\n📈 Die IEA erwartet den Höhepunkt der Ölnachfrage um 2030, bei unveränderter Politik gäbe es aber keinen\n\nÖl bleibt wichtig: für Lkw, Schiffe, Flugzeuge und Kunststoff.\n\nFährst du schon elektrisch? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: KBA/electrive (November 2026), IEA Global EV Outlook 2026, IEA World Energy Outlook 2026 (OPIS, 19.11.2026). Zahlen gerundet. Keine Anlageberatung.\n\n#elektroauto #ölpreis #iea #kba #emobilität #tanken #energie #wirtschaft #finanzen #öl"
 }
