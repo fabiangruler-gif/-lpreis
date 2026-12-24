@@ -1,72 +1,72 @@
 {
-  "datum": "Mittwoch, 23. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent springt auf 93,90 $: +3,6 %",
-  "subline": "Di.-Schluss; WTI 84,34 $, Tanker vor Irak und VAE getroffen",
+  "datum": "Donnerstag, 24. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent fällt auf 90,65 $: −3,5 %",
+  "subline": "Mi.-Schluss; WTI 81,29 $, Trump: kein Angriff geplant",
   "brent": {
-    "preis": "93,90",
-    "diff": "+3,29",
-    "pct": "+3,63",
-    "dir": "up"
+    "preis": "90,65",
+    "diff": "-3,25",
+    "pct": "-3,46",
+    "dir": "down"
   },
   "wti": {
-    "preis": "84,34",
-    "diff": "+2,67",
-    "pct": "+3,27",
-    "dir": "up"
+    "preis": "81,29",
+    "diff": "-3,05",
+    "pct": "-3,62",
+    "dir": "down"
   },
-  "preis_hinweis": "Schluss Di., 22.12. • WTI Feb-Kontrakt • Quelle: GlobalOilShock",
+  "preis_hinweis": "Schluss Mi., 23.12. • WTI Feb-Kontrakt • Quelle: Rigzone",
   "news": [
     {
       "icon": "ship",
-      "titel": "Tanker bei Irak/VAE getroffen",
-      "text": "Tanker vor Basra und Khor Fakkan getroffen; Crew in Sicherheit, Täter unklar.",
-      "quelle": "Global Oil Shock",
-      "quelle_datum": "22.12.",
-      "link_anzeige": "globaloilshock.com",
-      "link": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
-    },
-    {
-      "icon": "barrel",
-      "titel": "Huthi: Angriffe auf Saudis",
-      "text": "Huthi melden Angriffe auf Jazan und Aramco; Riad bestätigt keine Schäden.",
-      "quelle": "Nation Thailand",
-      "quelle_datum": "23.12.",
-      "link_anzeige": "nationthailand.com",
-      "link": "https://www.nationthailand.com/news/world/40074950"
-    },
-    {
-      "icon": "chart",
-      "titel": "Überschuss ab 2027 erwartet",
-      "text": "Terminkurve steil backwardiert; Analysten sehen Gleichgewicht unter 60 $ ab 2027.",
-      "quelle": "Commodity Board",
-      "quelle_datum": "22.12.",
-      "link_anzeige": "commodity-board.com",
-      "link": "https://commodity-board.com/crude-oil-prices-rise-as-futures-curve-steepens-on-holiday-trade"
+      "titel": "Tanker vor Basra getroffen",
+      "text": "Drohnen trafen drei Tanker vor Basra; mindestens vier weitere in dieser Woche.",
+      "quelle": "Business Standard",
+      "quelle_datum": "24.12.",
+      "link_anzeige": "business-standard.com",
+      "link": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html"
     },
     {
       "icon": "bank",
-      "titel": "Goldman: Frachtraten hoch",
-      "text": "Goldman: Hohe Frachtkosten bis Konfliktende möglich; Hormus-Sicherheit zentral.",
-      "quelle": "Sunday Guardian",
-      "quelle_datum": "22.12.",
-      "link_anzeige": "sundayguardianlive.com",
-      "link": "https://sundayguardianlive.com/business/brent-crude-oil-price-today-december-22-brent-crude-trades-below-91-wti-hovers-near-82-as-us-iran-conflict-escalates-check-latest-brent-crude-wti-oil-rates-today-339492/"
+      "titel": "Trump: kein Schlag geplant",
+      "text": "Kein „unmittelbarer Plan“ gegen Iran; Brent beendet fünf Gewinntage in Folge.",
+      "quelle": "Rigzone",
+      "quelle_datum": "23.12.",
+      "link_anzeige": "rigzone.com",
+      "link": "https://www.rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
+    },
+    {
+      "icon": "chart",
+      "titel": "US-Lager überraschend höher",
+      "text": "EIA: Rohöllager +0,83 Mio. b auf 423,3 Mio. b; erwartet war ein Abbau.",
+      "quelle": "Global Oil Shock",
+      "quelle_datum": "23.12.",
+      "link_anzeige": "globaloilshock.com",
+      "link": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+    },
+    {
+      "icon": "barrel",
+      "titel": "Iran meldet Minentreffer",
+      "text": "IRGC: Tanker bei Hormus auf Minen gelaufen; unabhängig nicht bestätigt.",
+      "quelle": "Invezz",
+      "quelle_datum": "23.12.",
+      "link_anzeige": "invezz.com",
+      "link": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
     }
   ],
   "prognose_kurz": {
-    "label": "Leicht aufwärts, 92–97 $",
-    "text": "Angriffe im Golf stützen; dünner Handel kann Ausschläge verstärken.",
-    "farbe": "green"
+    "label": "Seitwärts, 88–93 $",
+    "text": "Kein Schlag geplant dämpft, Tankerangriffe stützen; dünner Feiertagshandel.",
+    "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "Analysten erwarten Überschuss; Risikoprämie schrumpft bei Beruhigung.",
+    "text": "Überschuss 2027 erwartet; Risikoprämie schrumpft bei Entspannung.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Angriffe weiten sich aus; Brent 96–100 $.",
-    "side": "Risiko und Überschuss im Patt; Brent 91–96 $.",
-    "down": "Angriffe flauen ab; Brent 86–91 $."
+    "up": "Neue Angriffe, Hormus-Eskalation; Brent 93–97 $.",
+    "side": "Risiko und Angebot im Patt; Brent 88–93 $.",
+    "down": "Entspannung, Lageraufbau; Brent 85–88 $."
   },
   "watch": [
     {
@@ -76,34 +76,34 @@
     },
     {
       "icon": "bank",
-      "titel": "EIA-Lagerbericht",
-      "text": "Mi. 23.12., 15:30 UTC; Erwartung: -0,3 Mio. b"
+      "titel": "Trump / Iran",
+      "text": "Blockade bleibt; nächster Schritt offen"
     },
     {
       "icon": "barrel",
-      "titel": "Saudi / Huthi",
-      "text": "Jazan, Aramco: Schäden unbestätigt"
+      "titel": "Feiertagshandel",
+      "text": "ICE schließt 24.12. früh, 25.12. zu"
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 90/97 $ • WTI 82/88 $ (Orientierungszonen)"
+      "text": "Brent 88/94 $ • WTI 79/85 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Di. bei 93,90 $, WTI bei 84,34 $.\nAngriffe stützen, Überschuss 2027 bremst.",
-  "quellen": "Quellen: Global Oil Shock (22.12.), Nation Thailand (23.12.), Commodity Board (22.12.), Sunday Guardian (22.12.)\nPreisvergleich: Schluss 22.12. vs. 21.12. (Brent 90,61 $, WTI Feb 81,67 $) • Stand 23.12.",
+  "einschaetzung": "Brent schloss Mi. bei 90,65 $, WTI bei 81,29 $.\nKein Schlag geplant dämpft; Angriffe stützen weiter.",
+  "quellen": "Quellen: Business Standard (24.12.), Rigzone (23.12.), Global Oil Shock (23.12.), Invezz (23.12.)\nPreisvergleich: Schluss 23.12. vs. 22.12. (Brent 93,90 $, WTI Feb 84,34 $) • Stand 24.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "more",
-      "text": "Tanker bei Irak, VAE getroffen"
+      "trend": "less",
+      "text": "Trump: kein Schlag geplant"
     },
     "side": {
-      "trend": "same",
-      "text": "Brent hält sich über 90 $"
+      "trend": "more",
+      "text": "Kurs nach Rückgang um 90 $"
     },
     "down": {
-      "trend": "less",
-      "text": "Fünfter Anstieg in Folge"
+      "trend": "same",
+      "text": "Lageraufbau, aber Angriffe laufen"
     }
   }
 }
