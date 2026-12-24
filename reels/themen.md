@@ -174,7 +174,7 @@ Typ: Reel
 - Hook: "Rohöl ist billiger als Mineralwasser"
 
 ## Wie viel Öl steckt in einem Auto-Leben?
-Status: geplant
+Status: veröffentlicht
 Typ: Reel
 - Verbrauch bei durchschnittlicher Laufleistung (Zahlen vor Veröffentlichung recherchieren)
 - Plus Öl für Reifen, Kunststoff, Lack
