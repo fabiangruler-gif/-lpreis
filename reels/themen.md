@@ -188,7 +188,7 @@ Typ: Reel
 - Warum Öl mehr ist als Sprit
 
 ## Wie lange bleibt Öl noch wichtig? Elektroautos und die Ölnachfrage
-Status: geplant
+Status: veröffentlicht
 Typ: Reel
 - Anteil E-Autos an Neuzulassungen 2026 (KBA/ACEA recherchieren)
 - Wie viel Ölnachfrage ein E-Auto ersetzt
