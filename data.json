@@ -1,7 +1,7 @@
 {
-  "datum": "Freitag, 25. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent stabil bei 90,80 $: +0,2 %",
-  "subline": "Do.-Schluss; WTI 80,93 $, Börsen zu, Handel ab Mo. 28.12.",
+  "datum": "Samstag, 26. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 90,80 $: Wochenplus 0,9 %",
+  "subline": "Do.-Schluss; WTI 80,93 $; Handel erst wieder Mo. 28.12.",
   "brent": {
     "preis": "90,80",
     "diff": "+0,15",
@@ -14,70 +14,70 @@
     "pct": "-0,44",
     "dir": "down"
   },
-  "preis_hinweis": "Schluss Do., 24.12. • Feb-Kontrakt • Quelle: Nation Thailand",
+  "preis_hinweis": "Schluss Do., 24.12. • Feb-Kontrakt • Quelle: The National",
   "news": [
     {
       "icon": "ship",
-      "titel": "Tanker vor Oman getroffen",
-      "text": "Zwei Tanker vor Oman angegriffen, mehrere Verletzte (UKMTO); Crew eines Schleppers sicher.",
-      "quelle": "Nation Thailand",
+      "titel": "Tanker vor Al Jubail getroffen",
+      "text": "UKMTO: Projektil trifft Tanker vor Al Jubail (Saudi-Arabien); IRGC meldet zwei Minentreffer.",
+      "quelle": "Khaleej Times",
       "quelle_datum": "25.12.",
-      "link_anzeige": "nationthailand.com",
-      "link": "https://www.nationthailand.com/news/world/40075037"
-    },
-    {
-      "icon": "bank",
-      "titel": "Houthi-Angriffe nur behauptet",
-      "text": "Houthis melden Angriffe auf Saudi-Anlagen; unbestätigt. Kuwait wehrt Drohnen ab.",
-      "quelle": "The Company Chronicle",
-      "quelle_datum": "24.12.",
-      "link_anzeige": "thecompanychronicle.com",
-      "link": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
+      "link_anzeige": "khaleejtimes.com",
+      "link": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-25-2026"
     },
     {
       "icon": "chart",
-      "titel": "US-Lager höher als erwartet",
-      "text": "EIA: Rohöl +0,83 Mio. b auf 423,3 Mio. b; erwartet war ein Abbau von 0,76 Mio. b.",
-      "quelle": "EnergyNow",
-      "quelle_datum": "24.12.",
-      "link_anzeige": "energynow.com",
-      "link": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
+      "titel": "Wochenbilanz: Brent +0,9 %",
+      "text": "WTI −0,4 % zur Woche; Hormus-Durchsatz 11,9 Mio. b/Tag, rund 70 % des Vorkriegswerts.",
+      "quelle": "The National",
+      "quelle_datum": "25.12.",
+      "link_anzeige": "thenationalnews.com",
+      "link": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
     },
     {
       "icon": "barrel",
-      "titel": "Überschuss 2027 im Blick",
-      "text": "Golf-Exporte fast auf Vorkriegsniveau; Markt rechnet 2027 mit Überschuss.",
-      "quelle": "The Circuitry",
-      "quelle_datum": "24.12.",
-      "link_anzeige": "thecircuitry.to",
-      "link": "https://thecircuitry.to/article/brent-settles-at-9080-and-wti-at-8093-as-iran-fears-ease-my22vttz"
+      "titel": "Märzkontrakt bei 88,22 $",
+      "text": "Brent-März schloss Do. bei 88,22 $, Februar bei 90,80 $; Preiskurve fällt nach hinten.",
+      "quelle": "Global Oil Shock",
+      "quelle_datum": "25.12.",
+      "link_anzeige": "globaloilshock.com",
+      "link": "https://globaloilshock.com/en/news/oil-price-week-52-2026/"
+    },
+    {
+      "icon": "bank",
+      "titel": "Iran: weitere Tanker getroffen",
+      "text": "Irans Armee zählt 6 Tanker seit Di.; CENTCOM wies ähnliche Meldungen zuvor zurück.",
+      "quelle": "Daily Caller",
+      "quelle_datum": "25.12.",
+      "link_anzeige": "dailycaller.com",
+      "link": "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa/"
     }
   ],
   "prognose_kurz": {
     "label": "Seitwärts, 88–93 $",
-    "text": "Trump dämpft, Angriffe stützen; Börsen bis Mo. zu, Start womöglich nervös.",
+    "text": "Tankerangriffe stützen, Trumps Zurückhaltung dämpft; Börsen bis Mo. zu.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "Überschuss 2027 erwartet; Rallyes ohne echten Ausfall kaum nachhaltig.",
+    "text": "IEA sieht 2027 Überschuss von 2,5 Mio. b/Tag; Reservenaufbau bremst ihn.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Bestätigte Schäden an Saudi-Anlagen; Brent 93–97 $.",
+    "up": "Mehr Tankertreffer, Saudi-Anlagen beschädigt; Brent 93–97 $.",
     "side": "Risiko und Angebot im Patt; Brent 88–93 $.",
-    "down": "Entspannung, Lageraufbau; Brent 85–88 $."
+    "down": "Entspannung, Hormus-Verkehr erholt; Brent 85–88 $."
   },
   "watch": [
     {
       "icon": "ship",
       "titel": "Hormus / Golf",
-      "text": "Tankerangriffe vor Oman, Schiffsverkehr"
+      "text": "Minen- und Projektilangriffe auf Tanker"
     },
     {
       "icon": "bank",
       "titel": "Saudi-Arabien",
-      "text": "Houthi-Angriffe: Schäden bestätigt?"
+      "text": "Al Jubail, Houthi-Drohnen auf Riad"
     },
     {
       "icon": "barrel",
@@ -90,20 +90,20 @@
       "text": "Brent 88/94 $ • WTI 79/85 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Do. bei 90,80 $, WTI bei 80,93 $.\nAngriffe stützen, Überschuss 2027 bremst.",
-  "quellen": "Quellen: Nation Thailand (25.12.), The Company Chronicle (24.12.), EnergyNow (24.12.), The Circuitry (24.12.)\nVergleich: Schluss 24.12. vs. 23.12. (Brent 90,65 $, WTI 81,29 $) • Stand 25.12.",
+  "einschaetzung": "Brent schloss Do. bei 90,80 $, WTI bei 80,93 $.\nTankerangriffe stützen, Überschuss 2027 bremst.",
+  "quellen": "Quellen: Khaleej Times (25.12.), The National (25.12.), Global Oil Shock (25.12.), Daily Caller (25.12.)\nVergleich: Schluss 24.12. vs. 23.12. (Brent 90,65 $, WTI 81,29 $) • Stand 26.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "same",
-      "text": "Angriffe laufen, Schäden unbestätigt"
+      "trend": "more",
+      "text": "Weitere Tankertreffer, auch Al Jubail"
     },
     "side": {
-      "trend": "more",
-      "text": "Kurs nach −3 %-Tag fast unverändert"
+      "trend": "same",
+      "text": "Kurse wegen Feiertag unverändert"
     },
     "down": {
-      "trend": "same",
-      "text": "Lageraufbau, aber Angriffe laufen"
+      "trend": "less",
+      "text": "Angriffe weiter, keine Entspannung"
     }
   }
 }
