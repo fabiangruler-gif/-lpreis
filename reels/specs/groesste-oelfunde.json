@@ -1,70 +1,89 @@
 {
-  "titel": "Die größten Ölfunde der Geschichte",
-  "ziel_sekunden": 27,
-  "slides": [
+ "titel": "Die größten Ölfunde der Geschichte",
+ "ziel_sekunden": 27,
+ "slides": [
+  {
+   "typ": "hook",
+   "titel": "Dieses *Ölfeld* ist 280 Kilometer lang",
+   "sub": "Ghawar in Saudi-Arabien.",
+   "sprech": "Dieses Ölfeld ist zweihundertachtzig Kilometer lang."
+  },
+  {
+   "typ": "stat",
+   "emoji": "🛢️",
+   "label": "Ghawar, Saudi-Arabien",
+   "name": "Gefördert seit 1951",
+   "wert": "65 Mrd.",
+   "einheit": "Barrel Öl",
+   "note": "Stand 2010, Aramco",
+   "sprech": "Mehr als fünfundsechzig Milliarden Barrel kamen hier schon heraus."
+  },
+  {
+   "typ": "points",
+   "titel": "Das *Rekordfeld* Ghawar",
+   "punkte": [
     {
-      "typ": "hook",
-      "titel": "Dieses *Ölfeld* ist 280 Kilometer lang",
-      "sub": "Ghawar in Saudi-Arabien.",
-      "sprech": "Dieses Ölfeld ist zweihundertachtzig Kilometer lang."
+     "icon": "clock",
+     "text": "Entdeckt 1948"
     },
     {
-      "typ": "stat",
-      "emoji": "🛢️",
-      "label": "Ghawar, Saudi-Arabien",
-      "name": "Gefördert seit 1951",
-      "wert": "65 Mrd.",
-      "einheit": "Barrel Öl",
-      "note": "Stand 2010, Aramco",
-      "sprech": "Mehr als fünfundsechzig Milliarden Barrel kamen hier schon heraus."
+     "icon": "globe",
+     "text": "280 km lang, 30 km breit"
     },
     {
-      "typ": "points",
-      "titel": "Das *Rekordfeld* Ghawar",
-      "punkte": [
-        { "icon": "clock", "text": "Entdeckt 1948" },
-        { "icon": "globe", "text": "280 km lang, 30 km breit" },
-        { "icon": "drop", "text": "Größtes konventionelles Ölfeld" }
-      ],
-      "sprech": "Entdeckt 1948, größtes konventionelles Ölfeld der Welt."
-    },
-    {
-      "typ": "compare",
-      "a": {
-        "emoji": "🏝️",
-        "label": "Größtes Feld",
-        "name": "Mittelplate",
-        "wert": "0,69 Mio. t",
-        "einheit": "Förderung 2025"
-      },
-      "b": {
-        "emoji": "🇩🇪",
-        "label": "Alle Felder",
-        "name": "Deutschland",
-        "wert": "1,55 Mio. t",
-        "einheit": "Förderung 2025"
-      },
-      "foot": "Mittelplate im Wattenmeer liefert fast die Hälfte.",
-      "sprech": "Deutschlands größtes Feld, Mittelplate, liefert fast die Hälfte der Förderung."
-    },
-    {
-      "typ": "list",
-      "titel": "Warum Deutschland *klein* bleibt",
-      "foot": "Eigene Förderung deckt nur etwa 1,75 % des Bedarfs.",
-      "zeilen": [
-        { "emoji": "📉", "name": "Alte Felder werden leer" },
-        { "emoji": "💸", "name": "Neue lohnen sich selten" },
-        { "emoji": "🌍", "name": "Der Rest wird importiert" }
-      ],
-      "sprech": "Der eigene Beitrag deckt nur knapp zwei Prozent des Bedarfs."
-    },
-    {
-      "typ": "cta",
-      "titel": "Kanntest du *Ghawar*?",
-      "kommentar": "Schreib es in die Kommentare!",
-      "quelle": "Quellen: Wikipedia und SPE PetroWiki (Ghawar), BVEG Jahresbericht 2025. Zahlen gerundet.",
-      "sprech": "Kanntest du Ghawar? Schreib es in die Kommentare!"
+     "icon": "drop",
+     "text": "Größtes konventionelles Ölfeld"
     }
-  ],
-  "caption": "Die größten Ölfunde der Geschichte 🛢️\n\nGhawar in Saudi-Arabien wurde 1948 entdeckt, ist rund 280 km lang und 30 km breit und gilt als größtes konventionelles Ölfeld der Welt. Seit 1951 wurden dort laut Aramco (Stand 2010) über 65 Milliarden Barrel gefördert.\n\nZum Vergleich Deutschland 2025:\n🏝️ Mittelplate im Wattenmeer: rund 0,69 Mio. t\n🇩🇪 Gesamtförderung: rund 1,55 Mio. t\n🌍 Deckt nur etwa 1,75 % des Bedarfs\n\nKanntest du Ghawar? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Wikipedia und SPE PetroWiki (Ghawar), BVEG Jahresbericht 2025. Zahlen gerundet. Keine Anlageberatung.\n\n#ghawar #öl #saudiarabien #ölfeld #mittelplate #ölpreis #energie #wirtschaft #finanzen #rohöl"
+   ],
+   "sprech": "Entdeckt 1948, größtes konventionelles Ölfeld der Welt."
+  },
+  {
+   "typ": "compare",
+   "a": {
+    "emoji": "🏝️",
+    "label": "Größtes Feld",
+    "name": "Mittelplate",
+    "wert": "0,69 Mio. t",
+    "einheit": "Förderung 2025"
+   },
+   "b": {
+    "emoji": "🇩🇪",
+    "label": "Alle Felder",
+    "name": "Deutschland",
+    "wert": "1,55 Mio. t",
+    "einheit": "Förderung 2025"
+   },
+   "foot": "Mittelplate im Wattenmeer liefert fast die Hälfte.",
+   "sprech": "Deutschlands größtes Feld, Mittelplate, liefert fast die Hälfte der Förderung."
+  },
+  {
+   "typ": "list",
+   "titel": "Warum Deutschland *klein* bleibt",
+   "foot": "Eigene Förderung deckt nur etwa 1,75 % des Bedarfs.",
+   "zeilen": [
+    {
+     "emoji": "📉",
+     "name": "Alte Felder werden leer"
+    },
+    {
+     "emoji": "💸",
+     "name": "Neue lohnen sich selten"
+    },
+    {
+     "emoji": "🌍",
+     "name": "Der Rest wird importiert"
+    }
+   ],
+   "sprech": "Der eigene Beitrag deckt nur knapp zwei Prozent des Bedarfs."
+  },
+  {
+   "typ": "cta",
+   "titel": "Kanntest du *Ghawar*?",
+   "kommentar": "Schreib es in die Kommentare!",
+   "quelle": "Quellen: Wikipedia und SPE PetroWiki (Ghawar), BVEG Jahresbericht 2025. Zahlen gerundet.",
+   "sprech": "Kanntest du Ghawar? Schreib es in die Kommentare!",
+   "stil": "ruhig"
+  }
+ ],
+ "caption": "Die größten Ölfunde der Geschichte 🛢️\n\nGhawar in Saudi-Arabien wurde 1948 entdeckt, ist rund 280 km lang und 30 km breit und gilt als größtes konventionelles Ölfeld der Welt. Seit 1951 wurden dort laut Aramco (Stand 2010) über 65 Milliarden Barrel gefördert.\n\nZum Vergleich Deutschland 2025:\n🏝️ Mittelplate im Wattenmeer: rund 0,69 Mio. t\n🇩🇪 Gesamtförderung: rund 1,55 Mio. t\n🌍 Deckt nur etwa 1,75 % des Bedarfs\n\nKanntest du Ghawar? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Wikipedia und SPE PetroWiki (Ghawar), BVEG Jahresbericht 2025. Zahlen gerundet. Keine Anlageberatung.\n\n#ghawar #öl #saudiarabien #ölfeld #mittelplate #ölpreis #energie #wirtschaft #finanzen #rohöl"
 }
