@@ -195,7 +195,7 @@ Typ: Reel
 - IEA-Prognose zum Nachfrage-Höhepunkt
 
 ## Die größten Ölfunde der Geschichte
-Status: neu
+Status: geplant
 Typ: Reel
 - Ghawar (Saudi-Arabien), größtes Feld der Welt
 - Förderung pro Tag, Alter des Feldes (recherchieren)
