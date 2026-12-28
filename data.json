@@ -1,7 +1,7 @@
 {
-  "datum": "Samstag, 26. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 90,80 $: Wochenplus 0,9 %",
-  "subline": "Do.-Schluss; WTI 80,93 $; Handel erst wieder Mo. 28.12.",
+  "datum": "Montag, 28. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent 90,80 $ – Mo. früh ca. 91,1 $",
+  "subline": "Do.-Schluss; WTI 80,93 $; Mo. früh Brent +0,3 %, WTI ca. 81,2 $",
   "brent": {
     "preis": "90,80",
     "diff": "+0,15",
@@ -14,59 +14,59 @@
     "pct": "-0,44",
     "dir": "down"
   },
-  "preis_hinweis": "Schluss Do., 24.12. • Feb-Kontrakt • Quelle: The National",
+  "preis_hinweis": "Schluss Do., 24.12. • Feb-Kontrakt • Quelle: Global Oil Shock",
   "news": [
     {
       "icon": "ship",
-      "titel": "Tanker vor Al Jubail getroffen",
-      "text": "UKMTO: Projektil trifft Tanker vor Al Jubail (Saudi-Arabien); IRGC meldet zwei Minentreffer.",
-      "quelle": "Khaleej Times",
-      "quelle_datum": "25.12.",
-      "link_anzeige": "khaleejtimes.com",
-      "link": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-25-2026"
-    },
-    {
-      "icon": "chart",
-      "titel": "Wochenbilanz: Brent +0,9 %",
-      "text": "WTI −0,4 % zur Woche; Hormus-Durchsatz 11,9 Mio. b/Tag, rund 70 % des Vorkriegswerts.",
-      "quelle": "The National",
-      "quelle_datum": "25.12.",
-      "link_anzeige": "thenationalnews.com",
-      "link": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+      "titel": "Tanker vor Jubail getroffen",
+      "text": "UKMTO: Projektil trifft Tanker 69 sm vor Jubail; Brand im Maschinenraum, Crew sicher.",
+      "quelle": "Global Oil Shock",
+      "quelle_datum": "27.12.",
+      "link_anzeige": "globaloilshock.com",
+      "link": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
     },
     {
       "icon": "barrel",
-      "titel": "Märzkontrakt bei 88,22 $",
-      "text": "Brent-März schloss Do. bei 88,22 $, Februar bei 90,80 $; Preiskurve fällt nach hinten.",
-      "quelle": "Global Oil Shock",
-      "quelle_datum": "25.12.",
-      "link_anzeige": "globaloilshock.com",
-      "link": "https://globaloilshock.com/en/news/oil-price-week-52-2026/"
+      "titel": "Brent Mo. früh bei 91,1 $",
+      "text": "Brent +0,3 % auf ca. 91,1 $, WTI ca. 81,2 $; US-Lagerbestände unerwartet gestiegen.",
+      "quelle": "HDFC Sky",
+      "quelle_datum": "28.12.",
+      "link_anzeige": "hdfcsky.com",
+      "link": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
     },
     {
       "icon": "bank",
-      "titel": "Iran: weitere Tanker getroffen",
-      "text": "Irans Armee zählt 6 Tanker seit Di.; CENTCOM wies ähnliche Meldungen zuvor zurück.",
-      "quelle": "Daily Caller",
-      "quelle_datum": "25.12.",
-      "link_anzeige": "dailycaller.com",
-      "link": "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa/"
+      "titel": "Iran: Minentreffer ungeprüft",
+      "text": "Iran meldet Minentreffer bei vier Tankern nahe Hormus; unbestätigt, Märkte noch nicht reagiert.",
+      "quelle": "Geopolitics Unplugged",
+      "quelle_datum": "27.12.",
+      "link_anzeige": "geopoliticsunplugged.substack.com",
+      "link": "https://geopoliticsunplugged.substack.com/p/will-oil-prices-surge-as-market-reopens"
+    },
+    {
+      "icon": "chart",
+      "titel": "Ausblick 2027 bärisch",
+      "text": "Überschuss 2027, Trump schließt Militärschlag vorerst aus; dünner Jahresendhandel.",
+      "quelle": "FX Leaders",
+      "quelle_datum": "28.12.",
+      "link_anzeige": "fxleaders.com",
+      "link": "https://www.fxleaders.com/news/2026/12/28/wti-and-brent-crude-oil-prices-slip-and-2027-outlook-turns-bearish-on-supply-demand-and-geopolitics/"
     }
   ],
   "prognose_kurz": {
-    "label": "Seitwärts, 88–93 $",
-    "text": "Tankerangriffe stützen, Trumps Zurückhaltung dämpft; Börsen bis Mo. zu.",
+    "label": "Seitwärts, 88–94 $",
+    "text": "Tankerangriffe stützen, Entspannungssignale und Lagerbestände dämpfen; dünner Handel.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "IEA sieht 2027 Überschuss von 2,5 Mio. b/Tag; Reservenaufbau bremst ihn.",
+    "text": "Angebot wächst 2027 schneller als die Nachfrage; Hormus-Risiko bleibt Gegengewicht.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Mehr Tankertreffer, Saudi-Anlagen beschädigt; Brent 93–97 $.",
-    "side": "Risiko und Angebot im Patt; Brent 88–93 $.",
-    "down": "Entspannung, Hormus-Verkehr erholt; Brent 85–88 $."
+    "up": "Weitere Tankertreffer bestätigt, Saudi-Anlagen beschädigt; Brent 93–97 $.",
+    "side": "Risiko und Überschuss im Patt; Brent 88–94 $.",
+    "down": "US-Iran-Gespräche starten, Hormus-Verkehr erholt; Brent 84–88 $."
   },
   "watch": [
     {
@@ -76,13 +76,13 @@
     },
     {
       "icon": "bank",
-      "titel": "Saudi-Arabien",
-      "text": "Al Jubail, Houthi-Drohnen auf Riad"
+      "titel": "US-Iran-Gespräche",
+      "text": "Vance-Angebot; Antwort Teherans offen"
     },
     {
       "icon": "barrel",
-      "titel": "Handelsstart Mo.",
-      "text": "Börsen zu bis 28.12.; Lücke möglich"
+      "titel": "Mi. 30.12.",
+      "text": "Brent-Feb-Verfall, EIA-Lagerbericht"
     },
     {
       "icon": "chart",
@@ -90,20 +90,20 @@
       "text": "Brent 88/94 $ • WTI 79/85 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Do. bei 90,80 $, WTI bei 80,93 $.\nTankerangriffe stützen, Überschuss 2027 bremst.",
-  "quellen": "Quellen: Khaleej Times (25.12.), The National (25.12.), Global Oil Shock (25.12.), Daily Caller (25.12.)\nVergleich: Schluss 24.12. vs. 23.12. (Brent 90,65 $, WTI 81,29 $) • Stand 26.12.",
+  "einschaetzung": "Brent schloss Do. bei 90,80 $, WTI bei 80,93 $.\nMo. früh leicht fester; Überschuss bremst.",
+  "quellen": "Quellen: Global Oil Shock (27.12.), HDFC Sky (28.12.), Geopolitics Unplugged (27.12.), FX Leaders (28.12.)\nVergleich: Schluss Do. 24.12. (Fr. Feiertag) • Mo.-Kurse indikativ • Stand 28.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "more",
-      "text": "Weitere Tankertreffer, auch Al Jubail"
+      "trend": "same",
+      "text": "Iran-Meldungen weiter unbestätigt"
     },
     "side": {
       "trend": "same",
-      "text": "Kurse wegen Feiertag unverändert"
+      "text": "Kurse kaum bewegt, dünner Handel"
     },
     "down": {
-      "trend": "less",
-      "text": "Angriffe weiter, keine Entspannung"
+      "trend": "more",
+      "text": "Vance-Angebot, kein US-Militärschlag"
     }
   }
 }
