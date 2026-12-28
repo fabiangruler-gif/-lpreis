@@ -202,7 +202,7 @@ Typ: Reel
 - Vergleich: Mittelplate in Deutschland
 
 ## Warum die USA plötzlich größter Ölproduzent sind
-Status: neu
+Status: geplant
 Typ: Reel
 - Fracking und Schieferöl
 - Förderung in Millionen Barrel pro Tag (EIA, aktuell recherchieren)
