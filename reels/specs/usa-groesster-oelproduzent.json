@@ -1,24 +1,89 @@
 {
-  "titel": "Warum die USA plötzlich größter Ölproduzent sind",
-  "ziel_sekunden": 27,
-  "slides": [
-    {"typ": "hook", "titel": "Die USA fördern *40 %* mehr Öl als Saudi-Arabien", "sub": "Und das schon seit 2018.", "sprech": "Die USA fördern vierzig Prozent mehr Öl als Saudi-Arabien."},
-    {"typ": "stat", "emoji": "🛢️", "label": "Förderung 2025", "name": "USA", "wert": "13,6 Mio.", "einheit": "Barrel pro Tag", "note": "Rekord, Stand 2025, EIA", "sprech": "Rekord: dreizehn Komma sechs Millionen Barrel pro Tag."},
-    {"typ": "compare",
-     "a": {"emoji": "🇷🇺", "label": "Platz 2", "name": "Russland", "wert": "9,9 Mio.", "einheit": "Barrel pro Tag 2025"},
-     "b": {"emoji": "🇸🇦", "label": "Platz 3", "name": "Saudi-Arabien", "wert": "9,6 Mio.", "einheit": "Barrel pro Tag 2025"},
-     "foot": "Die USA liegen rund 40 % vorn.", "sprech": "Russland und Saudi-Arabien liegen bei knapp zehn Millionen."},
-    {"typ": "points", "titel": "Das *Fracking*-Wunder", "punkte": [
-      {"icon": "drop", "text": "Schieferöl aus Texas"},
-      {"icon": "clock", "text": "Seit 2018 Platz eins"},
-      {"icon": "chart", "text": "2026: etwa 13,8 Mio. erwartet"}],
-     "sprech": "Fracking macht es möglich, seit 2018 Platz eins."},
-    {"typ": "list", "titel": "Was das *bedeutet*", "foot": "Mehr US-Öl bremst oft den Weltmarktpreis.", "zeilen": [
-      {"emoji": "🌍", "name": "Mehr Angebot weltweit"},
-      {"emoji": "📉", "name": "Preisdruck auf Brent"},
-      {"emoji": "⛽", "name": "Entlastung an der Zapfsäule"}],
-     "sprech": "Mehr Angebot bremst oft den Preis."},
-    {"typ": "cta", "titel": "Hättest du das *gedacht*?", "kommentar": "Schreib es in die Kommentare!", "quelle": "Quellen: EIA (Today in Energy, 2025er Daten), World Oil (Sept. 2026). Zahlen gerundet.", "sprech": "Hättest du das gedacht? Schreib es in die Kommentare!"}
-  ],
-  "caption": "Die USA sind der größte Ölproduzent der Welt 🛢️\n\n2025 förderten die USA laut EIA einen Rekord von rund 13,6 Mio. Barrel pro Tag, etwa 40 % mehr als Russland (9,9 Mio.) und Saudi-Arabien (9,6 Mio.).\n\n🇺🇸 Seit 2018 Platz eins, dank Fracking und Schieferöl\n📈 2026 erwartet die EIA im Schnitt rund 13,8 Mio. Barrel pro Tag\n\nHättest du das gedacht? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: EIA (Today in Energy), World Oil (10.09.2026). Zahlen gerundet, Stand Dezember 2026. Keine Anlageberatung.\n\n#öl #usa #fracking #ölproduktion #rohöl #ölpreis #energie #wirtschaft #finanzen #brent"
+ "titel": "Warum die USA plötzlich größter Ölproduzent sind",
+ "ziel_sekunden": 27,
+ "slides": [
+  {
+   "typ": "hook",
+   "titel": "Die USA fördern *40 %* mehr Öl als Saudi-Arabien",
+   "sub": "Und das schon seit 2018.",
+   "sprech": "Die USA fördern vierzig Prozent mehr Öl als Saudi-Arabien."
+  },
+  {
+   "typ": "stat",
+   "emoji": "🛢️",
+   "label": "Förderung 2025",
+   "name": "USA",
+   "wert": "13,6 Mio.",
+   "einheit": "Barrel pro Tag",
+   "note": "Rekord, Stand 2025, EIA",
+   "sprech": "Rekord: dreizehn Komma sechs Millionen Barrel pro Tag."
+  },
+  {
+   "typ": "compare",
+   "a": {
+    "emoji": "🇷🇺",
+    "label": "Platz 2",
+    "name": "Russland",
+    "wert": "9,9 Mio.",
+    "einheit": "Barrel pro Tag 2025"
+   },
+   "b": {
+    "emoji": "🇸🇦",
+    "label": "Platz 3",
+    "name": "Saudi-Arabien",
+    "wert": "9,6 Mio.",
+    "einheit": "Barrel pro Tag 2025"
+   },
+   "foot": "Die USA liegen rund 40 % vorn.",
+   "sprech": "Russland und Saudi-Arabien liegen bei knapp zehn Millionen."
+  },
+  {
+   "typ": "points",
+   "titel": "Das *Fracking*-Wunder",
+   "punkte": [
+    {
+     "icon": "drop",
+     "text": "Schieferöl aus Texas"
+    },
+    {
+     "icon": "clock",
+     "text": "Seit 2018 Platz eins"
+    },
+    {
+     "icon": "chart",
+     "text": "2026: etwa 13,8 Mio. erwartet"
+    }
+   ],
+   "sprech": "Fracking macht es möglich, seit 2018 Platz eins."
+  },
+  {
+   "typ": "list",
+   "titel": "Was das *bedeutet*",
+   "foot": "Mehr US-Öl bremst oft den Weltmarktpreis.",
+   "zeilen": [
+    {
+     "emoji": "🌍",
+     "name": "Mehr Angebot weltweit"
+    },
+    {
+     "emoji": "📉",
+     "name": "Preisdruck auf Brent"
+    },
+    {
+     "emoji": "⛽",
+     "name": "Entlastung an der Zapfsäule"
+    }
+   ],
+   "sprech": "Mehr Angebot bremst oft den Preis."
+  },
+  {
+   "typ": "cta",
+   "titel": "Hättest du das *gedacht*?",
+   "kommentar": "Schreib es in die Kommentare!",
+   "quelle": "Quellen: EIA (Today in Energy, 2025er Daten), World Oil (Sept. 2026). Zahlen gerundet.",
+   "sprech": "Hättest du das gedacht? Schreib es in die Kommentare!",
+   "stil": "frage"
+  }
+ ],
+ "caption": "Die USA sind der größte Ölproduzent der Welt 🛢️\n\n2025 förderten die USA laut EIA einen Rekord von rund 13,6 Mio. Barrel pro Tag, etwa 40 % mehr als Russland (9,9 Mio.) und Saudi-Arabien (9,6 Mio.).\n\n🇺🇸 Seit 2018 Platz eins, dank Fracking und Schieferöl\n📈 2026 erwartet die EIA im Schnitt rund 13,8 Mio. Barrel pro Tag\n\nHättest du das gedacht? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: EIA (Today in Energy), World Oil (10.09.2026). Zahlen gerundet, Stand Dezember 2026. Keine Anlageberatung.\n\n#öl #usa #fracking #ölproduktion #rohöl #ölpreis #energie #wirtschaft #finanzen #brent"
 }
