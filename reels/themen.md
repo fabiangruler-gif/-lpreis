@@ -209,7 +209,7 @@ Typ: Reel
 - Vom Importeur zum Exporteur
 
 ## Wer hat die niedrigsten Förderkosten der Welt?
-Status: neu
+Status: geplant
 Typ: Reel
 - Saudi-Arabien vs. USA-Schiefer vs. Nordsee: Kosten pro Barrel
 - Ab welchem Preis lohnt sich Fracking nicht mehr
