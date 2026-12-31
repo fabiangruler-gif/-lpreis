@@ -149,6 +149,12 @@
       "slug": "foerderkosten-vergleich",
       "thema": "Wer hat die niedrigsten Förderkosten der Welt?",
       "status": "veröffentlicht"
+    },
+    {
+      "datum": "2027-01-01",
+      "slug": "oel-weg-zapfsaeule",
+      "thema": "Tanker, Pipelines, Raffinerien: Der Weg vom Öl zur Zapfsäule",
+      "status": "bereit"
     }
   ]
 }
