@@ -1,109 +1,109 @@
 {
-  "datum": "Mittwoch, 30. Dezember 2026 • 05:30 MEZ",
-  "headline": "Brent 89,37 $ – Mi. früh ca. 88,5 $",
-  "subline": "Di.-Schluss; WTI 78,93 $; Mi. früh Brent -0,9 %, WTI ca. 78,3 $",
+  "datum": "Donnerstag, 31. Dezember 2026 • 05:30 MEZ",
+  "headline": "Brent Mär 86,3 $ früh – Schluss 84,3 $",
+  "subline": "Mi.-Schluss: Feb-Brent 87,03 $, WTI 76,36 $; früh WTI 78,2 $ (+2,4 %)",
   "brent": {
-    "preis": "89,37",
-    "diff": "-0,78",
-    "pct": "-0,87",
+    "preis": "87,03",
+    "diff": "-2,34",
+    "pct": "-2,62",
     "dir": "down"
   },
   "wti": {
-    "preis": "78,93",
-    "diff": "-0,96",
-    "pct": "-1,20",
+    "preis": "76,36",
+    "diff": "-2,57",
+    "pct": "-3,26",
     "dir": "down"
   },
-  "preis_hinweis": "Schluss Di., 29.12. • Feb-Kontrakt • Quelle: Nation Thailand",
+  "preis_hinweis": "Schluss Mi., 30.12. • Feb-Brent verfallen; Mär 84,30 $",
   "news": [
     {
       "icon": "ship",
-      "titel": "Tankerangriffe vor Oman, Irak",
-      "text": "Berichte trieben Brent zeitweise über +1 %; Schluss dennoch im Minus, Handel dünn.",
-      "quelle": "Nation Thailand",
-      "quelle_datum": "29.12.",
-      "link_anzeige": "nationthailand.com",
-      "link": "https://nationthailand.com/news/world/40075221"
-    },
-    {
-      "icon": "bank",
-      "titel": "Iran stellt Bedingungen",
-      "text": "Keine Gespräche ohne Sanktionsende und Blockade-Aus; US-Angebot klammerte beides aus.",
-      "quelle": "Kitco (Reuters)",
-      "quelle_datum": "29.12.",
-      "link_anzeige": "kitco.com",
-      "link": "https://www.kitco.com/news/off-the-wire/2026-12-29/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns"
+      "titel": "Huthis feuern auf Riad",
+      "text": "Huthi-Angriffe auf Saudi-Ziele; Tanker an Aramco-Raffinerie getroffen. Brent früh +2,4 %.",
+      "quelle": "Business Standard",
+      "quelle_datum": "31.12.",
+      "link_anzeige": "business-standard.com",
+      "link": "https://www.business-standard.com/markets/commodities/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-126123100069_1.html"
     },
     {
       "icon": "barrel",
-      "titel": "US-Lager: +8,5 Mio. Barrel",
-      "text": "Laut API-Daten Lageraufbau; Brent Mi. früh ca. -0,9 % auf 88,5 $.",
-      "quelle": "HDFC Sky",
+      "titel": "US-Lager: +5 Mio. Barrel",
+      "text": "EIA: Rohöllager auf 428,3 Mio. Barrel, erwartet war ein Minus von 2,1 Mio.",
+      "quelle": "Nation Thailand",
       "quelle_datum": "30.12.",
-      "link_anzeige": "hdfcsky.com",
-      "link": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-30-2026-crude-falls-nearly-1percent-to-88-5-per-barrel-amid-attacks-on-saudi"
+      "link_anzeige": "nationthailand.com",
+      "link": "https://www.nationthailand.com/news/world/40075254"
+    },
+    {
+      "icon": "bank",
+      "titel": "Trump erwägt neue Angriffe",
+      "text": "Axios: Kampfwiederaufnahme gegen Iran in Wochen möglich; Schiffsangriffe am Hormus.",
+      "quelle": "Rigzone",
+      "quelle_datum": "30.12.",
+      "link_anzeige": "rigzone.com",
+      "link": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/"
     },
     {
       "icon": "chart",
-      "titel": "Huthis greifen Saudi-Ziele an",
-      "text": "Huthis melden Treffer auf Yanbu-Raffinerie und Riad; Saudis fingen Raketen, Drohnen ab.",
-      "quelle": "Al Jazeera",
-      "quelle_datum": "24.12.",
-      "link_anzeige": "aljazeera.com",
-      "link": "https://aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+      "titel": "Überschuss 2027 erwartet",
+      "text": "MUFG sieht Überangebot 2027; EIA: Brent 2027 im Schnitt 85 $ (2026: 96 $).",
+      "quelle": "BBN Times",
+      "quelle_datum": "30.12.",
+      "link_anzeige": "bbntimes.com",
+      "link": "https://www.bbntimes.com/financial/oil-price-today-brent-87-us-stockpiles-saudi-attacks"
     }
   ],
   "prognose_kurz": {
-    "label": "Seitwärts, 86–91 $",
-    "text": "Brent-Feb-Verfall heute; Angriffe stützen, US-Lageraufbau und Überschuss-Sorgen dämpfen.",
+    "label": "Seitwärts, 83–88 $",
+    "text": "Huthi-Angriffe sorgen für Rebound; US-Lageraufbau und Überschuss-Sorgen deckeln.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "Angebot wächst 2027 schneller als Nachfrage; Hormus-Risiko bleibt Gegengewicht.",
+    "text": "EIA sieht Brent 2027 bei ca. 85 $; Iran-Eskalation bleibt Gegengewicht.",
     "farbe": "red"
   },
   "szenarien": {
-    "up": "Neue Tankertreffer, Hormus bleibt dicht; Brent 91–95 $.",
-    "side": "Risiko und Überschuss im Patt; Brent 86–91 $.",
-    "down": "Iran-Gespräche starten, Verkehr erholt; Brent 82–86 $."
+    "up": "Saudi-Exporte gestört, Iran-Kämpfe neu; Brent 88–92 $.",
+    "side": "Risiko und Überschuss im Patt; Brent 83–88 $.",
+    "down": "Iran-Deal, Lager steigen weiter; Brent 78–83 $."
   },
   "watch": [
     {
       "icon": "ship",
-      "titel": "Hormuz / Golf",
-      "text": "Tankerangriffe vor Oman, Irak; US-Blockade"
+      "titel": "Hormus / Rotes Meer",
+      "text": "Tankertreffer, Minen; Huthi-Drohungen"
     },
     {
       "icon": "bank",
-      "titel": "US-Iran-Gespräche",
-      "text": "Iran fordert Sanktionsende, Blockade-Aus"
+      "titel": "Iran / Trump",
+      "text": "Axios: Kampfwiederaufnahme in Wochen möglich"
     },
     {
       "icon": "barrel",
-      "titel": "Mi. 30.12.",
-      "text": "Brent-Feb-Verfall, EIA-Lagerbericht"
+      "titel": "Jahreswechsel",
+      "text": "Dünner Handel; Neujahr 1.1. Märkte meist zu"
     },
     {
       "icon": "chart",
       "titel": "Kursmarken",
-      "text": "Brent 86/91 $ • WTI 76/82 $ (Orientierungszonen)"
+      "text": "Brent 84/88 $ • WTI 75/80 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent schloss Di. bei 89,37 $, WTI bei 78,93 $.\nMi. früh weiter leicht schwächer; Risiko stützt.",
-  "quellen": "Quellen: Nation Thailand (29.12.), Kitco/Reuters (29.12.), HDFC Sky (30.12.), Al Jazeera (24.12.)\nVergleich: Schluss Di. 29.12. vs. Mo. 28.12. • Mi.-Kurse indikativ • Stand 30.12.",
+  "einschaetzung": "Brent-Mär schloss Mi. bei ca. 84,3 $, WTI bei 76,36 $.\nDo. früh Rebound auf Huthi-Angriffe; Lager dämpfen.",
+  "quellen": "Quellen: Business Standard (31.12.), Nation Thailand (30.12.), Rigzone (30.12.), BBN Times (30.12.)\nVergleich: Schluss Mi. 30.12. vs. Di. 29.12. • Do.-Kurse indikativ • Stand 31.12.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "same",
-      "text": "Angriffe weiter, Preise aber im Minus"
+      "trend": "more",
+      "text": "Huthi-Angriffe auf Riad, Brent +2 %"
     },
     "side": {
-      "trend": "more",
-      "text": "Brent fällt zum 2. Mal in Folge"
+      "trend": "same",
+      "text": "Spanne hält trotz Rebound"
     },
     "down": {
-      "trend": "same",
-      "text": "Iran bleibt bei Vorbedingungen"
+      "trend": "less",
+      "text": "Rebound; Iran-Deal nicht in Sicht"
     }
   }
 }
