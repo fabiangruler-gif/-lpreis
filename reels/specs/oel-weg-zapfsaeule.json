@@ -6,17 +6,17 @@
    "typ": "hook",
    "titel": "*75,7 Mio.* Tonnen Rohöl pro Jahr",
    "sub": "So kommt das Öl nach Deutschland.",
-   "sprech": "Fünfundsiebzig Millionen Tonnen Rohöl importiert Deutschland jedes Jahr."
+   "sprech": "Fünfundsiebzig Millionen Tonnen Rohöl importiert Deutschland jedes Jahr. Doch woher kommt das alles?"
   },
   {
    "typ": "stat",
    "emoji": "🛢️",
    "label": "Rohölimport 2025",
-   "name": "Deutschland",
+   "name": "Import",
    "wert": "75,7 Mio.",
    "einheit": "Tonnen Rohöl",
    "note": "Destatis, März 2026",
-   "sprech": "Es kommt per Tanker und durch Pipelines."
+   "sprech": "So viel Rohöl kam im Jahr zweitausendfünfundzwanzig an, per Tanker und durch Pipelines."
   },
   {
    "typ": "compare",
@@ -35,7 +35,7 @@
     "einheit": "der Rohölimporte 2025"
    },
    "foot": "Aus dem Nahen Osten kommen nur 6,1 %.",
-   "sprech": "Die größten Lieferanten sind Norwegen und die USA."
+   "sprech": "Die größten Lieferanten sind Norwegen und die USA, mit je etwa sechzehn Prozent."
   },
   {
    "typ": "points",
@@ -54,7 +54,7 @@
      "text": "Nahost liefert nur 6,1 %"
     }
    ],
-   "sprech": "Tanker und Pipelines bringen es zu den Raffinerien."
+   "sprech": "Tanker legen in deutschen Häfen an, und Pipelines bringen das Öl zu den Raffinerien."
   },
   {
    "typ": "list",
@@ -78,14 +78,14 @@
      "name": "Tanklager und Tankstelle"
     }
    ],
-   "sprech": "Dort wird Benzin und Diesel daraus, dann geht es zur Tankstelle."
+   "sprech": "Dort wird Benzin und Diesel daraus, danach geht es über Tanklager zur Tankstelle."
   },
   {
    "typ": "cta",
-   "titel": "Wusstest du, wie *weit* dein Sprit reist?",
-   "kommentar": "Hättest du Norwegen und die USA als Top-Lieferanten erwartet? Schreib es in die Kommentare!",
+   "titel": "Wie *weit* reist dein Sprit?",
+   "kommentar": "Hättest du das gedacht? Schreib es in die Kommentare!",
    "quelle": "Quellen: Destatis (09.03.2026), Börsen-Zeitung, Bundeswirtschaftsministerium. Zahlen gerundet.",
-   "sprech": "Hättest du das gedacht? Schreib es in die Kommentare!",
+   "sprech": "Wie weit reist dein Sprit? Schreib es in die Kommentare!",
    "stil": "frage"
   }
  ],
