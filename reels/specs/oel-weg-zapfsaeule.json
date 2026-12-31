@@ -1,0 +1,92 @@
+{
+ "titel": "Tanker, Pipelines, Raffinerien: Der Weg vom Öl zur Zapfsäule",
+ "ziel_sekunden": 27,
+ "slides": [
+  {
+   "typ": "hook",
+   "titel": "*75,7 Mio.* Tonnen Rohöl pro Jahr",
+   "sub": "So kommt das Öl nach Deutschland.",
+   "sprech": "Fünfundsiebzig Millionen Tonnen Rohöl importiert Deutschland jedes Jahr."
+  },
+  {
+   "typ": "stat",
+   "emoji": "🛢️",
+   "label": "Rohölimport 2025",
+   "name": "Deutschland",
+   "wert": "75,7 Mio.",
+   "einheit": "Tonnen Rohöl",
+   "note": "Destatis, März 2026",
+   "sprech": "Es kommt per Tanker und durch Pipelines."
+  },
+  {
+   "typ": "compare",
+   "a": {
+    "emoji": "🇳🇴",
+    "label": "Platz 1",
+    "name": "Norwegen",
+    "wert": "16,6 %",
+    "einheit": "der Rohölimporte 2025"
+   },
+   "b": {
+    "emoji": "🇺🇸",
+    "label": "Platz 2",
+    "name": "USA",
+    "wert": "16,4 %",
+    "einheit": "der Rohölimporte 2025"
+   },
+   "foot": "Aus dem Nahen Osten kommen nur 6,1 %.",
+   "sprech": "Die größten Lieferanten sind Norwegen und die USA."
+  },
+  {
+   "typ": "points",
+   "titel": "Wie das Öl *ankommt*",
+   "punkte": [
+    {
+     "icon": "globe",
+     "text": "Tanker laufen deutsche Häfen an"
+    },
+    {
+     "icon": "drop",
+     "text": "Pipelines führen zu Raffinerien"
+    },
+    {
+     "icon": "chart",
+     "text": "Nahost liefert nur 6,1 %"
+    }
+   ],
+   "sprech": "Tanker und Pipelines bringen es zu den Raffinerien."
+  },
+  {
+   "typ": "list",
+   "titel": "Vom Bohrloch zur *Tankstelle*",
+   "foot": "Jede Station kostet Zeit und Geld.",
+   "zeilen": [
+    {
+     "emoji": "🛢️",
+     "name": "Bohrloch und Förderplattform"
+    },
+    {
+     "emoji": "🚢",
+     "name": "Tanker und Pipeline"
+    },
+    {
+     "emoji": "🏭",
+     "name": "Raffinerie: Rohöl wird Sprit"
+    },
+    {
+     "emoji": "⛽",
+     "name": "Tanklager und Tankstelle"
+    }
+   ],
+   "sprech": "Dort wird Benzin und Diesel daraus, dann geht es zur Tankstelle."
+  },
+  {
+   "typ": "cta",
+   "titel": "Wusstest du, wie *weit* dein Sprit reist?",
+   "kommentar": "Hättest du Norwegen und die USA als Top-Lieferanten erwartet? Schreib es in die Kommentare!",
+   "quelle": "Quellen: Destatis (09.03.2026), Börsen-Zeitung, Bundeswirtschaftsministerium. Zahlen gerundet.",
+   "sprech": "Hättest du das gedacht? Schreib es in die Kommentare!"
+  }
+ ],
+ "caption": "Wie kommt das Öl eigentlich zur Zapfsäule? ⛽\n\nDeutschland importierte 2025 rund 75,7 Mio. Tonnen Rohöl (Destatis, März 2026). Es kommt per Tanker über Häfen wie Wilhelmshaven oder Hamburg und über Pipelines zu den Raffinerien. Dort wird daraus Benzin, Diesel und Heizöl.\n\n🇳🇴 Norwegen: 16,6 % der Importe\n🇺🇸 USA: 16,4 %\n🌍 Naher Osten: nur 6,1 %\n\nStand der Daten: Jahr 2025, veröffentlicht am 09.03.2026.\n\nHättest du Norwegen und die USA als Top-Lieferanten erwartet? Schreib es in die Kommentare! 👇\n\nFolge @oil_preis_daily für das tägliche Ölpreis-Update.\n\nQuellen: Destatis (09.03.2026), Börsen-Zeitung, Bundeswirtschaftsministerium. Zahlen gerundet. Keine Anlageberatung.\n\n#öl #ölpreis #rohöl #raffinerie #tanker #pipeline #spritpreis #energie #deutschland #zapfsäule"
+}
