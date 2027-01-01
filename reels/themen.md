@@ -216,7 +216,7 @@ Typ: Reel
 - Warum die Saudis den Preis drücken können
 
 ## Tanker, Pipelines, Raffinerien: Der Weg vom Öl zur Zapfsäule
-Status: geplant
+Status: veröffentlicht
 Typ: Reel
 - Stationen vom Bohrloch bis zur Tankstelle
 - Wie lange dauert die Reise
