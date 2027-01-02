@@ -1,7 +1,7 @@
 {
-  "datum": "Freitag, 1. Januar 2027 • 05:30 MEZ",
-  "headline": "Brent springt auf 90,33 $ – Iran-Sorge",
-  "subline": "Do.-Schluss: Brent Mär +7,1 %, WTI 80,87 $ (+5,9 %); Jahr ca. +46 %",
+  "datum": "Samstag, 2. Januar 2027 • 05:30 MEZ",
+  "headline": "Brent bleibt bei 90,33 $ – Iran-Sorge",
+  "subline": "Schluss Do. 31.12.: Brent Mär +7,1 %, WTI 80,87 $ (+5,9 %); Jahr ca. +48 %",
   "brent": {
     "preis": "90,33",
     "diff": "+6,01",
@@ -14,53 +14,53 @@
     "pct": "+5,91",
     "dir": "up"
   },
-  "preis_hinweis": "Schluss Do., 31.12. • Brent Mär vs. 84,32 $ • Neujahr: zu",
+  "preis_hinweis": "Schluss Do., 31.12. • Brent Mär • Fr. 1.1. Feiertag, kein Handel",
   "news": [
     {
       "icon": "bank",
-      "titel": "Trump erwägt Iran-Schläge",
-      "text": "NYT/Axios: Trump prüft neue Großangriffe auf Iran, keine Entscheidung. Öl +6 %.",
-      "quelle": "Invezz",
-      "quelle_datum": "31.12.",
-      "link_anzeige": "invezz.com",
-      "link": "https://invezz.com/news/2026/12/31/oil-prices-jump-6-after-report-says-trump-seriously-weighing-fresh-iran-strikes/"
-    },
-    {
-      "icon": "ship",
-      "titel": "Tankerminen am Hormus?",
-      "text": "Iran meldet 7 Tanker nach Minentreffern; Reuters konnte das nicht bestätigen.",
+      "titel": "Trump: „nichts Unmittelbares“",
+      "text": "Trump sieht keinen Iran-Schlag „imminent“, Teheran „misbehaving“. Weißes Haus: keine Angriffe.",
       "quelle": "CEO Economy",
-      "quelle_datum": "31.12.",
+      "quelle_datum": "1.1.",
       "link_anzeige": "ceoeconomy.com",
-      "link": "https://ceoeconomy.com/article/oil-prices-jump-more-than-5-as-iran-reports-tanker-mine-attacks-and-tr"
+      "link": "https://ceoeconomy.com/article/trump-says-iran-strike-not-imminent-as-oil-holds-near-2027-highs-marke"
     },
     {
       "icon": "chart",
-      "titel": "Überschuss 2027 erwartet",
-      "text": "IEA: 2,5 Mio. b/d Überangebot; Reuters-Umfrage sieht Brent 2027 bei Ø 82 $.",
-      "quelle": "CTOL Digital",
-      "quelle_datum": "31.12.",
-      "link_anzeige": "ctol.digital",
-      "link": "https://www.ctol.digital/news/oil-prices-trump-iran-strikes-hormuz-brent-gulf-export-risks/"
+      "titel": "Prämie bleibt 2027",
+      "text": "Saxo: Unsicherheit stützt Preise; Reuters-Umfrage sieht Brent 2027 bei Ø 82,33 $.",
+      "quelle": "Eastern Herald",
+      "quelle_datum": "1.1.",
+      "link_anzeige": "easternherald.com",
+      "link": "https://easternherald.com/market/oil-prices-today-january-1-2027-brent-90-trump-iran-nothing-imminent/"
     },
     {
       "icon": "barrel",
-      "titel": "Huthis nahe Yanbu",
-      "text": "Huthi-Angriffe auf Saudi-Ziele, u. a. Aramco-Station bei Yanbu; Riad-Warnung.",
-      "quelle": "Yahoo Finance",
-      "quelle_datum": "31.12.",
-      "link_anzeige": "finance.yahoo.com",
-      "link": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
+      "titel": "Wochenstart mit Datenflut",
+      "text": "Iran-Risiko vor ISM/JOLTS (5.1.) und US-Jobbericht (8.1.). Gold +1,4 %.",
+      "quelle": "Premarket Daily",
+      "quelle_datum": "1.1.",
+      "link_anzeige": "premarketdaily.com",
+      "link": "https://premarketdaily.com/2027/01/01/iran-strike-risk-ism-and-jobs-data-await-the-sp-500-after-the-holiday/"
+    },
+    {
+      "icon": "ship",
+      "titel": "Hormus & Huthis",
+      "text": "Gestörte Hormus-Schifffahrt und Huthi-Angriffe auf Saudi-Ziele stützen die Prämie.",
+      "quelle": "VuFine",
+      "quelle_datum": "1.1.",
+      "link_anzeige": "vufine.com",
+      "link": "https://vufine.com/oil-price-today-january-1-2027/"
     }
   ],
   "prognose_kurz": {
     "label": "Volatil, 86–93 $",
-    "text": "Iran-Schlagsorge stützt den Preis; dünner Handel kann Gewinne schnell wieder abbauen.",
+    "text": "Handel ruht bis Sonntagabend; Iran-Schlagsorge stützt, Lücken beim Start möglich.",
     "farbe": "yellow"
   },
   "prognose_mittel": {
     "label": "Abwärts, Überschuss 2027",
-    "text": "IEA erwartet 2,5 Mio. b/d Überangebot; Iran-Risikoprämie bleibt Gegengewicht.",
+    "text": "Reuters-Umfrage: Brent 2027 Ø 82,33 $; Iran-Prämie bleibt Gegengewicht.",
     "farbe": "red"
   },
   "szenarien": {
@@ -72,17 +72,17 @@
     {
       "icon": "bank",
       "titel": "Iran / Trump",
-      "text": "Entscheidung über neue Schläge offen"
+      "text": "Keine Schläge bestätigt, Lage offen"
     },
     {
       "icon": "ship",
-      "titel": "Hormus / Yanbu",
-      "text": "Minen, Tankerangriffe, Huthi-Drohungen"
+      "titel": "Hormus / Huthis",
+      "text": "Tankerrisiko, Angriffe auf Saudi-Ziele"
     },
     {
       "icon": "barrel",
-      "titel": "Handelsstart Mo.",
-      "text": "Neujahr zu; neue Kurse erst Mo., 4.1."
+      "titel": "Handelsstart",
+      "text": "Ölfutures wieder ab Sonntagabend"
     },
     {
       "icon": "chart",
@@ -90,20 +90,20 @@
       "text": "Brent 86/93 $ • WTI 78/84 $ (Orientierungszonen)"
     }
   ],
-  "einschaetzung": "Brent-Mär schloss Do. bei 90,33 $, WTI bei 80,87 $.\nIran-Risiko treibt kurzfristig; 2027-Überschuss bremst.",
-  "quellen": "Quellen: Invezz (31.12.), CEO Economy (31.12.), CTOL Digital (31.12.), Yahoo Finance (31.12.)\nVergleich: Schluss Do. 31.12. vs. Mi. 30.12. • Stand 01.01.",
+  "einschaetzung": "Brent-Mär schloss Do. bei 90,33 $, WTI bei 80,87 $.\nIran-Risiko stützt kurzfristig; 2027-Überschuss bremst.",
+  "quellen": "Quellen: CEO Economy (1.1.), Eastern Herald (1.1.), Premarket Daily (1.1.), VuFine (1.1.)\nVergleich: Schlusskurse Do. 31.12. unverändert (Feiertag) • Stand 02.01.",
   "szenarien_vergleich": {
     "up": {
-      "trend": "more",
-      "text": "NYT/Axios: Schläge wieder erwogen"
+      "trend": "same",
+      "text": "Trump: „nichts Unmittelbares“"
     },
     "side": {
-      "trend": "same",
-      "text": "Spanne höher, Prämie bleibt"
+      "trend": "more",
+      "text": "Kein Handel, keine neuen Signale"
     },
     "down": {
-      "trend": "less",
-      "text": "Brent +7 %, Entspannung fern"
+      "trend": "same",
+      "text": "Prämie bleibt, Überschuss fern"
     }
   }
 }
